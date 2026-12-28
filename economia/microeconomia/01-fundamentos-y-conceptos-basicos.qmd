@@ -214,8 +214,9 @@ $$
 $$
 
 Como $q$ debe ser un número entero de unidades en este ejemplo, el óptimo
-práctico es $q=6$ o $q=7$ según se pueda redondear o no la variable de
-decisión; lo importante es el razonamiento marginal, no el ajuste decimal.
+práctico es $q=6$: la sexta unidad todavía suma 12 al beneficio neto, mientras
+que la séptima le resta 1. Redondear 6,9 a 7 sería un error; con variables
+discretas hay que comparar $\text{BMg}$ y $\text{CMg}$ unidad a unidad.
 
 ## En síntesis
 
