@@ -3,9 +3,227 @@ title: "Fundamentos y conceptos básicos"
 order: 1
 categories: [microeconomía]
 sidebar: economia
+jupyter: python3
 ---
 
-- **Escasez y elección:** el problema económico fundamental (necesidades ilimitadas frente a recursos escasos).
-- **Coste de oportunidad:** el valor de la mejor alternativa a la que se renuncia al tomar una decisión.
-- **Frontera de posibilidades de producción (FPP):** eficiencia productiva, crecimiento económico y rendimientos decrecientes.
-- **Análisis marginal:** toma de decisiones comparando el beneficio marginal con el coste marginal.
+La microeconomía estudia cómo individuos, empresas y mercados toman decisiones
+ante la escasez de recursos. Este primer bloque introduce los conceptos que
+sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la
+frontera de posibilidades de producción y el análisis marginal.
+
+## 1. Escasez y elección
+
+La **escasez** es la situación en la que los recursos disponibles (tiempo,
+trabajo, capital, materias primas) son insuficientes para satisfacer todas las
+necesidades y deseos posibles. Es el punto de partida de la economía: si los
+recursos fueran ilimitados, no habría que elegir y la economía no tendría
+objeto de estudio.
+
+La escasez obliga a **elegir**. Toda elección tiene un coste, porque al
+destinar un recurso a un uso se renuncia a los demás usos posibles de ese
+mismo recurso. Este razonamiento —elegir implica renunciar— es la base del
+concepto de coste de oportunidad.
+
+::: {.callout-note}
+## Escasez no es lo mismo que pobreza
+Un país rico también enfrenta escasez: por muchos recursos que tenga, nunca
+son suficientes para satisfacer todos los deseos posibles de su población.
+La escasez es relativa a los deseos, no un nivel absoluto de recursos.
+:::
+
+## 2. Coste de oportunidad
+
+El **coste de oportunidad** de una decisión es el valor de la mejor
+alternativa a la que se renuncia al tomarla. No es necesariamente un coste
+monetario: puede ser tiempo, ocio o cualquier otro uso alternativo del
+recurso.
+
+Formalmente, si un recurso puede destinarse a la alternativa $A$ o a la
+alternativa $B$, y se elige $A$, el coste de oportunidad de esa elección es
+el beneficio neto que se habría obtenido con $B$:
+
+$$
+\text{Coste de oportunidad de elegir } A = \text{Beneficio neto de } B
+$$
+
+**Ejemplo numérico.** Supón que tienes una tarde libre y puedes dedicarla a
+dos opciones:
+
+- Trabajar unas horas extra, con un beneficio neto de 40 €.
+- Estudiar para un examen, sin beneficio monetario directo, pero con un
+  valor que tú mismo estimas (por ejemplo, en términos de la nota esperada).
+
+Si decides estudiar, el coste de oportunidad de esa decisión son los 40 € que
+habrías podido ganar trabajando. La decisión será racional si el valor que le
+das a estudiar supera esos 40 €.
+
+El coste de oportunidad es lo que distingue el razonamiento económico del
+razonamiento puramente contable: los costes contables solo recogen los pagos
+monetarios efectivamente realizados, mientras que el coste de oportunidad
+incluye también el valor de las alternativas no elegidas.
+
+## 3. La frontera de posibilidades de producción (FPP)
+
+La **frontera de posibilidades de producción** (FPP) representa, de forma
+simplificada, las combinaciones máximas de dos bienes que una economía puede
+producir dados unos recursos y una tecnología fijos. Se construye bajo tres
+supuestos:
+
+1. Solo se producen dos bienes (para poder representarlo en un plano).
+2. Los recursos y la tecnología están dados y son fijos.
+3. Los recursos se emplean de forma plena y eficiente.
+
+```{python}
+#| label: fig-ppf
+#| fig-cap: "Frontera de posibilidades de producción: puntos eficientes, ineficientes e inalcanzables"
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 10, 200)
+y = np.sqrt(100 - x**2)
+
+fig, ax = plt.subplots(figsize=(6, 5))
+ax.plot(x, y, color="#2c3e50", linewidth=2, label="FPP")
+ax.fill_between(x, y, color="#2c3e50", alpha=0.05)
+
+ax.scatter([6], [8], color="#c0392b", zorder=5)
+ax.annotate("A (eficiente)", (6, 8), textcoords="offset points", xytext=(10, 8))
+
+ax.scatter([4], [4], color="#2980b9", zorder=5)
+ax.annotate("B (ineficiente)", (4, 4), textcoords="offset points", xytext=(10, -4))
+
+ax.scatter([8], [9], color="#7f8c8d", zorder=5)
+ax.annotate("C (inalcanzable)", (8, 9), textcoords="offset points", xytext=(-10, 10))
+
+ax.set_xlabel("Bien X")
+ax.set_ylabel("Bien Y")
+ax.set_xlim(0, 11)
+ax.set_ylim(0, 11.5)
+ax.set_title("Frontera de posibilidades de producción")
+ax.legend(loc="lower left")
+plt.tight_layout()
+plt.show()
+```
+
+En @fig-ppf se distinguen tres tipos de puntos:
+
+- **A, sobre la frontera:** combinación eficiente. Todos los recursos se
+  usan y no se puede producir más de un bien sin producir menos del otro.
+- **B, por debajo de la frontera:** combinación ineficiente. Hay recursos
+  desempleados o mal asignados; se podría producir más de ambos bienes sin
+  coste adicional.
+- **C, por encima de la frontera:** combinación inalcanzable con los
+  recursos y la tecnología actuales.
+
+### Coste de oportunidad y pendiente de la FPP
+
+La pendiente de la FPP en un punto mide el coste de oportunidad de producir
+una unidad adicional del bien representado en el eje horizontal, en términos
+del bien del eje vertical. Esta pendiente se conoce como **relación marginal
+de transformación (RMT)**:
+
+$$
+\text{RMT}_{X,Y} = -\frac{\Delta Y}{\Delta X} \Bigg|_{\text{sobre la FPP}}
+$$
+
+La FPP de @fig-ppf es **cóncava** (vista desde el origen): a medida que se
+producen más unidades del bien X, hay que renunciar a cantidades crecientes
+del bien Y. Esto refleja la **ley del coste de oportunidad creciente**: los
+recursos no son perfectamente adaptables entre ambos usos, por lo que al
+desplazar recursos de un bien a otro primero se reasignan los menos
+especializados y después los más especializados en la producción original,
+cada vez a mayor coste.
+
+### Crecimiento económico y desplazamientos de la FPP
+
+Un aumento en la cantidad de recursos disponibles (más trabajo, más capital)
+o una mejora tecnológica desplazan la FPP completa hacia afuera: lo que antes
+era inalcanzable (como el punto C) pasa a ser factible. Por el contrario, la
+destrucción de recursos (por ejemplo, una catástrofe) desplaza la frontera
+hacia adentro.
+
+## 4. Análisis marginal
+
+El **análisis marginal** es el método de decisión económica por excelencia:
+en lugar de preguntarse si una actividad es buena o mala "en su conjunto", se
+pregunta si **una unidad adicional** de esa actividad aporta más beneficio
+que coste.
+
+Se definen:
+
+- **Beneficio marginal (BMg):** el beneficio adicional que genera una unidad
+  más de una actividad.
+- **Coste marginal (CMg):** el coste adicional que genera esa misma unidad.
+
+**Regla de decisión marginal:** conviene aumentar una actividad mientras el
+beneficio marginal supere al coste marginal, y conviene reducirla si el coste
+marginal supera al beneficio marginal. El nivel óptimo $q^*$ es aquel en el
+que ambos se igualan (o, si las variables son discretas, el último punto en
+el que el beneficio marginal sigue siendo al menos tan grande como el coste
+marginal):
+
+$$
+q^* : \quad \text{BMg}(q^*) = \text{CMg}(q^*)
+$$
+
+```{python}
+#| label: fig-marginal
+#| fig-cap: "Beneficio marginal y coste marginal: el óptimo se alcanza donde ambas curvas se cruzan"
+import numpy as np
+import matplotlib.pyplot as plt
+
+q = np.arange(1, 9)
+mb = 100 - 6 * q
+mc = 10 + 7 * q
+
+fig, ax = plt.subplots(figsize=(6, 5))
+ax.plot(q, mb, marker="o", color="#2980b9", label="Beneficio marginal (BMg)")
+ax.plot(q, mc, marker="o", color="#c0392b", label="Coste marginal (CMg)")
+ax.axvline(x=90 / 13, color="gray", linestyle="--", linewidth=1)
+ax.annotate("BMg = CMg\n(óptimo)", (90 / 13, 70), textcoords="offset points", xytext=(8, 0))
+ax.set_xlabel("Cantidad (q)")
+ax.set_ylabel("Unidades monetarias")
+ax.set_title("Beneficio marginal y coste marginal")
+ax.legend()
+plt.tight_layout()
+plt.show()
+```
+
+**Ejemplo numérico.** Supón que $\text{BMg}(q) = 100 - 6q$ y
+$\text{CMg}(q) = 10 + 7q$, para unidades enteras de $q$:
+
+| $q$ | BMg | CMg | BMg $-$ CMg |
+|---:|---:|---:|---:|
+| 1 | 94 | 17 | 77 |
+| 2 | 88 | 24 | 64 |
+| 3 | 82 | 31 | 51 |
+| 4 | 76 | 38 | 38 |
+| 5 | 70 | 45 | 25 |
+| 6 | 64 | 52 | 12 |
+| 7 | 58 | 59 | $-1$ |
+| 8 | 52 | 66 | $-14$ |
+
+Mientras $\text{BMg} > \text{CMg}$ cada unidad adicional aumenta el beneficio
+neto total, así que conviene seguir produciendo. En cuanto $\text{CMg}$
+supera a $\text{BMg}$ (entre $q=6$ y $q=7$ en la tabla), seguir aumentando la
+cantidad reduce el beneficio neto. El óptimo exacto, igualando ambas
+funciones, es:
+
+$$
+100 - 6q = 10 + 7q \;\Longrightarrow\; q^{*} = \frac{90}{13} \approx 6{,}9
+$$
+
+Como $q$ debe ser un número entero de unidades en este ejemplo, el óptimo
+práctico es $q=6$ o $q=7$ según se pueda redondear o no la variable de
+decisión; lo importante es el razonamiento marginal, no el ajuste decimal.
+
+## En síntesis
+
+- La escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad.
+- La frontera de posibilidades de producción representa gráficamente la
+  escasez: su pendiente mide el coste de oportunidad y su forma cóncava
+  refleja el coste de oportunidad creciente.
+- El análisis marginal —comparar beneficio marginal con coste marginal— es
+  la herramienta básica para encontrar el nivel óptimo de cualquier
+  actividad económica, y reaparecerá en casi todos los bloques siguientes
+  (teoría del consumidor, de la empresa, de los mercados de factores...).
