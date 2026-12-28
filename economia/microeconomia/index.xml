@@ -10,7 +10,7 @@
 <atom:link href="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Mon, 28 Dec 2026 21:13:02 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:52:40 GMT</lastBuildDate>
 <item>
   <title>Fundamentos y conceptos básicos</title>
   <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</link>
@@ -21,6 +21,7 @@
 
 
 <p>La microeconomía estudia cómo individuos, empresas y mercados toman decisiones ante la escasez de recursos. Este primer bloque introduce los conceptos que sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la frontera de posibilidades de producción y el análisis marginal.</p>
+<p>Para seguir los desarrollos basta con saber derivar funciones de una variable; en algún punto se usan también derivadas parciales, una integral y un multiplicador de Lagrange.</p>
 <section id="escasez-y-elección" class="level2">
 <h2 class="anchored" data-anchor-id="escasez-y-elección">1. Escasez y elección</h2>
 <p>La <strong>escasez</strong> es la situación en la que los recursos disponibles (tiempo, trabajo, capital, materias primas) son insuficientes para satisfacer todas las necesidades y deseos posibles. Es el punto de partida de la economía: si los recursos fueran ilimitados, no habría que elegir y la economía no tendría objeto de estudio.</p>
@@ -272,9 +273,21 @@ Figura&nbsp;1: Frontera de posibilidades de producción: puntos eficientes, inef
 </ul>
 <section id="coste-de-oportunidad-y-pendiente-de-la-fpp" class="level3">
 <h3 class="anchored" data-anchor-id="coste-de-oportunidad-y-pendiente-de-la-fpp">Coste de oportunidad y pendiente de la FPP</h3>
-<p>La pendiente de la FPP en un punto mide el coste de oportunidad de producir una unidad adicional del bien representado en el eje horizontal, en términos del bien del eje vertical. Esta pendiente se conoce como <strong>relación marginal de transformación (RMT)</strong>:</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BRMT%7D_%7BX,Y%7D%20=%20-%5Cfrac%7B%5CDelta%20Y%7D%7B%5CDelta%20X%7D%20%5CBigg%7C_%7B%5Ctext%7Bsobre%20la%20FPP%7D%7D%0A"></p>
-<p>La FPP de Figura&nbsp;1 es <strong>cóncava</strong> (vista desde el origen): a medida que se producen más unidades del bien X, hay que renunciar a cantidades crecientes del bien Y. Esto refleja la <strong>ley del coste de oportunidad creciente</strong>: los recursos no son perfectamente adaptables entre ambos usos, por lo que al desplazar recursos de un bien a otro primero se reasignan los menos especializados y después los más especializados en la producción original, cada vez a mayor coste.</p>
+<p>La pendiente de la FPP, cambiada de signo, mide el coste de oportunidad de producir una unidad adicional del bien del eje horizontal, en términos del bien del eje vertical. Es la <strong>relación marginal de transformación (RMT)</strong>. Para variaciones finitas es un cociente de incrementos; en el límite, una derivada:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BRMT%7D_%7BX,Y%7D%20=%20-%5Clim_%7B%5CDelta%20X%20%5Cto%200%7D%20%5Cfrac%7B%5CDelta%20Y%7D%7B%5CDelta%20X%7D%20%5CBigg%7C_%7B%5Ctext%7BFPP%7D%7D%0A=%20-%5Cfrac%7BdY%7D%7BdX%7D%0A"></p>
+<p>Si la frontera se escribe en forma implícita, <img src="https://latex.codecogs.com/png.latex?T(X,Y)=0">, al diferenciar se obtiene <img src="https://latex.codecogs.com/png.latex?T_X%5C,dX%20+%20T_Y%5C,dY%20=%200">, donde <img src="https://latex.codecogs.com/png.latex?T_X"> y <img src="https://latex.codecogs.com/png.latex?T_Y"> son las derivadas parciales. Por tanto:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BRMT%7D_%7BX,Y%7D%20=%20%5Cfrac%7BT_X%7D%7BT_Y%7D%0A"></p>
+<p><strong>Ejemplo.</strong> La FPP de Figura&nbsp;1 es <img src="https://latex.codecogs.com/png.latex?X%5E2%20+%20Y%5E2%20=%20100">, así que <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BRMT%7D%20=%202X/2Y%20=%20X/Y">. En el punto A, <img src="https://latex.codecogs.com/png.latex?(6,%208)">, vale <img src="https://latex.codecogs.com/png.latex?0%7B,%7D75">: producir un poco más de X cuesta 0,75 unidades de Y por cada unidad de X.</p>
+<p>La RMT aumenta a lo largo de la frontera:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bd%5C,%5Ctext%7BRMT%7D%7D%7BdX%7D%20=%20-%5Cfrac%7Bd%5E2Y%7D%7BdX%5E2%7D%20=%20%5Cfrac%7B100%7D%7B(100%20-%20X%5E2)%5E%7B3/2%7D%7D%20%3E%200%0A"></p>
+<p>Como <img src="https://latex.codecogs.com/png.latex?d%5E2Y/dX%5E2%20%3C%200">, la FPP es <strong>cóncava</strong>. Es la expresión matemática de la <strong>ley del coste de oportunidad creciente</strong>: cuanto más X se produce, más cantidad de Y hay que sacrificar por cada unidad adicional.</p>
+</section>
+<section id="de-dónde-sale-la-concavidad" class="level3">
+<h3 class="anchored" data-anchor-id="de-dónde-sale-la-concavidad">De dónde sale la concavidad</h3>
+<p>Supón un único recurso, el trabajo, con <img src="https://latex.codecogs.com/png.latex?L_X%20+%20L_Y%20=%20100">, y las funciones de producción <img src="https://latex.codecogs.com/png.latex?X%20=%20%5Csqrt%7BL_X%7D"> e <img src="https://latex.codecogs.com/png.latex?Y%20=%20%5Csqrt%7BL_Y%7D">. Despejando el trabajo se obtiene justamente <img src="https://latex.codecogs.com/png.latex?X%5E2%20+%20Y%5E2%20=%20100">. El <strong>producto marginal</strong> del trabajo es la derivada de la producción respecto al trabajo: <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPMg%7D_X%20=%20dX/dL_X%20=%201/(2X)"> y, del mismo modo, <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPMg%7D_Y%20=%201/(2Y)">.</p>
+<p>Mover una cantidad <img src="https://latex.codecogs.com/png.latex?dL"> de trabajo de Y a X aumenta X en <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPMg%7D_X%5C,dL"> y reduce Y en <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPMg%7D_Y%5C,dL">. El cociente es la RMT:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BRMT%7D_%7BX,Y%7D%20=%20%5Cfrac%7B%5Ctext%7BPMg%7D_Y%7D%7B%5Ctext%7BPMg%7D_X%7D%20=%20%5Cfrac%7B1/(2Y)%7D%7B1/(2X)%7D%20=%20%5Cfrac%7BX%7D%7BY%7D%0A"></p>
+<p>La concavidad aparece aquí porque los productos marginales son decrecientes. Al aumentar X, <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPMg%7D_X"> baja y <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPMg%7D_Y"> sube, de modo que el cociente crece. Otra causa posible es que los recursos no sean igual de aptos para producir ambos bienes.</p>
 </section>
 <section id="crecimiento-económico-y-desplazamientos-de-la-fpp" class="level3">
 <h3 class="anchored" data-anchor-id="crecimiento-económico-y-desplazamientos-de-la-fpp">Crecimiento económico y desplazamientos de la FPP</h3>
@@ -283,14 +296,21 @@ Figura&nbsp;1: Frontera de posibilidades de producción: puntos eficientes, inef
 </section>
 <section id="análisis-marginal" class="level2">
 <h2 class="anchored" data-anchor-id="análisis-marginal">4. Análisis marginal</h2>
-<p>El <strong>análisis marginal</strong> es el método de decisión económica por excelencia: en lugar de preguntarse si una actividad es buena o mala “en su conjunto”, se pregunta si <strong>una unidad adicional</strong> de esa actividad aporta más beneficio que coste.</p>
-<p>Se definen:</p>
+<p>El <strong>análisis marginal</strong> es el método de decisión económica por excelencia: en lugar de preguntarse si una actividad es buena o mala “en su conjunto”, se pregunta si <strong>una unidad adicional</strong> aporta más beneficio que coste.</p>
+<p>Sean <img src="https://latex.codecogs.com/png.latex?B(q)"> el beneficio total y <img src="https://latex.codecogs.com/png.latex?C(q)"> el coste total de realizar una actividad a nivel <img src="https://latex.codecogs.com/png.latex?q">. Si ambas funciones son derivables, se definen:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BBMg%7D(q)%20=%20%5Cfrac%7BdB%7D%7Bdq%7D%20=%20B'(q),%20%5Cqquad%0A%5Ctext%7BCMg%7D(q)%20=%20%5Cfrac%7BdC%7D%7Bdq%7D%20=%20C'(q)%0A"></p>
+<p>Con unidades enteras se usan incrementos: <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D(q)%20=%20C(q)%20-%20C(q-1)"> es el coste de la unidad <img src="https://latex.codecogs.com/png.latex?q">-ésima.</p>
+<section id="el-óptimo-como-problema-de-maximización" class="level3">
+<h3 class="anchored" data-anchor-id="el-óptimo-como-problema-de-maximización">El óptimo como problema de maximización</h3>
+<p>El nivel óptimo maximiza el beneficio neto <img src="https://latex.codecogs.com/png.latex?N(q)%20=%20B(q)%20-%20C(q)"> con <img src="https://latex.codecogs.com/png.latex?q%20%5Cge%200">. Si el óptimo es interior (<img src="https://latex.codecogs.com/png.latex?q%5E*%3E0">), cumple dos condiciones:</p>
 <ul>
-<li><strong>Beneficio marginal (BMg):</strong> el beneficio adicional que genera una unidad más de una actividad.</li>
-<li><strong>Coste marginal (CMg):</strong> el coste adicional que genera esa misma unidad.</li>
+<li><strong>Primer orden (necesaria):</strong> <img src="https://latex.codecogs.com/png.latex?N'(q%5E*)%20=%200">, es decir,</li>
 </ul>
-<p><strong>Regla de decisión marginal:</strong> conviene aumentar una actividad mientras el beneficio marginal supere al coste marginal, y conviene reducirla si el coste marginal supera al beneficio marginal. El nivel óptimo <img src="https://latex.codecogs.com/png.latex?q%5E*"> es aquel en el que ambos se igualan (o, si las variables son discretas, el último punto en el que el beneficio marginal sigue siendo al menos tan grande como el coste marginal):</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0Aq%5E*%20:%20%5Cquad%20%5Ctext%7BBMg%7D(q%5E*)%20=%20%5Ctext%7BCMg%7D(q%5E*)%0A"></p>
+<p><span id="eq-cpo"><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BBMg%7D(q%5E*)%20=%20%5Ctext%7BCMg%7D(q%5E*)%0A%5Ctag%7B1%7D"></span></p>
+<ul>
+<li><strong>Segundo orden:</strong> <img src="https://latex.codecogs.com/png.latex?N''(q%5E*)%20=%20B''(q%5E*)%20-%20C''(q%5E*)%20%3C%200">. Junto con la anterior, garantiza un máximo local: el BMg corta al CMg desde arriba. Si <img src="https://latex.codecogs.com/png.latex?N''%20%3C%200"> para todo <img src="https://latex.codecogs.com/png.latex?q">, el máximo es global.</li>
+</ul>
+<p>La igualdad por sí sola no basta: si el BMg corta al CMg desde abajo, el punto es un mínimo. Además, puede haber una <strong>solución de esquina</strong>: con <img src="https://latex.codecogs.com/png.latex?N"> cóncava, si <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D(0)%20%5Cle%20%5Ctext%7BCMg%7D(0)">, lo mejor es no realizar la actividad (<img src="https://latex.codecogs.com/png.latex?q%5E*=0">).</p>
 <div id="cell-fig-marginal" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Código</summary>
@@ -442,7 +462,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
 </div>
 </div>
 </div>
-<p><strong>Ejemplo numérico.</strong> Supón que <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D(q)%20=%20100%20-%206q"> y <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D(q)%20=%2010%20+%207q">, para unidades enteras de <img src="https://latex.codecogs.com/png.latex?q">:</p>
+<p><strong>Ejemplo numérico.</strong> Supón que <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D(q)%20=%20100%20-%206q"> y <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D(q)%20=%2010%20+%207q">. Para unidades enteras de <img src="https://latex.codecogs.com/png.latex?q">:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -503,16 +523,355 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
 </tr>
 </tbody>
 </table>
-<p>Mientras <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D%20%3E%20%5Ctext%7BCMg%7D"> cada unidad adicional aumenta el beneficio neto total, así que conviene seguir produciendo. En cuanto <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D"> supera a <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D"> (entre <img src="https://latex.codecogs.com/png.latex?q=6"> y <img src="https://latex.codecogs.com/png.latex?q=7"> en la tabla), seguir aumentando la cantidad reduce el beneficio neto. El óptimo exacto, igualando ambas funciones, es:</p>
-<p><img src="https://latex.codecogs.com/png.latex?%0A100%20-%206q%20=%2010%20+%207q%20%5C;%5CLongrightarrow%5C;%20q%5E%7B*%7D%20=%20%5Cfrac%7B90%7D%7B13%7D%20%5Capprox%206%7B,%7D9%0A"></p>
-<p>Como <img src="https://latex.codecogs.com/png.latex?q"> debe ser un número entero de unidades en este ejemplo, el óptimo práctico es <img src="https://latex.codecogs.com/png.latex?q=6">: la sexta unidad todavía suma 12 al beneficio neto, mientras que la séptima le resta 1. Redondear 6,9 a 7 sería un error; con variables discretas hay que comparar <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D"> y <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D"> unidad a unidad.</p>
+<p>Mientras <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D%20%3E%20%5Ctext%7BCMg%7D">, cada unidad adicional aumenta el beneficio neto total. En la séptima unidad el CMg ya supera al BMg.</p>
+<p><strong>Con <img src="https://latex.codecogs.com/png.latex?q"> continua</strong>, la Ecuación&nbsp;1 da:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A100%20-%206q%20=%2010%20+%207q%20%5C;%5CLongrightarrow%5C;%20q%5E%7B*%7D%20=%20%5Cfrac%7B90%7D%7B13%7D%20%5Capprox%206%7B,%7D92%0A"></p>
+<p>Es un máximo, porque <img src="https://latex.codecogs.com/png.latex?N''(q)%20=%20-6%20-%207%20=%20-13%20%3C%200">.</p>
+<p><strong>Con <img src="https://latex.codecogs.com/png.latex?q"> entera</strong>, el óptimo es <img src="https://latex.codecogs.com/png.latex?q=6">: la sexta unidad todavía suma 12 al beneficio neto, mientras que la séptima le resta 1. El beneficio neto acumulado es 267 con seis unidades y 266 con siete.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>¿Por qué no basta con redondear 6,92 a 7?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Porque un incremento no es lo mismo que una derivada. Por el teorema del valor medio, <img src="https://latex.codecogs.com/png.latex?C(q)%20-%20C(q-1)%20=%20C'(%5Cxi)"> para algún <img src="https://latex.codecogs.com/png.latex?%5Cxi"> entre <img src="https://latex.codecogs.com/png.latex?q-1"> y <img src="https://latex.codecogs.com/png.latex?q">; si <img src="https://latex.codecogs.com/png.latex?C"> es cuadrática, <img src="https://latex.codecogs.com/png.latex?%5Cxi"> es exactamente el punto medio, <img src="https://latex.codecogs.com/png.latex?q%20-%20%5Ctfrac%7B1%7D%7B2%7D">.</p>
+<p>Si los valores de la tabla son incrementos, el beneficio neto acumulado es <img src="https://latex.codecogs.com/png.latex?%0AN(q)%20=%20%5Csum_%7Bk=1%7D%5E%7Bq%7D%20(90%20-%2013k)%20=%2083%7B,%7D5%5C,q%20-%206%7B,%7D5%5C,q%5E2%20,%0A"> cuyo máximo continuo está en <img src="https://latex.codecogs.com/png.latex?83%7B,%7D5/13%20%5Capprox%206%7B,%7D42">, media unidad por debajo de 6,92. El entero más próximo es 6.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="el-coste-marginal-y-su-relación-con-los-demás-costes" class="level2">
+<h2 class="anchored" data-anchor-id="el-coste-marginal-y-su-relación-con-los-demás-costes">5. El coste marginal y su relación con los demás costes</h2>
+<p>Descompongamos el coste total en una parte fija y otra variable: <img src="https://latex.codecogs.com/png.latex?C(q)%20=%20F%20+%20V(q)">, con <img src="https://latex.codecogs.com/png.latex?V(0)%20=%200">. De aquí salen el <strong>coste medio</strong> <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMe%7D%20=%20C/q"> y el <strong>coste variable medio</strong> <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCVMe%7D%20=%20V/q">.</p>
+<section id="el-coste-fijo-no-afecta-al-coste-marginal" class="level3">
+<h3 class="anchored" data-anchor-id="el-coste-fijo-no-afecta-al-coste-marginal">El coste fijo no afecta al coste marginal</h3>
+<p>Como <img src="https://latex.codecogs.com/png.latex?F"> es constante, desaparece al derivar:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BCMg%7D(q)%20=%20%5Cfrac%7Bd%7D%7Bdq%7D%5Cbigl%5BF%20+%20V(q)%5Cbigr%5D%20=%20V'(q)%0A"></p>
+<p>Por eso los costes fijos no cambian la condición de la Ecuación&nbsp;1. Sí pueden influir en la decisión de emprender o no la actividad, si todavía son evitables. Los que ya no se pueden recuperar (<strong>costes hundidos</strong>) deben ignorarse.</p>
+<p>A la inversa, integrando el coste marginal se recupera el coste variable, que es el área bajo la curva de CMg:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AV(q)%20=%20%5Cint_0%5Eq%20%5Ctext%7BCMg%7D(t)%5C,dt%0A"></p>
+</section>
+<section id="el-coste-marginal-corta-al-coste-medio-en-su-mínimo" class="level3">
+<h3 class="anchored" data-anchor-id="el-coste-marginal-corta-al-coste-medio-en-su-mínimo">El coste marginal corta al coste medio en su mínimo</h3>
+<p>Aplicando la regla del cociente a <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMe%7D(q)%20=%20C(q)/q">:</p>
+<p><span id="eq-cme"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bd%5C,%5Ctext%7BCMe%7D%7D%7Bdq%7D%20=%20%5Cfrac%7Bq%5C,C'(q)%20-%20C(q)%7D%7Bq%5E2%7D%0A=%20%5Cfrac%7B%5Ctext%7BCMg%7D(q)%20-%20%5Ctext%7BCMe%7D(q)%7D%7Bq%7D%0A%5Ctag%7B2%7D"></span></p>
+<p>El signo depende solo de la diferencia entre el coste marginal y el medio:</p>
+<ul>
+<li>Si <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D%20%3C%20%5Ctext%7BCMe%7D">, el coste medio <strong>decrece</strong>.</li>
+<li>Si <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D%20%3E%20%5Ctext%7BCMe%7D">, el coste medio <strong>crece</strong>.</li>
+<li>Si <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D%20=%20%5Ctext%7BCMe%7D">, el coste medio tiene un punto crítico, que es un mínimo si el CMg es creciente en él.</li>
+</ul>
+<p>Ocurre lo mismo con las notas: si la del último examen está por debajo de tu media, la media baja; si está por encima, sube. El resultado vale también para el CVMe, ya que <img src="https://latex.codecogs.com/png.latex?d%5C,%5Ctext%7BCVMe%7D/dq%20=%20(%5Ctext%7BCMg%7D%20-%20%5Ctext%7BCVMe%7D)/q">.</p>
+<p><strong>Ejemplo.</strong> Sea <img src="https://latex.codecogs.com/png.latex?C(q)%20=%20q%5E3%20-%206q%5E2%20+%2015q%20+%2032">. Entonces:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Baligned%7D%0A%5Ctext%7BCMg%7D%20&amp;=%203q%5E2%20-%2012q%20+%2015%20%5C%5C%0A%5Ctext%7BCVMe%7D%20&amp;=%20q%5E2%20-%206q%20+%2015%20%5C%5C%0A%5Ctext%7BCMe%7D%20&amp;=%20q%5E2%20-%206q%20+%2015%20+%20%5Cfrac%7B32%7D%7Bq%7D%0A%5Cend%7Baligned%7D%0A"></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Curva</th>
+<th style="text-align: right;">Mínimo en</th>
+<th style="text-align: right;">Valor de la curva</th>
+<th style="text-align: right;">CMg en ese punto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">CMg</td>
+<td style="text-align: right;"><img src="https://latex.codecogs.com/png.latex?q=2"></td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CVMe</td>
+<td style="text-align: right;"><img src="https://latex.codecogs.com/png.latex?q=3"></td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">CMe</td>
+<td style="text-align: right;"><img src="https://latex.codecogs.com/png.latex?q=4"></td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">15</td>
+</tr>
+</tbody>
+</table>
+<div id="cell-fig-costes" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> np</span>
+<span id="cb3-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb3-3"></span>
+<span id="cb3-4">q <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.linspace(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.8</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">300</span>)</span>
+<span id="cb3-5">cmg <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> q<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">12</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> q <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">15</span></span>
+<span id="cb3-6">cvme <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> q<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> q <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">15</span></span>
+<span id="cb3-7">cme <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> cvme <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">32</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> q</span>
+<span id="cb3-8"></span>
+<span id="cb3-9">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>))</span>
+<span id="cb3-10">ax.plot(q, cmg, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c0392b"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CMg"</span>)</span>
+<span id="cb3-11">ax.plot(q, cme, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2c3e50"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CMe"</span>)</span>
+<span id="cb3-12">ax.plot(q, cvme, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2980b9"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CVMe"</span>)</span>
+<span id="cb3-13">ax.scatter([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>], [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">15</span>], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"black"</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>)</span>
+<span id="cb3-14">ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"mín. CVMe"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">14</span>))</span>
+<span id="cb3-15">ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"mín. CMe"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">15</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">14</span>))</span>
+<span id="cb3-16">ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Cantidad (q)"</span>)</span>
+<span id="cb3-17">ax.set_ylabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Coste por unidad"</span>)</span>
+<span id="cb3-18">ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>)</span>
+<span id="cb3-19">ax.set_ylim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">50</span>)</span>
+<span id="cb3-20">ax.set_title(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Coste marginal y costes medios"</span>)</span>
+<span id="cb3-21">ax.legend(loc<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"upper center"</span>)</span>
+<span id="cb3-22">plt.tight_layout()</span>
+<span id="cb3-23">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-costes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-costes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos_files/figure-html/fig-costes-output-1.png" width="567" height="470" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-costes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio en sus respectivos mínimos
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="elasticidad-del-coste" class="level3">
+<h3 class="anchored" data-anchor-id="elasticidad-del-coste">Elasticidad del coste</h3>
+<p>La <strong>elasticidad del coste</strong> respecto a la producción indica en qué porcentaje aumenta el coste cuando la producción crece un 1 %:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cvarepsilon_C%20=%20%5Cfrac%7Bd%20%5Cln%20C%7D%7Bd%20%5Cln%20q%7D%20=%20%5Cfrac%7BdC%7D%7Bdq%7D%5C,%5Cfrac%7Bq%7D%7BC%7D%0A=%20%5Cfrac%7B%5Ctext%7BCMg%7D%7D%7B%5Ctext%7BCMe%7D%7D%0A"></p>
+<p>Según la Ecuación&nbsp;2, <img src="https://latex.codecogs.com/png.latex?%5Cvarepsilon_C%20%3C%201"> equivale a que el coste medio sea decreciente. Cuando todos los factores son variables (largo plazo), eso significa que hay <strong>economías de escala</strong>; con <img src="https://latex.codecogs.com/png.latex?%5Cvarepsilon_C%20%3E%201"> hay deseconomías.</p>
+</section>
+<section id="coste-marginal-y-productividad" class="level3">
+<h3 class="anchored" data-anchor-id="coste-marginal-y-productividad">Coste marginal y productividad</h3>
+<p>Si el único factor variable es el trabajo, con salario <img src="https://latex.codecogs.com/png.latex?w"> y producción <img src="https://latex.codecogs.com/png.latex?q%20=%20f(L)">, el coste es <img src="https://latex.codecogs.com/png.latex?C%20=%20F%20+%20wL">. Por la regla de la cadena:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BCMg%7D%20=%20%5Cfrac%7BdC%7D%7BdL%7D%5C,%5Cfrac%7BdL%7D%7Bdq%7D%20=%20%5Cfrac%7Bw%7D%7Bf'(L)%7D%20=%20%5Cfrac%7Bw%7D%7B%5Ctext%7BPMg%7D_L%7D%0A"></p>
+<p>El coste marginal es inversamente proporcional al producto marginal: los <strong>rendimientos decrecientes</strong> (<img src="https://latex.codecogs.com/png.latex?%5Ctext%7BPMg%7D_L"> a la baja) implican un <strong>coste marginal creciente</strong>. Además, si dos bienes se producen con el mismo trabajo, <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D_X/%5Ctext%7BCMg%7D_Y%20=%20%5Ctext%7BPMg%7D_Y/%5Ctext%7BPMg%7D_X">, que es la expresión hallada para la RMT:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BRMT%7D_%7BX,Y%7D%20=%20%5Cfrac%7B%5Ctext%7BCMg%7D_X%7D%7B%5Ctext%7BCMg%7D_Y%7D%0A"></p>
+<p>La pendiente de la FPP es, por tanto, un cociente de costes marginales. Las curvas de costes se desarrollan en <a href="../../economia/microeconomia/04-teoria-produccion-costes.html">Teoría de la producción y los costes</a>.</p>
+</section>
+</section>
+<section id="qué-más-se-deduce-de-la-condición-marginal" class="level2">
+<h2 class="anchored" data-anchor-id="qué-más-se-deduce-de-la-condición-marginal">6. Qué más se deduce de la condición marginal</h2>
+<section id="ingreso-marginal-precio-y-elasticidad" class="level3">
+<h3 class="anchored" data-anchor-id="ingreso-marginal-precio-y-elasticidad">Ingreso marginal, precio y elasticidad</h3>
+<p>Para una empresa, el beneficio de producir es el ingreso <img src="https://latex.codecogs.com/png.latex?I(q)%20=%20p(q)%5C,q">, donde <img src="https://latex.codecogs.com/png.latex?p(q)"> es el precio al que puede vender <img src="https://latex.codecogs.com/png.latex?q"> unidades. Con la regla del producto:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BIMg%7D%20=%20p%20+%20q%5C,%5Cfrac%7Bdp%7D%7Bdq%7D%20=%20p%5Cleft(1%20-%20%5Cfrac%7B1%7D%7B%7C%5Cvarepsilon%7C%7D%5Cright),%0A%5Cqquad%20%5Cvarepsilon%20=%20%5Cfrac%7Bdq%7D%7Bdp%7D%5C,%5Cfrac%7Bp%7D%7Bq%7D%0A"></p>
+<p>donde <img src="https://latex.codecogs.com/png.latex?%5Cvarepsilon%20%3C%200"> es la elasticidad-precio de la demanda. Vender una unidad más aporta su precio, pero obliga a rebajar todas las demás. Al igualar <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BIMg%7D%20=%20%5Ctext%7BCMg%7D"> aparecen dos casos:</p>
+<ul>
+<li><strong>Empresa precio-aceptante</strong> (<img src="https://latex.codecogs.com/png.latex?dp/dq%20=%200">): <img src="https://latex.codecogs.com/png.latex?p%20=%20%5Ctext%7BCMg%7D">.</li>
+<li><strong>Empresa con poder de mercado:</strong> el margen relativo sobre el coste es el <strong>índice de Lerner</strong>,</li>
+</ul>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bp%20-%20%5Ctext%7BCMg%7D%7D%7Bp%7D%20=%20%5Cfrac%7B1%7D%7B%7C%5Cvarepsilon%7C%7D%0A"></p>
+<p>Cuanto menos elástica es la demanda, mayor es el margen. Con un coste marginal positivo, la empresa siempre elige un punto donde <img src="https://latex.codecogs.com/png.latex?%7C%5Cvarepsilon%7C%20%3E%201">. Ambos casos se tratan en <a href="../../economia/microeconomia/05-estructuras-de-mercado.html">Estructuras de mercado</a>.</p>
+</section>
+<section id="cómo-cambia-el-óptimo-estática-comparativa" class="level3">
+<h3 class="anchored" data-anchor-id="cómo-cambia-el-óptimo-estática-comparativa">Cómo cambia el óptimo: estática comparativa</h3>
+<p>Supón que cada unidad paga un impuesto <img src="https://latex.codecogs.com/png.latex?t">. La condición de primer orden pasa a ser <img src="https://latex.codecogs.com/png.latex?B'(q%5E*)%20=%20C'(q%5E*)%20+%20t">. Derivándola respecto a <img src="https://latex.codecogs.com/png.latex?t">, con <img src="https://latex.codecogs.com/png.latex?q%5E*"> como función de <img src="https://latex.codecogs.com/png.latex?t">, y despejando:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bdq%5E*%7D%7Bdt%7D%20=%20%5Cfrac%7B1%7D%7BB''(q%5E*)%20-%20C''(q%5E*)%7D%20%3C%200%0A"></p>
+<p>El signo lo garantiza la condición de segundo orden. En el ejemplo de la sección 4, con <img src="https://latex.codecogs.com/png.latex?q"> continua, <img src="https://latex.codecogs.com/png.latex?dq%5E*/dt%20=%20-1/13">: un impuesto de 13 por unidad reduce la cantidad óptima en una unidad, de 6,92 a 5,92.</p>
+<p>¿Y cuánto cae el beneficio neto máximo <img src="https://latex.codecogs.com/png.latex?N%5E*(t)%20=%20B(q%5E*)%20-%20C(q%5E*)%20-%20t%5C,q%5E*">?</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7BdN%5E*%7D%7Bdt%7D%20=%20%5Cunderbrace%7B%5Cbigl%5BB'%20-%20C'%20-%20t%5Cbigr%5D%7D_%7B=%5C,0%7D%5Cfrac%7Bdq%5E*%7D%7Bdt%7D%20-%20q%5E*%20=%20-q%5E*%0A"></p>
+<p>Es el <strong>teorema de la envolvente</strong>: para un cambio pequeño, el ajuste de <img src="https://latex.codecogs.com/png.latex?q%5E*"> no tiene efecto de primer orden y solo cuenta el efecto directo.</p>
+</section>
+<section id="el-coste-de-oportunidad-como-precio-sombra" class="level3">
+<h3 class="anchored" data-anchor-id="el-coste-de-oportunidad-como-precio-sombra">El coste de oportunidad como precio sombra</h3>
+<p>Cerramos el círculo con la escasez. Hay que repartir una cantidad fija <img src="https://latex.codecogs.com/png.latex?R"> de un recurso entre <img src="https://latex.codecogs.com/png.latex?n"> usos, con beneficios <img src="https://latex.codecogs.com/png.latex?B_i(x_i)"> crecientes y cóncavos:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cmax_%7Bx_1,%5Cdots,x_n%7D%20%5Csum_%7Bi=1%7D%5E%7Bn%7D%20B_i(x_i)%0A%5Cquad%20%5Ctext%7Bsujeto%20a%7D%20%5Cquad%20%5Csum_%7Bi=1%7D%5E%7Bn%7D%20x_i%20=%20R%0A"></p>
+<p>Con el lagrangiano <img src="https://latex.codecogs.com/png.latex?%5Cmathcal%7BL%7D%20=%20%5Csum_i%20B_i(x_i)%20+%20%5Clambda%5C,(R%20-%20%5Csum_i%20x_i)">, las condiciones de primer orden de una solución interior son:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AB_1'(x_1%5E*)%20=%20B_2'(x_2%5E*)%20=%20%5Cdots%20=%20B_n'(x_n%5E*)%20=%20%5Clambda%0A"></p>
+<p>Es el <strong>principio equimarginal</strong>: en el óptimo, la última unidad del recurso rinde lo mismo en todos sus usos. Si no fuera así, convendría trasladar recurso de donde rinde menos a donde rinde más.</p>
+<p>El multiplicador <img src="https://latex.codecogs.com/png.latex?%5Clambda"> es el <strong>precio sombra</strong> del recurso: lo que aumentaría el beneficio máximo si se dispusiera de un poco más, <img src="https://latex.codecogs.com/png.latex?%5Clambda%20=%20dB%5E*/dR">. También es su coste de oportunidad marginal, porque mide lo que se pierde al retirarlo de cualquier otro uso. La misma lógica explica la elección óptima en la <a href="../../economia/microeconomia/03-teoria-del-consumidor.html">teoría del consumidor</a>.</p>
+</section>
 </section>
 <section id="en-síntesis" class="level2">
 <h2 class="anchored" data-anchor-id="en-síntesis">En síntesis</h2>
 <ul>
-<li>La escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad.</li>
-<li>La frontera de posibilidades de producción representa gráficamente la escasez: su pendiente mide el coste de oportunidad y su forma cóncava refleja el coste de oportunidad creciente.</li>
-<li>El análisis marginal —comparar beneficio marginal con coste marginal— es la herramienta básica para encontrar el nivel óptimo de cualquier actividad económica, y reaparecerá en casi todos los bloques siguientes (teoría del consumidor, de la empresa, de los mercados de factores…).</li>
+<li>La escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad. Su versión marginal es el precio sombra <img src="https://latex.codecogs.com/png.latex?%5Clambda"> del recurso escaso.</li>
+<li>La pendiente de la FPP, en valor absoluto, es la RMT, igual al cociente de costes marginales. La concavidad de la frontera refleja un coste de oportunidad creciente.</li>
+<li>Un óptimo interior exige <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D%20=%20%5Ctext%7BCMg%7D"> y que el BMg corte al CMg desde arriba. Con unidades enteras hay que comparar unidad a unidad.</li>
+<li>El coste marginal no depende de los costes fijos, corta al coste medio en su mínimo y es inversamente proporcional al producto marginal.</li>
+<li>De la misma condición salen <img src="https://latex.codecogs.com/png.latex?p%20=%20%5Ctext%7BCMg%7D"> en competencia, el índice de Lerner con poder de mercado y la respuesta del óptimo a un impuesto.</li>
 </ul>
 
 
@@ -521,7 +880,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Oferta, demanda y equilibrio de mercado</title>
@@ -549,7 +908,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Teoría del consumidor</title>
@@ -572,7 +931,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/03-teoria-del-consumidor.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de la producción y los costes</title>
@@ -600,7 +959,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/04-teoria-produccion-costes.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Estructuras de mercado</title>
@@ -623,7 +982,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/05-estructuras-de-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de juegos (introducción a la interacción estratégica)</title>
@@ -645,7 +1004,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/06-teoria-de-juegos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Mercado de factores</title>
@@ -666,7 +1025,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/07-mercado-de-factores.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Eficiencia, bienestar y fallos de mercado</title>
@@ -689,7 +1048,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Intervención del Estado</title>
@@ -711,7 +1070,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/09-intervencion-del-estado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Elección bajo incertidumbre</title>
@@ -734,7 +1093,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/10-eleccion-bajo-incertidumbre.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Equilibrio general y eficiencia</title>
@@ -758,7 +1117,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/11-equilibrio-general-eficiencia.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Economía del comportamiento</title>
@@ -781,7 +1140,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/12-economia-del-comportamiento.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Comercio internacional: ventaja comparativa</title>
@@ -804,7 +1163,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 <item>
   <title>Subastas y diseño de mecanismos</title>
@@ -827,7 +1186,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/14-subastas-diseno-mecanismos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
 </item>
 </channel>
 </rss>

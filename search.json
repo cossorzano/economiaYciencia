@@ -1,5 +1,95 @@
 [
   {
+    "objectID": "economia/index.html",
+    "href": "economia/index.html",
+    "title": "Economía",
+    "section": "",
+    "text": "Apuntes de economía, organizados en los siguientes bloques:\n\nMicroeconomía: teoría del consumidor, de la empresa, mercados y fallos de mercado.\nMacroeconomía: crecimiento, ciclos económicos, política fiscal y monetaria.\nPremios Nobel de Economía: resúmenes de las aportaciones premiadas cada año.",
+    "crumbs": [
+      "Inicio",
+      "Economía"
+    ]
+  },
+  {
+    "objectID": "economia/microeconomia/index.html",
+    "href": "economia/microeconomia/index.html",
+    "title": "Microeconomía",
+    "section": "",
+    "text": "Apuntes sobre teoría del consumidor, teoría de la empresa, estructuras de mercado y fallos de mercado, organizados siguiendo este temario:\n\nFundamentos y conceptos básicos\nOferta, demanda y equilibrio de mercado\nTeoría del consumidor\nTeoría de la producción y los costes\nEstructuras de mercado\nTeoría de juegos\nMercado de factores\nEficiencia, bienestar y fallos de mercado\nIntervención del Estado\nElección bajo incertidumbre\nEquilibrio general y eficiencia\nEconomía del comportamiento\nComercio internacional: ventaja comparativa\nSubastas y diseño de mecanismos\n\n\n\n\n\n\n\n\n\n\nFundamentos y conceptos básicos\n\n\n\n\n14 minutos\n\n\n\n\n\n\nOferta, demanda y equilibrio de mercado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nTeoría del consumidor\n\n\n\n\n1 minutos\n\n\n\n\n\n\nTeoría de la producción y los costes\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEstructuras de mercado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nTeoría de juegos (introducción a la interacción estratégica)\n\n\n\n\n1 minutos\n\n\n\n\n\n\nMercado de factores\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEficiencia, bienestar y fallos de mercado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nIntervención del Estado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nElección bajo incertidumbre\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEquilibrio general y eficiencia\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEconomía del comportamiento\n\n\n\n\n1 minutos\n\n\n\n\n\n\nComercio internacional: ventaja comparativa\n\n\n\n\n1 minutos\n\n\n\n\n\n\nSubastas y diseño de mecanismos\n\n\n\n\n1 minutos\n\n\n\n\nNo hay resultados",
+    "crumbs": [
+      "Inicio",
+      "Microeconomía",
+      "Microeconomía"
+    ]
+  },
+  {
+    "objectID": "economia/microeconomia/09-intervencion-del-estado.html",
+    "href": "economia/microeconomia/09-intervencion-del-estado.html",
+    "title": "Intervención del Estado",
+    "section": "",
+    "text": "Controles de precios: precios máximos y mínimos (y sus efectos en la escasez o el excedente).\nImpuestos y subvenciones: incidencia fiscal (quién soporta realmente la carga) y pérdida irrecuperable de eficiencia.\nPolítica de competencia y regulación: defensa de la competencia frente a monopolios y prácticas colusorias."
+  },
+  {
+    "objectID": "economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html",
+    "href": "economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html",
+    "title": "Eficiencia, bienestar y fallos de mercado",
+    "section": "",
+    "text": "Excedente del consumidor y del productor: medición del bienestar económico y el primer teorema del bienestar.\nExternalidades: costes o beneficios externos (positivas y negativas, como la contaminación); soluciones privadas (teorema de Coase) y públicas (impuestos pigouvianos, subsidios, regulación).\nBienes públicos y recursos comunes: no rivalidad y no exclusión; el problema del polizón (free-rider) y la tragedia de los comunes.\nInformación asimétrica: selección adversa (por ejemplo, el mercado de los “limones”) y riesgo moral (moral hazard); mecanismos de señalización y cribado."
+  },
+  {
+    "objectID": "economia/microeconomia/12-economia-del-comportamiento.html",
+    "href": "economia/microeconomia/12-economia-del-comportamiento.html",
+    "title": "Economía del comportamiento",
+    "section": "",
+    "text": "Racionalidad limitada y heurísticos de decisión.\nSesgos cognitivos: aversión a la pérdida, sesgo de statu quo, descuento hiperbólico.\nTeoría de la perspectiva (Kahneman y Tversky) frente a la utilidad esperada.\nAplicaciones: arquitectura de decisión (nudges), ahorro y autocontrol."
+  },
+  {
+    "objectID": "economia/microeconomia/03-teoria-del-consumidor.html",
+    "href": "economia/microeconomia/03-teoria-del-consumidor.html",
+    "title": "Teoría del consumidor",
+    "section": "",
+    "text": "Preferencias y utilidad: curvas de indiferencia, relación marginal de sustitución (RMS) y utilidad marginal decreciente.\nRestricción presupuestaria: el conjunto de cestas de consumo asequibles dados los precios y la renta.\nElección óptima del consumidor: maximización de la utilidad sujeta a la restricción presupuestaria.\nEfecto renta y efecto sustitución: cómo responde el consumo ante un cambio en los precios (bienes ordinarios, Giffen, etc.)."
+  },
+  {
+    "objectID": "economia/microeconomia/07-mercado-de-factores.html",
+    "href": "economia/microeconomia/07-mercado-de-factores.html",
+    "title": "Mercado de factores",
+    "section": "",
+    "text": "Mercado de trabajo: demanda de trabajo (valor del producto marginal), oferta de trabajo (disyuntiva ocio-consumo) y determinación de salarios.\nCapital y tierra: tipos de interés, rentas económicas y valoración de activos."
+  },
+  {
+    "objectID": "economia/microeconomia/14-subastas-diseno-mecanismos.html",
+    "href": "economia/microeconomia/14-subastas-diseno-mecanismos.html",
+    "title": "Subastas y diseño de mecanismos",
+    "section": "",
+    "text": "Tipos de subasta: inglesa, holandesa, de primer precio y de segundo precio (Vickrey).\nEquivalencia de ingresos y estrategias óptimas de puja.\nDiseño de mecanismos: compatibilidad de incentivos y principio de revelación.\nAplicaciones: subastas de espectro, contratación pública."
+  },
+  {
+    "objectID": "economia/microeconomia/10-eleccion-bajo-incertidumbre.html",
+    "href": "economia/microeconomia/10-eleccion-bajo-incertidumbre.html",
+    "title": "Elección bajo incertidumbre",
+    "section": "",
+    "text": "Utilidad esperada: axiomas de von Neumann-Morgenstern y sus límites (paradoja de Allais).\nAversión al riesgo: funciones de utilidad cóncavas, equivalente cierto y prima de riesgo.\nMercados de seguros: demanda de seguro, deducibles y coaseguro.\nDiversificación y elección de cartera: introducción a la relación rentabilidad-riesgo."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Apuntes de Economía y Ciencia",
+    "section": "",
+    "text": "Bienvenido/a a este cuaderno de apuntes, organizado en dos grandes bloques:\n\n\n📈 Economía\nMicroeconomía, macroeconomía y los premios Nobel de Economía.\n\n\n🔬 Ciencia\nPolítica científica e impacto económico de la ciencia.\n\n\nLos apuntes se van ampliando con nuevas entradas dentro de cada tema. Usa el menú superior o la barra lateral de cada sección para navegar."
+  },
+  {
+    "objectID": "ciencia/index.html",
+    "href": "ciencia/index.html",
+    "title": "Ciencia",
+    "section": "",
+    "text": "Apuntes sobre ciencia desde una perspectiva económica y de política pública, organizados en:\n\nPolítica científica: financiación de la investigación, evaluación científica, instituciones.\nImpacto económico de la ciencia: retornos de la I+D, innovación y crecimiento.",
+    "crumbs": [
+      "Inicio",
+      "Ciencia"
+    ]
+  },
+  {
     "objectID": "ciencia/politica-cientifica/index.html",
     "href": "ciencia/politica-cientifica/index.html",
     "title": "Política científica",
@@ -24,6 +114,39 @@
     ]
   },
   {
+    "objectID": "economia/premios-nobel/index.html",
+    "href": "economia/premios-nobel/index.html",
+    "title": "Premios Nobel de Economía",
+    "section": "",
+    "text": "Resúmenes de las aportaciones de los galardonados con el Premio en Ciencias Económicas en memoria de Alfred Nobel.\n\n\n\n\n\n\n\n\nNo hay resultados",
+    "crumbs": [
+      "Inicio",
+      "Premios Nobel de Economía",
+      "Premios Nobel de Economía"
+    ]
+  },
+  {
+    "objectID": "economia/microeconomia/06-teoria-de-juegos.html",
+    "href": "economia/microeconomia/06-teoria-de-juegos.html",
+    "title": "Teoría de juegos (introducción a la interacción estratégica)",
+    "section": "",
+    "text": "Elementos de un juego: jugadores, estrategias y pagos.\nEstrategia dominante y equilibrio de Nash: predicción de resultados en situaciones de interdependencia (por ejemplo, el dilema del prisionero).\nJuegos repetidos y secuenciales: amenazas creíbles e inducción hacia atrás."
+  },
+  {
+    "objectID": "economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html",
+    "href": "economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html",
+    "title": "Oferta, demanda y equilibrio de mercado",
+    "section": "",
+    "text": "La demanda: ley de la demanda, determinantes (renta, gustos, precios de bienes relacionados, expectativas) y desplazamientos frente a movimientos a lo largo de la curva.\nLa oferta: ley de la oferta, determinantes (costes de producción, tecnología, expectativas, número de vendedores).\nEquilibrio de mercado: determinación del precio y cantidad de equilibrio; situaciones de exceso de oferta (excedente) y exceso de demanda (escasez).\nElasticidades:\n\nElasticidad-precio de la demanda y de la oferta.\nElasticidad-renta (bienes normales, inferiores y de lujo).\nElasticidad cruzada (bienes sustitutivos y complementarios)."
+  },
+  {
+    "objectID": "economia/microeconomia/04-teoria-produccion-costes.html",
+    "href": "economia/microeconomia/04-teoria-produccion-costes.html",
+    "title": "Teoría de la producción y los costes",
+    "section": "",
+    "text": "La función de producción: relación entre factores productivos (trabajo, capital) y cantidad producida.\nCorto y largo plazo: ley de los rendimientos marginales decrecientes (corto plazo) y rendimientos a escala (largo plazo: crecientes, constantes y decrecientes).\nCostes de producción:\n\nCostes fijos, variables y totales.\nCostes medios y coste marginal.\nRelación entre costes a corto y largo plazo (economías y deseconomías de escala).\n\nMaximización de beneficios: la regla general de producción (\\(IMg = CMg\\))."
+  },
+  {
     "objectID": "economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html",
     "href": "economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html",
     "title": "Comercio internacional: ventaja comparativa",
@@ -31,23 +154,18 @@
     "text": "Ventaja absoluta frente a ventaja comparativa: el modelo ricardiano.\nGanancias del comercio y términos de intercambio.\nModelo de Heckscher-Ohlin: dotaciones de factores y patrones de comercio.\nAranceles, cuotas y proteccionismo: argumentos a favor y en contra."
   },
   {
-    "objectID": "economia/microeconomia/index.html",
-    "href": "economia/microeconomia/index.html",
-    "title": "Microeconomía",
+    "objectID": "economia/microeconomia/11-equilibrio-general-eficiencia.html",
+    "href": "economia/microeconomia/11-equilibrio-general-eficiencia.html",
+    "title": "Equilibrio general y eficiencia",
     "section": "",
-    "text": "Apuntes sobre teoría del consumidor, teoría de la empresa, estructuras de mercado y fallos de mercado, organizados siguiendo este temario:\n\nFundamentos y conceptos básicos\nOferta, demanda y equilibrio de mercado\nTeoría del consumidor\nTeoría de la producción y los costes\nEstructuras de mercado\nTeoría de juegos\nMercado de factores\nEficiencia, bienestar y fallos de mercado\nIntervención del Estado\nElección bajo incertidumbre\nEquilibrio general y eficiencia\nEconomía del comportamiento\nComercio internacional: ventaja comparativa\nSubastas y diseño de mecanismos\n\n\n\n\n\n\n\n\n\n\nFundamentos y conceptos básicos\n\n\n\n\n7 minutos\n\n\n\n\n\n\nOferta, demanda y equilibrio de mercado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nTeoría del consumidor\n\n\n\n\n1 minutos\n\n\n\n\n\n\nTeoría de la producción y los costes\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEstructuras de mercado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nTeoría de juegos (introducción a la interacción estratégica)\n\n\n\n\n1 minutos\n\n\n\n\n\n\nMercado de factores\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEficiencia, bienestar y fallos de mercado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nIntervención del Estado\n\n\n\n\n1 minutos\n\n\n\n\n\n\nElección bajo incertidumbre\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEquilibrio general y eficiencia\n\n\n\n\n1 minutos\n\n\n\n\n\n\nEconomía del comportamiento\n\n\n\n\n1 minutos\n\n\n\n\n\n\nComercio internacional: ventaja comparativa\n\n\n\n\n1 minutos\n\n\n\n\n\n\nSubastas y diseño de mecanismos\n\n\n\n\n1 minutos\n\n\n\n\nNo hay resultados",
-    "crumbs": [
-      "Inicio",
-      "Microeconomía",
-      "Microeconomía"
-    ]
+    "text": "Equilibrio general walrasiano frente a equilibrio parcial: interdependencia entre mercados.\nCaja de Edgeworth: intercambio puro y curva de contrato.\nPrimer teorema del bienestar: todo equilibrio competitivo es eficiente en el sentido de Pareto.\nSegundo teorema del bienestar: redistribución mediante transferencias de dotaciones iniciales.\nLímites del enfoque: mercados incompletos y fallos de mercado."
   },
   {
     "objectID": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html",
     "href": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html",
     "title": "Fundamentos y conceptos básicos",
     "section": "",
-    "text": "La microeconomía estudia cómo individuos, empresas y mercados toman decisiones ante la escasez de recursos. Este primer bloque introduce los conceptos que sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la frontera de posibilidades de producción y el análisis marginal."
+    "text": "La microeconomía estudia cómo individuos, empresas y mercados toman decisiones ante la escasez de recursos. Este primer bloque introduce los conceptos que sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la frontera de posibilidades de producción y el análisis marginal.\nPara seguir los desarrollos basta con saber derivar funciones de una variable; en algún punto se usan también derivadas parciales, una integral y un multiplicador de Lagrange."
   },
   {
     "objectID": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#escasez-y-elección",
@@ -68,49 +186,35 @@
     "href": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#la-frontera-de-posibilidades-de-producción-fpp",
     "title": "Fundamentos y conceptos básicos",
     "section": "3. La frontera de posibilidades de producción (FPP)",
-    "text": "3. La frontera de posibilidades de producción (FPP)\nLa frontera de posibilidades de producción (FPP) representa, de forma simplificada, las combinaciones máximas de dos bienes que una economía puede producir dados unos recursos y una tecnología fijos. Se construye bajo tres supuestos:\n\nSolo se producen dos bienes (para poder representarlo en un plano).\nLos recursos y la tecnología están dados y son fijos.\nLos recursos se emplean de forma plena y eficiente.\n\n\n\nCódigo\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nx = np.linspace(0, 10, 200)\ny = np.sqrt(100 - x**2)\n\nfig, ax = plt.subplots(figsize=(6, 5))\nax.plot(x, y, color=\"#2c3e50\", linewidth=2, label=\"FPP\")\nax.fill_between(x, y, color=\"#2c3e50\", alpha=0.05)\n\nax.scatter([6], [8], color=\"#c0392b\", zorder=5)\nax.annotate(\"A (eficiente)\", (6, 8), textcoords=\"offset points\", xytext=(10, 8))\n\nax.scatter([4], [4], color=\"#2980b9\", zorder=5)\nax.annotate(\"B (ineficiente)\", (4, 4), textcoords=\"offset points\", xytext=(10, -4))\n\nax.scatter([8], [9], color=\"#7f8c8d\", zorder=5)\nax.annotate(\"C (inalcanzable)\", (8, 9), textcoords=\"offset points\", xytext=(-10, 10))\n\nax.set_xlabel(\"Bien X\")\nax.set_ylabel(\"Bien Y\")\nax.set_xlim(0, 11)\nax.set_ylim(0, 11.5)\nax.set_title(\"Frontera de posibilidades de producción\")\nax.legend(loc=\"lower left\")\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigura 1: Frontera de posibilidades de producción: puntos eficientes, ineficientes e inalcanzables\n\n\n\n\n\nEn Figura 1 se distinguen tres tipos de puntos:\n\nA, sobre la frontera: combinación eficiente. Todos los recursos se usan y no se puede producir más de un bien sin producir menos del otro.\nB, por debajo de la frontera: combinación ineficiente. Hay recursos desempleados o mal asignados; se podría producir más de ambos bienes sin coste adicional.\nC, por encima de la frontera: combinación inalcanzable con los recursos y la tecnología actuales.\n\n\nCoste de oportunidad y pendiente de la FPP\nLa pendiente de la FPP en un punto mide el coste de oportunidad de producir una unidad adicional del bien representado en el eje horizontal, en términos del bien del eje vertical. Esta pendiente se conoce como relación marginal de transformación (RMT):\n\\[\n\\text{RMT}_{X,Y} = -\\frac{\\Delta Y}{\\Delta X} \\Bigg|_{\\text{sobre la FPP}}\n\\]\nLa FPP de Figura 1 es cóncava (vista desde el origen): a medida que se producen más unidades del bien X, hay que renunciar a cantidades crecientes del bien Y. Esto refleja la ley del coste de oportunidad creciente: los recursos no son perfectamente adaptables entre ambos usos, por lo que al desplazar recursos de un bien a otro primero se reasignan los menos especializados y después los más especializados en la producción original, cada vez a mayor coste.\n\n\nCrecimiento económico y desplazamientos de la FPP\nUn aumento en la cantidad de recursos disponibles (más trabajo, más capital) o una mejora tecnológica desplazan la FPP completa hacia afuera: lo que antes era inalcanzable (como el punto C) pasa a ser factible. Por el contrario, la destrucción de recursos (por ejemplo, una catástrofe) desplaza la frontera hacia adentro."
+    "text": "3. La frontera de posibilidades de producción (FPP)\nLa frontera de posibilidades de producción (FPP) representa, de forma simplificada, las combinaciones máximas de dos bienes que una economía puede producir dados unos recursos y una tecnología fijos. Se construye bajo tres supuestos:\n\nSolo se producen dos bienes (para poder representarlo en un plano).\nLos recursos y la tecnología están dados y son fijos.\nLos recursos se emplean de forma plena y eficiente.\n\n\n\nCódigo\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nx = np.linspace(0, 10, 200)\ny = np.sqrt(100 - x**2)\n\nfig, ax = plt.subplots(figsize=(6, 5))\nax.plot(x, y, color=\"#2c3e50\", linewidth=2, label=\"FPP\")\nax.fill_between(x, y, color=\"#2c3e50\", alpha=0.05)\n\nax.scatter([6], [8], color=\"#c0392b\", zorder=5)\nax.annotate(\"A (eficiente)\", (6, 8), textcoords=\"offset points\", xytext=(10, 8))\n\nax.scatter([4], [4], color=\"#2980b9\", zorder=5)\nax.annotate(\"B (ineficiente)\", (4, 4), textcoords=\"offset points\", xytext=(10, -4))\n\nax.scatter([8], [9], color=\"#7f8c8d\", zorder=5)\nax.annotate(\"C (inalcanzable)\", (8, 9), textcoords=\"offset points\", xytext=(-10, 10))\n\nax.set_xlabel(\"Bien X\")\nax.set_ylabel(\"Bien Y\")\nax.set_xlim(0, 11)\nax.set_ylim(0, 11.5)\nax.set_title(\"Frontera de posibilidades de producción\")\nax.legend(loc=\"lower left\")\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigura 1: Frontera de posibilidades de producción: puntos eficientes, ineficientes e inalcanzables\n\n\n\n\n\nEn Figura 1 se distinguen tres tipos de puntos:\n\nA, sobre la frontera: combinación eficiente. Todos los recursos se usan y no se puede producir más de un bien sin producir menos del otro.\nB, por debajo de la frontera: combinación ineficiente. Hay recursos desempleados o mal asignados; se podría producir más de ambos bienes sin coste adicional.\nC, por encima de la frontera: combinación inalcanzable con los recursos y la tecnología actuales.\n\n\nCoste de oportunidad y pendiente de la FPP\nLa pendiente de la FPP, cambiada de signo, mide el coste de oportunidad de producir una unidad adicional del bien del eje horizontal, en términos del bien del eje vertical. Es la relación marginal de transformación (RMT). Para variaciones finitas es un cociente de incrementos; en el límite, una derivada:\n\\[\n\\text{RMT}_{X,Y} = -\\lim_{\\Delta X \\to 0} \\frac{\\Delta Y}{\\Delta X} \\Bigg|_{\\text{FPP}}\n= -\\frac{dY}{dX}\n\\]\nSi la frontera se escribe en forma implícita, \\(T(X,Y)=0\\), al diferenciar se obtiene \\(T_X\\,dX + T_Y\\,dY = 0\\), donde \\(T_X\\) y \\(T_Y\\) son las derivadas parciales. Por tanto:\n\\[\n\\text{RMT}_{X,Y} = \\frac{T_X}{T_Y}\n\\]\nEjemplo. La FPP de Figura 1 es \\(X^2 + Y^2 = 100\\), así que \\(\\text{RMT} = 2X/2Y = X/Y\\). En el punto A, \\((6, 8)\\), vale \\(0{,}75\\): producir un poco más de X cuesta 0,75 unidades de Y por cada unidad de X.\nLa RMT aumenta a lo largo de la frontera:\n\\[\n\\frac{d\\,\\text{RMT}}{dX} = -\\frac{d^2Y}{dX^2} = \\frac{100}{(100 - X^2)^{3/2}} &gt; 0\n\\]\nComo \\(d^2Y/dX^2 &lt; 0\\), la FPP es cóncava. Es la expresión matemática de la ley del coste de oportunidad creciente: cuanto más X se produce, más cantidad de Y hay que sacrificar por cada unidad adicional.\n\n\nDe dónde sale la concavidad\nSupón un único recurso, el trabajo, con \\(L_X + L_Y = 100\\), y las funciones de producción \\(X = \\sqrt{L_X}\\) e \\(Y = \\sqrt{L_Y}\\). Despejando el trabajo se obtiene justamente \\(X^2 + Y^2 = 100\\). El producto marginal del trabajo es la derivada de la producción respecto al trabajo: \\(\\text{PMg}_X = dX/dL_X = 1/(2X)\\) y, del mismo modo, \\(\\text{PMg}_Y = 1/(2Y)\\).\nMover una cantidad \\(dL\\) de trabajo de Y a X aumenta X en \\(\\text{PMg}_X\\,dL\\) y reduce Y en \\(\\text{PMg}_Y\\,dL\\). El cociente es la RMT:\n\\[\n\\text{RMT}_{X,Y} = \\frac{\\text{PMg}_Y}{\\text{PMg}_X} = \\frac{1/(2Y)}{1/(2X)} = \\frac{X}{Y}\n\\]\nLa concavidad aparece aquí porque los productos marginales son decrecientes. Al aumentar X, \\(\\text{PMg}_X\\) baja y \\(\\text{PMg}_Y\\) sube, de modo que el cociente crece. Otra causa posible es que los recursos no sean igual de aptos para producir ambos bienes.\n\n\nCrecimiento económico y desplazamientos de la FPP\nUn aumento en la cantidad de recursos disponibles (más trabajo, más capital) o una mejora tecnológica desplazan la FPP completa hacia afuera: lo que antes era inalcanzable (como el punto C) pasa a ser factible. Por el contrario, la destrucción de recursos (por ejemplo, una catástrofe) desplaza la frontera hacia adentro."
   },
   {
     "objectID": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#análisis-marginal",
     "href": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#análisis-marginal",
     "title": "Fundamentos y conceptos básicos",
     "section": "4. Análisis marginal",
-    "text": "4. Análisis marginal\nEl análisis marginal es el método de decisión económica por excelencia: en lugar de preguntarse si una actividad es buena o mala “en su conjunto”, se pregunta si una unidad adicional de esa actividad aporta más beneficio que coste.\nSe definen:\n\nBeneficio marginal (BMg): el beneficio adicional que genera una unidad más de una actividad.\nCoste marginal (CMg): el coste adicional que genera esa misma unidad.\n\nRegla de decisión marginal: conviene aumentar una actividad mientras el beneficio marginal supere al coste marginal, y conviene reducirla si el coste marginal supera al beneficio marginal. El nivel óptimo \\(q^*\\) es aquel en el que ambos se igualan (o, si las variables son discretas, el último punto en el que el beneficio marginal sigue siendo al menos tan grande como el coste marginal):\n\\[\nq^* : \\quad \\text{BMg}(q^*) = \\text{CMg}(q^*)\n\\]\n\n\nCódigo\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nq = np.arange(1, 9)\nmb = 100 - 6 * q\nmc = 10 + 7 * q\n\nfig, ax = plt.subplots(figsize=(6, 5))\nax.plot(q, mb, marker=\"o\", color=\"#2980b9\", label=\"Beneficio marginal (BMg)\")\nax.plot(q, mc, marker=\"o\", color=\"#c0392b\", label=\"Coste marginal (CMg)\")\nax.axvline(x=90 / 13, color=\"gray\", linestyle=\"--\", linewidth=1)\nax.annotate(\"BMg = CMg\\n(óptimo)\", (90 / 13, 70), textcoords=\"offset points\", xytext=(8, 0))\nax.set_xlabel(\"Cantidad (q)\")\nax.set_ylabel(\"Unidades monetarias\")\nax.set_title(\"Beneficio marginal y coste marginal\")\nax.legend()\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigura 2: Beneficio marginal y coste marginal: el óptimo se alcanza donde ambas curvas se cruzan\n\n\n\n\n\nEjemplo numérico. Supón que \\(\\text{BMg}(q) = 100 - 6q\\) y \\(\\text{CMg}(q) = 10 + 7q\\), para unidades enteras de \\(q\\):\n\n\n\n\\(q\\)\nBMg\nCMg\nBMg \\(-\\) CMg\n\n\n\n\n1\n94\n17\n77\n\n\n2\n88\n24\n64\n\n\n3\n82\n31\n51\n\n\n4\n76\n38\n38\n\n\n5\n70\n45\n25\n\n\n6\n64\n52\n12\n\n\n7\n58\n59\n\\(-1\\)\n\n\n8\n52\n66\n\\(-14\\)\n\n\n\nMientras \\(\\text{BMg} &gt; \\text{CMg}\\) cada unidad adicional aumenta el beneficio neto total, así que conviene seguir produciendo. En cuanto \\(\\text{CMg}\\) supera a \\(\\text{BMg}\\) (entre \\(q=6\\) y \\(q=7\\) en la tabla), seguir aumentando la cantidad reduce el beneficio neto. El óptimo exacto, igualando ambas funciones, es:\n\\[\n100 - 6q = 10 + 7q \\;\\Longrightarrow\\; q^{*} = \\frac{90}{13} \\approx 6{,}9\n\\]\nComo \\(q\\) debe ser un número entero de unidades en este ejemplo, el óptimo práctico es \\(q=6\\): la sexta unidad todavía suma 12 al beneficio neto, mientras que la séptima le resta 1. Redondear 6,9 a 7 sería un error; con variables discretas hay que comparar \\(\\text{BMg}\\) y \\(\\text{CMg}\\) unidad a unidad."
+    "text": "4. Análisis marginal\nEl análisis marginal es el método de decisión económica por excelencia: en lugar de preguntarse si una actividad es buena o mala “en su conjunto”, se pregunta si una unidad adicional aporta más beneficio que coste.\nSean \\(B(q)\\) el beneficio total y \\(C(q)\\) el coste total de realizar una actividad a nivel \\(q\\). Si ambas funciones son derivables, se definen:\n\\[\n\\text{BMg}(q) = \\frac{dB}{dq} = B'(q), \\qquad\n\\text{CMg}(q) = \\frac{dC}{dq} = C'(q)\n\\]\nCon unidades enteras se usan incrementos: \\(\\text{CMg}(q) = C(q) - C(q-1)\\) es el coste de la unidad \\(q\\)-ésima.\n\nEl óptimo como problema de maximización\nEl nivel óptimo maximiza el beneficio neto \\(N(q) = B(q) - C(q)\\) con \\(q \\ge 0\\). Si el óptimo es interior (\\(q^*&gt;0\\)), cumple dos condiciones:\n\nPrimer orden (necesaria): \\(N'(q^*) = 0\\), es decir,\n\n\\[\n\\text{BMg}(q^*) = \\text{CMg}(q^*)\n\\tag{1}\\]\n\nSegundo orden: \\(N''(q^*) = B''(q^*) - C''(q^*) &lt; 0\\). Junto con la anterior, garantiza un máximo local: el BMg corta al CMg desde arriba. Si \\(N'' &lt; 0\\) para todo \\(q\\), el máximo es global.\n\nLa igualdad por sí sola no basta: si el BMg corta al CMg desde abajo, el punto es un mínimo. Además, puede haber una solución de esquina: con \\(N\\) cóncava, si \\(\\text{BMg}(0) \\le \\text{CMg}(0)\\), lo mejor es no realizar la actividad (\\(q^*=0\\)).\n\n\nCódigo\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nq = np.arange(1, 9)\nmb = 100 - 6 * q\nmc = 10 + 7 * q\n\nfig, ax = plt.subplots(figsize=(6, 5))\nax.plot(q, mb, marker=\"o\", color=\"#2980b9\", label=\"Beneficio marginal (BMg)\")\nax.plot(q, mc, marker=\"o\", color=\"#c0392b\", label=\"Coste marginal (CMg)\")\nax.axvline(x=90 / 13, color=\"gray\", linestyle=\"--\", linewidth=1)\nax.annotate(\"BMg = CMg\\n(óptimo)\", (90 / 13, 70), textcoords=\"offset points\", xytext=(8, 0))\nax.set_xlabel(\"Cantidad (q)\")\nax.set_ylabel(\"Unidades monetarias\")\nax.set_title(\"Beneficio marginal y coste marginal\")\nax.legend()\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigura 2: Beneficio marginal y coste marginal: el óptimo se alcanza donde ambas curvas se cruzan\n\n\n\n\n\nEjemplo numérico. Supón que \\(\\text{BMg}(q) = 100 - 6q\\) y \\(\\text{CMg}(q) = 10 + 7q\\). Para unidades enteras de \\(q\\):\n\n\n\n\\(q\\)\nBMg\nCMg\nBMg \\(-\\) CMg\n\n\n\n\n1\n94\n17\n77\n\n\n2\n88\n24\n64\n\n\n3\n82\n31\n51\n\n\n4\n76\n38\n38\n\n\n5\n70\n45\n25\n\n\n6\n64\n52\n12\n\n\n7\n58\n59\n\\(-1\\)\n\n\n8\n52\n66\n\\(-14\\)\n\n\n\nMientras \\(\\text{BMg} &gt; \\text{CMg}\\), cada unidad adicional aumenta el beneficio neto total. En la séptima unidad el CMg ya supera al BMg.\nCon \\(q\\) continua, la Ecuación 1 da:\n\\[\n100 - 6q = 10 + 7q \\;\\Longrightarrow\\; q^{*} = \\frac{90}{13} \\approx 6{,}92\n\\]\nEs un máximo, porque \\(N''(q) = -6 - 7 = -13 &lt; 0\\).\nCon \\(q\\) entera, el óptimo es \\(q=6\\): la sexta unidad todavía suma 12 al beneficio neto, mientras que la séptima le resta 1. El beneficio neto acumulado es 267 con seis unidades y 266 con siete.\n\n\n\n\n\n\nNota¿Por qué no basta con redondear 6,92 a 7?\n\n\n\n\n\nPorque un incremento no es lo mismo que una derivada. Por el teorema del valor medio, \\(C(q) - C(q-1) = C'(\\xi)\\) para algún \\(\\xi\\) entre \\(q-1\\) y \\(q\\); si \\(C\\) es cuadrática, \\(\\xi\\) es exactamente el punto medio, \\(q - \\tfrac{1}{2}\\).\nSi los valores de la tabla son incrementos, el beneficio neto acumulado es \\[\nN(q) = \\sum_{k=1}^{q} (90 - 13k) = 83{,}5\\,q - 6{,}5\\,q^2 ,\n\\] cuyo máximo continuo está en \\(83{,}5/13 \\approx 6{,}42\\), media unidad por debajo de 6,92. El entero más próximo es 6."
+  },
+  {
+    "objectID": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#el-coste-marginal-y-su-relación-con-los-demás-costes",
+    "href": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#el-coste-marginal-y-su-relación-con-los-demás-costes",
+    "title": "Fundamentos y conceptos básicos",
+    "section": "5. El coste marginal y su relación con los demás costes",
+    "text": "5. El coste marginal y su relación con los demás costes\nDescompongamos el coste total en una parte fija y otra variable: \\(C(q) = F + V(q)\\), con \\(V(0) = 0\\). De aquí salen el coste medio \\(\\text{CMe} = C/q\\) y el coste variable medio \\(\\text{CVMe} = V/q\\).\n\nEl coste fijo no afecta al coste marginal\nComo \\(F\\) es constante, desaparece al derivar:\n\\[\n\\text{CMg}(q) = \\frac{d}{dq}\\bigl[F + V(q)\\bigr] = V'(q)\n\\]\nPor eso los costes fijos no cambian la condición de la Ecuación 1. Sí pueden influir en la decisión de emprender o no la actividad, si todavía son evitables. Los que ya no se pueden recuperar (costes hundidos) deben ignorarse.\nA la inversa, integrando el coste marginal se recupera el coste variable, que es el área bajo la curva de CMg:\n\\[\nV(q) = \\int_0^q \\text{CMg}(t)\\,dt\n\\]\n\n\nEl coste marginal corta al coste medio en su mínimo\nAplicando la regla del cociente a \\(\\text{CMe}(q) = C(q)/q\\):\n\\[\n\\frac{d\\,\\text{CMe}}{dq} = \\frac{q\\,C'(q) - C(q)}{q^2}\n= \\frac{\\text{CMg}(q) - \\text{CMe}(q)}{q}\n\\tag{2}\\]\nEl signo depende solo de la diferencia entre el coste marginal y el medio:\n\nSi \\(\\text{CMg} &lt; \\text{CMe}\\), el coste medio decrece.\nSi \\(\\text{CMg} &gt; \\text{CMe}\\), el coste medio crece.\nSi \\(\\text{CMg} = \\text{CMe}\\), el coste medio tiene un punto crítico, que es un mínimo si el CMg es creciente en él.\n\nOcurre lo mismo con las notas: si la del último examen está por debajo de tu media, la media baja; si está por encima, sube. El resultado vale también para el CVMe, ya que \\(d\\,\\text{CVMe}/dq = (\\text{CMg} - \\text{CVMe})/q\\).\nEjemplo. Sea \\(C(q) = q^3 - 6q^2 + 15q + 32\\). Entonces:\n\\[\n\\begin{aligned}\n\\text{CMg} &= 3q^2 - 12q + 15 \\\\\n\\text{CVMe} &= q^2 - 6q + 15 \\\\\n\\text{CMe} &= q^2 - 6q + 15 + \\frac{32}{q}\n\\end{aligned}\n\\]\n\n\n\nCurva\nMínimo en\nValor de la curva\nCMg en ese punto\n\n\n\n\nCMg\n\\(q=2\\)\n3\n3\n\n\nCVMe\n\\(q=3\\)\n6\n6\n\n\nCMe\n\\(q=4\\)\n15\n15\n\n\n\n\n\nCódigo\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nq = np.linspace(0.8, 6, 300)\ncmg = 3 * q**2 - 12 * q + 15\ncvme = q**2 - 6 * q + 15\ncme = cvme + 32 / q\n\nfig, ax = plt.subplots(figsize=(6, 5))\nax.plot(q, cmg, color=\"#c0392b\", linewidth=2, label=\"CMg\")\nax.plot(q, cme, color=\"#2c3e50\", linewidth=2, label=\"CMe\")\nax.plot(q, cvme, color=\"#2980b9\", linewidth=2, label=\"CVMe\")\nax.scatter([3, 4], [6, 15], color=\"black\", zorder=5)\nax.annotate(\"mín. CVMe\", (3, 6), textcoords=\"offset points\", xytext=(6, -14))\nax.annotate(\"mín. CMe\", (4, 15), textcoords=\"offset points\", xytext=(8, -14))\nax.set_xlabel(\"Cantidad (q)\")\nax.set_ylabel(\"Coste por unidad\")\nax.set_xlim(0, 6)\nax.set_ylim(0, 50)\nax.set_title(\"Coste marginal y costes medios\")\nax.legend(loc=\"upper center\")\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigura 3: El coste marginal corta al coste variable medio y al coste medio en sus respectivos mínimos\n\n\n\n\n\n\n\nElasticidad del coste\nLa elasticidad del coste respecto a la producción indica en qué porcentaje aumenta el coste cuando la producción crece un 1 %:\n\\[\n\\varepsilon_C = \\frac{d \\ln C}{d \\ln q} = \\frac{dC}{dq}\\,\\frac{q}{C}\n= \\frac{\\text{CMg}}{\\text{CMe}}\n\\]\nSegún la Ecuación 2, \\(\\varepsilon_C &lt; 1\\) equivale a que el coste medio sea decreciente. Cuando todos los factores son variables (largo plazo), eso significa que hay economías de escala; con \\(\\varepsilon_C &gt; 1\\) hay deseconomías.\n\n\nCoste marginal y productividad\nSi el único factor variable es el trabajo, con salario \\(w\\) y producción \\(q = f(L)\\), el coste es \\(C = F + wL\\). Por la regla de la cadena:\n\\[\n\\text{CMg} = \\frac{dC}{dL}\\,\\frac{dL}{dq} = \\frac{w}{f'(L)} = \\frac{w}{\\text{PMg}_L}\n\\]\nEl coste marginal es inversamente proporcional al producto marginal: los rendimientos decrecientes (\\(\\text{PMg}_L\\) a la baja) implican un coste marginal creciente. Además, si dos bienes se producen con el mismo trabajo, \\(\\text{CMg}_X/\\text{CMg}_Y = \\text{PMg}_Y/\\text{PMg}_X\\), que es la expresión hallada para la RMT:\n\\[\n\\text{RMT}_{X,Y} = \\frac{\\text{CMg}_X}{\\text{CMg}_Y}\n\\]\nLa pendiente de la FPP es, por tanto, un cociente de costes marginales. Las curvas de costes se desarrollan en Teoría de la producción y los costes."
+  },
+  {
+    "objectID": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#qué-más-se-deduce-de-la-condición-marginal",
+    "href": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#qué-más-se-deduce-de-la-condición-marginal",
+    "title": "Fundamentos y conceptos básicos",
+    "section": "6. Qué más se deduce de la condición marginal",
+    "text": "6. Qué más se deduce de la condición marginal\n\nIngreso marginal, precio y elasticidad\nPara una empresa, el beneficio de producir es el ingreso \\(I(q) = p(q)\\,q\\), donde \\(p(q)\\) es el precio al que puede vender \\(q\\) unidades. Con la regla del producto:\n\\[\n\\text{IMg} = p + q\\,\\frac{dp}{dq} = p\\left(1 - \\frac{1}{|\\varepsilon|}\\right),\n\\qquad \\varepsilon = \\frac{dq}{dp}\\,\\frac{p}{q}\n\\]\ndonde \\(\\varepsilon &lt; 0\\) es la elasticidad-precio de la demanda. Vender una unidad más aporta su precio, pero obliga a rebajar todas las demás. Al igualar \\(\\text{IMg} = \\text{CMg}\\) aparecen dos casos:\n\nEmpresa precio-aceptante (\\(dp/dq = 0\\)): \\(p = \\text{CMg}\\).\nEmpresa con poder de mercado: el margen relativo sobre el coste es el índice de Lerner,\n\n\\[\n\\frac{p - \\text{CMg}}{p} = \\frac{1}{|\\varepsilon|}\n\\]\nCuanto menos elástica es la demanda, mayor es el margen. Con un coste marginal positivo, la empresa siempre elige un punto donde \\(|\\varepsilon| &gt; 1\\). Ambos casos se tratan en Estructuras de mercado.\n\n\nCómo cambia el óptimo: estática comparativa\nSupón que cada unidad paga un impuesto \\(t\\). La condición de primer orden pasa a ser \\(B'(q^*) = C'(q^*) + t\\). Derivándola respecto a \\(t\\), con \\(q^*\\) como función de \\(t\\), y despejando:\n\\[\n\\frac{dq^*}{dt} = \\frac{1}{B''(q^*) - C''(q^*)} &lt; 0\n\\]\nEl signo lo garantiza la condición de segundo orden. En el ejemplo de la sección 4, con \\(q\\) continua, \\(dq^*/dt = -1/13\\): un impuesto de 13 por unidad reduce la cantidad óptima en una unidad, de 6,92 a 5,92.\n¿Y cuánto cae el beneficio neto máximo \\(N^*(t) = B(q^*) - C(q^*) - t\\,q^*\\)?\n\\[\n\\frac{dN^*}{dt} = \\underbrace{\\bigl[B' - C' - t\\bigr]}_{=\\,0}\\frac{dq^*}{dt} - q^* = -q^*\n\\]\nEs el teorema de la envolvente: para un cambio pequeño, el ajuste de \\(q^*\\) no tiene efecto de primer orden y solo cuenta el efecto directo.\n\n\nEl coste de oportunidad como precio sombra\nCerramos el círculo con la escasez. Hay que repartir una cantidad fija \\(R\\) de un recurso entre \\(n\\) usos, con beneficios \\(B_i(x_i)\\) crecientes y cóncavos:\n\\[\n\\max_{x_1,\\dots,x_n} \\sum_{i=1}^{n} B_i(x_i)\n\\quad \\text{sujeto a} \\quad \\sum_{i=1}^{n} x_i = R\n\\]\nCon el lagrangiano \\(\\mathcal{L} = \\sum_i B_i(x_i) + \\lambda\\,(R - \\sum_i x_i)\\), las condiciones de primer orden de una solución interior son:\n\\[\nB_1'(x_1^*) = B_2'(x_2^*) = \\dots = B_n'(x_n^*) = \\lambda\n\\]\nEs el principio equimarginal: en el óptimo, la última unidad del recurso rinde lo mismo en todos sus usos. Si no fuera así, convendría trasladar recurso de donde rinde menos a donde rinde más.\nEl multiplicador \\(\\lambda\\) es el precio sombra del recurso: lo que aumentaría el beneficio máximo si se dispusiera de un poco más, \\(\\lambda = dB^*/dR\\). También es su coste de oportunidad marginal, porque mide lo que se pierde al retirarlo de cualquier otro uso. La misma lógica explica la elección óptima en la teoría del consumidor."
   },
   {
     "objectID": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#en-síntesis",
     "href": "economia/microeconomia/01-fundamentos-y-conceptos-basicos.html#en-síntesis",
     "title": "Fundamentos y conceptos básicos",
     "section": "En síntesis",
-    "text": "En síntesis\n\nLa escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad.\nLa frontera de posibilidades de producción representa gráficamente la escasez: su pendiente mide el coste de oportunidad y su forma cóncava refleja el coste de oportunidad creciente.\nEl análisis marginal —comparar beneficio marginal con coste marginal— es la herramienta básica para encontrar el nivel óptimo de cualquier actividad económica, y reaparecerá en casi todos los bloques siguientes (teoría del consumidor, de la empresa, de los mercados de factores…)."
-  },
-  {
-    "objectID": "economia/microeconomia/06-teoria-de-juegos.html",
-    "href": "economia/microeconomia/06-teoria-de-juegos.html",
-    "title": "Teoría de juegos (introducción a la interacción estratégica)",
-    "section": "",
-    "text": "Elementos de un juego: jugadores, estrategias y pagos.\nEstrategia dominante y equilibrio de Nash: predicción de resultados en situaciones de interdependencia (por ejemplo, el dilema del prisionero).\nJuegos repetidos y secuenciales: amenazas creíbles e inducción hacia atrás."
-  },
-  {
-    "objectID": "economia/microeconomia/12-economia-del-comportamiento.html",
-    "href": "economia/microeconomia/12-economia-del-comportamiento.html",
-    "title": "Economía del comportamiento",
-    "section": "",
-    "text": "Racionalidad limitada y heurísticos de decisión.\nSesgos cognitivos: aversión a la pérdida, sesgo de statu quo, descuento hiperbólico.\nTeoría de la perspectiva (Kahneman y Tversky) frente a la utilidad esperada.\nAplicaciones: arquitectura de decisión (nudges), ahorro y autocontrol."
-  },
-  {
-    "objectID": "economia/microeconomia/14-subastas-diseno-mecanismos.html",
-    "href": "economia/microeconomia/14-subastas-diseno-mecanismos.html",
-    "title": "Subastas y diseño de mecanismos",
-    "section": "",
-    "text": "Tipos de subasta: inglesa, holandesa, de primer precio y de segundo precio (Vickrey).\nEquivalencia de ingresos y estrategias óptimas de puja.\nDiseño de mecanismos: compatibilidad de incentivos y principio de revelación.\nAplicaciones: subastas de espectro, contratación pública."
-  },
-  {
-    "objectID": "economia/microeconomia/04-teoria-produccion-costes.html",
-    "href": "economia/microeconomia/04-teoria-produccion-costes.html",
-    "title": "Teoría de la producción y los costes",
-    "section": "",
-    "text": "La función de producción: relación entre factores productivos (trabajo, capital) y cantidad producida.\nCorto y largo plazo: ley de los rendimientos marginales decrecientes (corto plazo) y rendimientos a escala (largo plazo: crecientes, constantes y decrecientes).\nCostes de producción:\n\nCostes fijos, variables y totales.\nCostes medios y coste marginal.\nRelación entre costes a corto y largo plazo (economías y deseconomías de escala).\n\nMaximización de beneficios: la regla general de producción (\\(IMg = CMg\\))."
+    "text": "En síntesis\n\nLa escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad. Su versión marginal es el precio sombra \\(\\lambda\\) del recurso escaso.\nLa pendiente de la FPP, en valor absoluto, es la RMT, igual al cociente de costes marginales. La concavidad de la frontera refleja un coste de oportunidad creciente.\nUn óptimo interior exige \\(\\text{BMg} = \\text{CMg}\\) y que el BMg corte al CMg desde arriba. Con unidades enteras hay que comparar unidad a unidad.\nEl coste marginal no depende de los costes fijos, corta al coste medio en su mínimo y es inversamente proporcional al producto marginal.\nDe la misma condición salen \\(p = \\text{CMg}\\) en competencia, el índice de Lerner con poder de mercado y la respuesta del óptimo a un impuesto."
   },
   {
     "objectID": "economia/microeconomia/05-estructuras-de-mercado.html",
@@ -118,25 +222,6 @@
     "title": "Estructuras de mercado",
     "section": "",
     "text": "Competencia perfecta: muchos compradores y vendedores, producto homogéneo, libre entrada y salida, empresas precio-aceptantes.\nMonopolio: un único vendedor, barreras de entrada, poder de mercado, pérdida irrecuperable de eficiencia y discriminación de precios.\nCompetencia monopolística: muchos vendedores con productos diferenciados y libre entrada/salida.\nOligopolio: pocos vendedores interdependientes; modelos clásicos (Cournot, Bertrand, Stackelberg) y colusión o cárteles."
-  },
-  {
-    "objectID": "economia/premios-nobel/index.html",
-    "href": "economia/premios-nobel/index.html",
-    "title": "Premios Nobel de Economía",
-    "section": "",
-    "text": "Resúmenes de las aportaciones de los galardonados con el Premio en Ciencias Económicas en memoria de Alfred Nobel.\n\n\n\n\n\n\n\n\nNo hay resultados",
-    "crumbs": [
-      "Inicio",
-      "Premios Nobel de Economía",
-      "Premios Nobel de Economía"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Apuntes de Economía y Ciencia",
-    "section": "",
-    "text": "Bienvenido/a a este cuaderno de apuntes, organizado en dos grandes bloques:\n\n\n📈 Economía\nMicroeconomía, macroeconomía y los premios Nobel de Economía.\n\n\n🔬 Ciencia\nPolítica científica e impacto económico de la ciencia.\n\n\nLos apuntes se van ampliando con nuevas entradas dentro de cada tema. Usa el menú superior o la barra lateral de cada sección para navegar."
   },
   {
     "objectID": "economia/macroeconomia/index.html",
@@ -148,77 +233,6 @@
       "Inicio",
       "Macroeconomía",
       "Macroeconomía"
-    ]
-  },
-  {
-    "objectID": "economia/microeconomia/11-equilibrio-general-eficiencia.html",
-    "href": "economia/microeconomia/11-equilibrio-general-eficiencia.html",
-    "title": "Equilibrio general y eficiencia",
-    "section": "",
-    "text": "Equilibrio general walrasiano frente a equilibrio parcial: interdependencia entre mercados.\nCaja de Edgeworth: intercambio puro y curva de contrato.\nPrimer teorema del bienestar: todo equilibrio competitivo es eficiente en el sentido de Pareto.\nSegundo teorema del bienestar: redistribución mediante transferencias de dotaciones iniciales.\nLímites del enfoque: mercados incompletos y fallos de mercado."
-  },
-  {
-    "objectID": "economia/microeconomia/03-teoria-del-consumidor.html",
-    "href": "economia/microeconomia/03-teoria-del-consumidor.html",
-    "title": "Teoría del consumidor",
-    "section": "",
-    "text": "Preferencias y utilidad: curvas de indiferencia, relación marginal de sustitución (RMS) y utilidad marginal decreciente.\nRestricción presupuestaria: el conjunto de cestas de consumo asequibles dados los precios y la renta.\nElección óptima del consumidor: maximización de la utilidad sujeta a la restricción presupuestaria.\nEfecto renta y efecto sustitución: cómo responde el consumo ante un cambio en los precios (bienes ordinarios, Giffen, etc.)."
-  },
-  {
-    "objectID": "economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html",
-    "href": "economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html",
-    "title": "Eficiencia, bienestar y fallos de mercado",
-    "section": "",
-    "text": "Excedente del consumidor y del productor: medición del bienestar económico y el primer teorema del bienestar.\nExternalidades: costes o beneficios externos (positivas y negativas, como la contaminación); soluciones privadas (teorema de Coase) y públicas (impuestos pigouvianos, subsidios, regulación).\nBienes públicos y recursos comunes: no rivalidad y no exclusión; el problema del polizón (free-rider) y la tragedia de los comunes.\nInformación asimétrica: selección adversa (por ejemplo, el mercado de los “limones”) y riesgo moral (moral hazard); mecanismos de señalización y cribado."
-  },
-  {
-    "objectID": "economia/microeconomia/09-intervencion-del-estado.html",
-    "href": "economia/microeconomia/09-intervencion-del-estado.html",
-    "title": "Intervención del Estado",
-    "section": "",
-    "text": "Controles de precios: precios máximos y mínimos (y sus efectos en la escasez o el excedente).\nImpuestos y subvenciones: incidencia fiscal (quién soporta realmente la carga) y pérdida irrecuperable de eficiencia.\nPolítica de competencia y regulación: defensa de la competencia frente a monopolios y prácticas colusorias."
-  },
-  {
-    "objectID": "economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html",
-    "href": "economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html",
-    "title": "Oferta, demanda y equilibrio de mercado",
-    "section": "",
-    "text": "La demanda: ley de la demanda, determinantes (renta, gustos, precios de bienes relacionados, expectativas) y desplazamientos frente a movimientos a lo largo de la curva.\nLa oferta: ley de la oferta, determinantes (costes de producción, tecnología, expectativas, número de vendedores).\nEquilibrio de mercado: determinación del precio y cantidad de equilibrio; situaciones de exceso de oferta (excedente) y exceso de demanda (escasez).\nElasticidades:\n\nElasticidad-precio de la demanda y de la oferta.\nElasticidad-renta (bienes normales, inferiores y de lujo).\nElasticidad cruzada (bienes sustitutivos y complementarios)."
-  },
-  {
-    "objectID": "economia/microeconomia/10-eleccion-bajo-incertidumbre.html",
-    "href": "economia/microeconomia/10-eleccion-bajo-incertidumbre.html",
-    "title": "Elección bajo incertidumbre",
-    "section": "",
-    "text": "Utilidad esperada: axiomas de von Neumann-Morgenstern y sus límites (paradoja de Allais).\nAversión al riesgo: funciones de utilidad cóncavas, equivalente cierto y prima de riesgo.\nMercados de seguros: demanda de seguro, deducibles y coaseguro.\nDiversificación y elección de cartera: introducción a la relación rentabilidad-riesgo."
-  },
-  {
-    "objectID": "economia/microeconomia/07-mercado-de-factores.html",
-    "href": "economia/microeconomia/07-mercado-de-factores.html",
-    "title": "Mercado de factores",
-    "section": "",
-    "text": "Mercado de trabajo: demanda de trabajo (valor del producto marginal), oferta de trabajo (disyuntiva ocio-consumo) y determinación de salarios.\nCapital y tierra: tipos de interés, rentas económicas y valoración de activos."
-  },
-  {
-    "objectID": "economia/index.html",
-    "href": "economia/index.html",
-    "title": "Economía",
-    "section": "",
-    "text": "Apuntes de economía, organizados en los siguientes bloques:\n\nMicroeconomía: teoría del consumidor, de la empresa, mercados y fallos de mercado.\nMacroeconomía: crecimiento, ciclos económicos, política fiscal y monetaria.\nPremios Nobel de Economía: resúmenes de las aportaciones premiadas cada año.",
-    "crumbs": [
-      "Inicio",
-      "Economía"
-    ]
-  },
-  {
-    "objectID": "ciencia/index.html",
-    "href": "ciencia/index.html",
-    "title": "Ciencia",
-    "section": "",
-    "text": "Apuntes sobre ciencia desde una perspectiva económica y de política pública, organizados en:\n\nPolítica científica: financiación de la investigación, evaluación científica, instituciones.\nImpacto económico de la ciencia: retornos de la I+D, innovación y crecimiento.",
-    "crumbs": [
-      "Inicio",
-      "Ciencia"
     ]
   }
 ]

@@ -1,13 +1,5 @@
 [
   {
-    "listing": "/ciencia/politica-cientifica/index.html",
-    "items": []
-  },
-  {
-    "listing": "/ciencia/impacto-economico-ciencia/index.html",
-    "items": []
-  },
-  {
     "listing": "/economia/microeconomia/index.html",
     "items": [
       "/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html",
@@ -25,6 +17,14 @@
       "/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html",
       "/economia/microeconomia/14-subastas-diseno-mecanismos.html"
     ]
+  },
+  {
+    "listing": "/ciencia/politica-cientifica/index.html",
+    "items": []
+  },
+  {
+    "listing": "/ciencia/impacto-economico-ciencia/index.html",
+    "items": []
   },
   {
     "listing": "/economia/premios-nobel/index.html",
