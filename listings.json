@@ -1,0 +1,37 @@
+[
+  {
+    "listing": "/economia/microeconomia/index.html",
+    "items": [
+      "/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html",
+      "/economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html",
+      "/economia/microeconomia/03-teoria-del-consumidor.html",
+      "/economia/microeconomia/04-teoria-produccion-costes.html",
+      "/economia/microeconomia/05-estructuras-de-mercado.html",
+      "/economia/microeconomia/06-teoria-de-juegos.html",
+      "/economia/microeconomia/07-mercado-de-factores.html",
+      "/economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html",
+      "/economia/microeconomia/09-intervencion-del-estado.html",
+      "/economia/microeconomia/10-eleccion-bajo-incertidumbre.html",
+      "/economia/microeconomia/11-equilibrio-general-eficiencia.html",
+      "/economia/microeconomia/12-economia-del-comportamiento.html",
+      "/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html",
+      "/economia/microeconomia/14-subastas-diseno-mecanismos.html"
+    ]
+  },
+  {
+    "listing": "/ciencia/impacto-economico-ciencia/index.html",
+    "items": []
+  },
+  {
+    "listing": "/ciencia/politica-cientifica/index.html",
+    "items": []
+  },
+  {
+    "listing": "/economia/macroeconomia/index.html",
+    "items": []
+  },
+  {
+    "listing": "/economia/premios-nobel/index.html",
+    "items": []
+  }
+]

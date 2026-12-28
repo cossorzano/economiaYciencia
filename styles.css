@@ -1,0 +1,12 @@
+/* Estilos personalizados del sitio */
+.quarto-title-block .quarto-title-banner {
+  padding-top: 0.5rem;
+}
+
+body {
+  font-size: 1.02rem;
+}
+
+.sidebar-title {
+  font-weight: 600;
+}

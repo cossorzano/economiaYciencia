@@ -1,0 +1,833 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Apuntes de Economía y Ciencia</title>
+<link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/</link>
+<atom:link href="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/index.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Mon, 28 Dec 2026 21:07:30 GMT</lastBuildDate>
+<item>
+  <title>Fundamentos y conceptos básicos</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>La microeconomía estudia cómo individuos, empresas y mercados toman decisiones ante la escasez de recursos. Este primer bloque introduce los conceptos que sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la frontera de posibilidades de producción y el análisis marginal.</p>
+<section id="escasez-y-elección" class="level2">
+<h2 class="anchored" data-anchor-id="escasez-y-elección">1. Escasez y elección</h2>
+<p>La <strong>escasez</strong> es la situación en la que los recursos disponibles (tiempo, trabajo, capital, materias primas) son insuficientes para satisfacer todas las necesidades y deseos posibles. Es el punto de partida de la economía: si los recursos fueran ilimitados, no habría que elegir y la economía no tendría objeto de estudio.</p>
+<p>La escasez obliga a <strong>elegir</strong>. Toda elección tiene un coste, porque al destinar un recurso a un uso se renuncia a los demás usos posibles de ese mismo recurso. Este razonamiento —elegir implica renunciar— es la base del concepto de coste de oportunidad.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Escasez no es lo mismo que pobreza
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Un país rico también enfrenta escasez: por muchos recursos que tenga, nunca son suficientes para satisfacer todos los deseos posibles de su población. La escasez es relativa a los deseos, no un nivel absoluto de recursos.</p>
+</div>
+</div>
+</section>
+<section id="coste-de-oportunidad" class="level2">
+<h2 class="anchored" data-anchor-id="coste-de-oportunidad">2. Coste de oportunidad</h2>
+<p>El <strong>coste de oportunidad</strong> de una decisión es el valor de la mejor alternativa a la que se renuncia al tomarla. No es necesariamente un coste monetario: puede ser tiempo, ocio o cualquier otro uso alternativo del recurso.</p>
+<p>Formalmente, si un recurso puede destinarse a la alternativa <img src="https://latex.codecogs.com/png.latex?A"> o a la alternativa <img src="https://latex.codecogs.com/png.latex?B">, y se elige <img src="https://latex.codecogs.com/png.latex?A">, el coste de oportunidad de esa elección es el beneficio neto que se habría obtenido con <img src="https://latex.codecogs.com/png.latex?B">:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BCoste%20de%20oportunidad%20de%20elegir%20%7D%20A%20=%20%5Ctext%7BBeneficio%20neto%20de%20%7D%20B%0A"></p>
+<p><strong>Ejemplo numérico.</strong> Supón que tienes una tarde libre y puedes dedicarla a dos opciones:</p>
+<ul>
+<li>Trabajar unas horas extra, con un beneficio neto de 40 €.</li>
+<li>Estudiar para un examen, sin beneficio monetario directo, pero con un valor que tú mismo estimas (por ejemplo, en términos de la nota esperada).</li>
+</ul>
+<p>Si decides estudiar, el coste de oportunidad de esa decisión son los 40 € que habrías podido ganar trabajando. La decisión será racional si el valor que le das a estudiar supera esos 40 €.</p>
+<p>El coste de oportunidad es lo que distingue el razonamiento económico del razonamiento puramente contable: los costes contables solo recogen los pagos monetarios efectivamente realizados, mientras que el coste de oportunidad incluye también el valor de las alternativas no elegidas.</p>
+</section>
+<section id="la-frontera-de-posibilidades-de-producción-fpp" class="level2">
+<h2 class="anchored" data-anchor-id="la-frontera-de-posibilidades-de-producción-fpp">3. La frontera de posibilidades de producción (FPP)</h2>
+<p>La <strong>frontera de posibilidades de producción</strong> (FPP) representa, de forma simplificada, las combinaciones máximas de dos bienes que una economía puede producir dados unos recursos y una tecnología fijos. Se construye bajo tres supuestos:</p>
+<ol type="1">
+<li>Solo se producen dos bienes (para poder representarlo en un plano).</li>
+<li>Los recursos y la tecnología están dados y son fijos.</li>
+<li>Los recursos se emplean de forma plena y eficiente.</li>
+</ol>
+<div id="cell-fig-ppf" class="cell" data-execution_count="1">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> np</span>
+<span id="cb1-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb1-3"></span>
+<span id="cb1-4">x <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.linspace(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">200</span>)</span>
+<span id="cb1-5">y <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.sqrt(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> x<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb1-6"></span>
+<span id="cb1-7">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>))</span>
+<span id="cb1-8">ax.plot(x, y, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2c3e50"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"FPP"</span>)</span>
+<span id="cb1-9">ax.fill_between(x, y, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2c3e50"</span>, alpha<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span>)</span>
+<span id="cb1-10"></span>
+<span id="cb1-11">ax.scatter([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>], [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c0392b"</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>)</span>
+<span id="cb1-12">ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"A (eficiente)"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>))</span>
+<span id="cb1-13"></span>
+<span id="cb1-14">ax.scatter([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>], [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2980b9"</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>)</span>
+<span id="cb1-15">ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"B (ineficiente)"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>))</span>
+<span id="cb1-16"></span>
+<span id="cb1-17">ax.scatter([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>], [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#7f8c8d"</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>)</span>
+<span id="cb1-18">ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"C (inalcanzable)"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span>))</span>
+<span id="cb1-19"></span>
+<span id="cb1-20">ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Bien X"</span>)</span>
+<span id="cb1-21">ax.set_ylabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Bien Y"</span>)</span>
+<span id="cb1-22">ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">11</span>)</span>
+<span id="cb1-23">ax.set_ylim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">11.5</span>)</span>
+<span id="cb1-24">ax.set_title(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Frontera de posibilidades de producción"</span>)</span>
+<span id="cb1-25">ax.legend(loc<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"lower left"</span>)</span>
+<span id="cb1-26">plt.tight_layout()</span>
+<span id="cb1-27">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-ppf" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ppf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos_files/figure-html/fig-ppf-output-1.png" width="568" height="471" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ppf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Frontera de posibilidades de producción: puntos eficientes, ineficientes e inalcanzables
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>En Figura&nbsp;1 se distinguen tres tipos de puntos:</p>
+<ul>
+<li><strong>A, sobre la frontera:</strong> combinación eficiente. Todos los recursos se usan y no se puede producir más de un bien sin producir menos del otro.</li>
+<li><strong>B, por debajo de la frontera:</strong> combinación ineficiente. Hay recursos desempleados o mal asignados; se podría producir más de ambos bienes sin coste adicional.</li>
+<li><strong>C, por encima de la frontera:</strong> combinación inalcanzable con los recursos y la tecnología actuales.</li>
+</ul>
+<section id="coste-de-oportunidad-y-pendiente-de-la-fpp" class="level3">
+<h3 class="anchored" data-anchor-id="coste-de-oportunidad-y-pendiente-de-la-fpp">Coste de oportunidad y pendiente de la FPP</h3>
+<p>La pendiente de la FPP en un punto mide el coste de oportunidad de producir una unidad adicional del bien representado en el eje horizontal, en términos del bien del eje vertical. Esta pendiente se conoce como <strong>relación marginal de transformación (RMT)</strong>:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Ctext%7BRMT%7D_%7BX,Y%7D%20=%20-%5Cfrac%7B%5CDelta%20Y%7D%7B%5CDelta%20X%7D%20%5CBigg%7C_%7B%5Ctext%7Bsobre%20la%20FPP%7D%7D%0A"></p>
+<p>La FPP de Figura&nbsp;1 es <strong>cóncava</strong> (vista desde el origen): a medida que se producen más unidades del bien X, hay que renunciar a cantidades crecientes del bien Y. Esto refleja la <strong>ley del coste de oportunidad creciente</strong>: los recursos no son perfectamente adaptables entre ambos usos, por lo que al desplazar recursos de un bien a otro primero se reasignan los menos especializados y después los más especializados en la producción original, cada vez a mayor coste.</p>
+</section>
+<section id="crecimiento-económico-y-desplazamientos-de-la-fpp" class="level3">
+<h3 class="anchored" data-anchor-id="crecimiento-económico-y-desplazamientos-de-la-fpp">Crecimiento económico y desplazamientos de la FPP</h3>
+<p>Un aumento en la cantidad de recursos disponibles (más trabajo, más capital) o una mejora tecnológica desplazan la FPP completa hacia afuera: lo que antes era inalcanzable (como el punto C) pasa a ser factible. Por el contrario, la destrucción de recursos (por ejemplo, una catástrofe) desplaza la frontera hacia adentro.</p>
+</section>
+</section>
+<section id="análisis-marginal" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-marginal">4. Análisis marginal</h2>
+<p>El <strong>análisis marginal</strong> es el método de decisión económica por excelencia: en lugar de preguntarse si una actividad es buena o mala “en su conjunto”, se pregunta si <strong>una unidad adicional</strong> de esa actividad aporta más beneficio que coste.</p>
+<p>Se definen:</p>
+<ul>
+<li><strong>Beneficio marginal (BMg):</strong> el beneficio adicional que genera una unidad más de una actividad.</li>
+<li><strong>Coste marginal (CMg):</strong> el coste adicional que genera esa misma unidad.</li>
+</ul>
+<p><strong>Regla de decisión marginal:</strong> conviene aumentar una actividad mientras el beneficio marginal supere al coste marginal, y conviene reducirla si el coste marginal supera al beneficio marginal. El nivel óptimo <img src="https://latex.codecogs.com/png.latex?q%5E*"> es aquel en el que ambos se igualan (o, si las variables son discretas, el último punto en el que el beneficio marginal sigue siendo al menos tan grande como el coste marginal):</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Aq%5E*%20:%20%5Cquad%20%5Ctext%7BBMg%7D(q%5E*)%20=%20%5Ctext%7BCMg%7D(q%5E*)%0A"></p>
+<div id="cell-fig-marginal" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> np</span>
+<span id="cb2-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb2-3"></span>
+<span id="cb2-4">q <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.arange(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>)</span>
+<span id="cb2-5">mb <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> q</span>
+<span id="cb2-6">mc <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">7</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> q</span>
+<span id="cb2-7"></span>
+<span id="cb2-8">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>))</span>
+<span id="cb2-9">ax.plot(q, mb, marker<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"o"</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2980b9"</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Beneficio marginal (BMg)"</span>)</span>
+<span id="cb2-10">ax.plot(q, mc, marker<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"o"</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c0392b"</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Coste marginal (CMg)"</span>)</span>
+<span id="cb2-11">ax.axvline(x<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">90</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">13</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"gray"</span>, linestyle<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"--"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>)</span>
+<span id="cb2-12">ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"BMg = CMg</span><span class="ch" style="color: #20794D;
+background-color: null;
+font-style: inherit;">\n</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">(óptimo)"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">90</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">13</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">70</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>))</span>
+<span id="cb2-13">ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Cantidad (q)"</span>)</span>
+<span id="cb2-14">ax.set_ylabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Unidades monetarias"</span>)</span>
+<span id="cb2-15">ax.set_title(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Beneficio marginal y coste marginal"</span>)</span>
+<span id="cb2-16">ax.legend()</span>
+<span id="cb2-17">plt.tight_layout()</span>
+<span id="cb2-18">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-marginal" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-marginal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos_files/figure-html/fig-marginal-output-1.png" width="564" height="470" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-marginal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde ambas curvas se cruzan
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><strong>Ejemplo numérico.</strong> Supón que <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D(q)%20=%20100%20-%206q"> y <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D(q)%20=%2010%20+%207q">, para unidades enteras de <img src="https://latex.codecogs.com/png.latex?q">:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;"><img src="https://latex.codecogs.com/png.latex?q"></th>
+<th style="text-align: right;">BMg</th>
+<th style="text-align: right;">CMg</th>
+<th style="text-align: right;">BMg <img src="https://latex.codecogs.com/png.latex?-"> CMg</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">77</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">64</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">51</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">38</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;"><img src="https://latex.codecogs.com/png.latex?-1"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;"><img src="https://latex.codecogs.com/png.latex?-14"></td>
+</tr>
+</tbody>
+</table>
+<p>Mientras <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D%20%3E%20%5Ctext%7BCMg%7D"> cada unidad adicional aumenta el beneficio neto total, así que conviene seguir produciendo. En cuanto <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D"> supera a <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D"> (entre <img src="https://latex.codecogs.com/png.latex?q=6"> y <img src="https://latex.codecogs.com/png.latex?q=7"> en la tabla), seguir aumentando la cantidad reduce el beneficio neto. El óptimo exacto, igualando ambas funciones, es:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A100%20-%206q%20=%2010%20+%207q%20%5C;%5CLongrightarrow%5C;%20q%5E%7B*%7D%20=%20%5Cfrac%7B90%7D%7B13%7D%20%5Capprox%206%7B,%7D9%0A"></p>
+<p>Como <img src="https://latex.codecogs.com/png.latex?q"> debe ser un número entero de unidades en este ejemplo, el óptimo práctico es <img src="https://latex.codecogs.com/png.latex?q=6"> o <img src="https://latex.codecogs.com/png.latex?q=7"> según se pueda redondear o no la variable de decisión; lo importante es el razonamiento marginal, no el ajuste decimal.</p>
+</section>
+<section id="en-síntesis" class="level2">
+<h2 class="anchored" data-anchor-id="en-síntesis">En síntesis</h2>
+<ul>
+<li>La escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad.</li>
+<li>La frontera de posibilidades de producción representa gráficamente la escasez: su pendiente mide el coste de oportunidad y su forma cóncava refleja el coste de oportunidad creciente.</li>
+<li>El análisis marginal —comparar beneficio marginal con coste marginal— es la herramienta básica para encontrar el nivel óptimo de cualquier actividad económica, y reaparecerá en casi todos los bloques siguientes (teoría del consumidor, de la empresa, de los mercados de factores…).</li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Oferta, demanda y equilibrio de mercado</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>La demanda:</strong> ley de la demanda, determinantes (renta, gustos, precios de bienes relacionados, expectativas) y desplazamientos frente a movimientos a lo largo de la curva.</li>
+<li><strong>La oferta:</strong> ley de la oferta, determinantes (costes de producción, tecnología, expectativas, número de vendedores).</li>
+<li><strong>Equilibrio de mercado:</strong> determinación del precio y cantidad de equilibrio; situaciones de exceso de oferta (excedente) y exceso de demanda (escasez).</li>
+<li><strong>Elasticidades:</strong>
+<ul>
+<li>Elasticidad-precio de la demanda y de la oferta.</li>
+<li>Elasticidad-renta (bienes normales, inferiores y de lujo).</li>
+<li>Elasticidad cruzada (bienes sustitutivos y complementarios).</li>
+</ul></li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Teoría del consumidor</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/03-teoria-del-consumidor.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Preferencias y utilidad:</strong> curvas de indiferencia, relación marginal de sustitución (RMS) y utilidad marginal decreciente.</li>
+<li><strong>Restricción presupuestaria:</strong> el conjunto de cestas de consumo asequibles dados los precios y la renta.</li>
+<li><strong>Elección óptima del consumidor:</strong> maximización de la utilidad sujeta a la restricción presupuestaria.</li>
+<li><strong>Efecto renta y efecto sustitución:</strong> cómo responde el consumo ante un cambio en los precios (bienes ordinarios, Giffen, etc.).</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/03-teoria-del-consumidor.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Teoría de la producción y los costes</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/04-teoria-produccion-costes.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>La función de producción:</strong> relación entre factores productivos (trabajo, capital) y cantidad producida.</li>
+<li><strong>Corto y largo plazo:</strong> ley de los rendimientos marginales decrecientes (corto plazo) y rendimientos a escala (largo plazo: crecientes, constantes y decrecientes).</li>
+<li><strong>Costes de producción:</strong>
+<ul>
+<li>Costes fijos, variables y totales.</li>
+<li>Costes medios y coste marginal.</li>
+<li>Relación entre costes a corto y largo plazo (economías y deseconomías de escala).</li>
+</ul></li>
+<li><strong>Maximización de beneficios:</strong> la regla general de producción (<img src="https://latex.codecogs.com/png.latex?IMg%20=%20CMg">).</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/04-teoria-produccion-costes.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Estructuras de mercado</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/05-estructuras-de-mercado.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Competencia perfecta:</strong> muchos compradores y vendedores, producto homogéneo, libre entrada y salida, empresas precio-aceptantes.</li>
+<li><strong>Monopolio:</strong> un único vendedor, barreras de entrada, poder de mercado, pérdida irrecuperable de eficiencia y discriminación de precios.</li>
+<li><strong>Competencia monopolística:</strong> muchos vendedores con productos diferenciados y libre entrada/salida.</li>
+<li><strong>Oligopolio:</strong> pocos vendedores interdependientes; modelos clásicos (Cournot, Bertrand, Stackelberg) y colusión o cárteles.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/05-estructuras-de-mercado.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Teoría de juegos (introducción a la interacción estratégica)</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/06-teoria-de-juegos.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Elementos de un juego:</strong> jugadores, estrategias y pagos.</li>
+<li><strong>Estrategia dominante y equilibrio de Nash:</strong> predicción de resultados en situaciones de interdependencia (por ejemplo, el dilema del prisionero).</li>
+<li><strong>Juegos repetidos y secuenciales:</strong> amenazas creíbles e inducción hacia atrás.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/06-teoria-de-juegos.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Mercado de factores</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/07-mercado-de-factores.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Mercado de trabajo:</strong> demanda de trabajo (valor del producto marginal), oferta de trabajo (disyuntiva ocio-consumo) y determinación de salarios.</li>
+<li><strong>Capital y tierra:</strong> tipos de interés, rentas económicas y valoración de activos.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/07-mercado-de-factores.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Eficiencia, bienestar y fallos de mercado</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Excedente del consumidor y del productor:</strong> medición del bienestar económico y el primer teorema del bienestar.</li>
+<li><strong>Externalidades:</strong> costes o beneficios externos (positivas y negativas, como la contaminación); soluciones privadas (teorema de Coase) y públicas (impuestos pigouvianos, subsidios, regulación).</li>
+<li><strong>Bienes públicos y recursos comunes:</strong> no rivalidad y no exclusión; el problema del polizón (<em>free-rider</em>) y la tragedia de los comunes.</li>
+<li><strong>Información asimétrica:</strong> selección adversa (por ejemplo, el mercado de los “limones”) y riesgo moral (<em>moral hazard</em>); mecanismos de señalización y cribado.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Intervención del Estado</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/09-intervencion-del-estado.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Controles de precios:</strong> precios máximos y mínimos (y sus efectos en la escasez o el excedente).</li>
+<li><strong>Impuestos y subvenciones:</strong> incidencia fiscal (quién soporta realmente la carga) y pérdida irrecuperable de eficiencia.</li>
+<li><strong>Política de competencia y regulación:</strong> defensa de la competencia frente a monopolios y prácticas colusorias.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/09-intervencion-del-estado.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Elección bajo incertidumbre</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/10-eleccion-bajo-incertidumbre.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Utilidad esperada:</strong> axiomas de von Neumann-Morgenstern y sus límites (paradoja de Allais).</li>
+<li><strong>Aversión al riesgo:</strong> funciones de utilidad cóncavas, equivalente cierto y prima de riesgo.</li>
+<li><strong>Mercados de seguros:</strong> demanda de seguro, deducibles y coaseguro.</li>
+<li><strong>Diversificación y elección de cartera:</strong> introducción a la relación rentabilidad-riesgo.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/10-eleccion-bajo-incertidumbre.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Equilibrio general y eficiencia</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/11-equilibrio-general-eficiencia.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Equilibrio general walrasiano frente a equilibrio parcial:</strong> interdependencia entre mercados.</li>
+<li><strong>Caja de Edgeworth:</strong> intercambio puro y curva de contrato.</li>
+<li><strong>Primer teorema del bienestar:</strong> todo equilibrio competitivo es eficiente en el sentido de Pareto.</li>
+<li><strong>Segundo teorema del bienestar:</strong> redistribución mediante transferencias de dotaciones iniciales.</li>
+<li><strong>Límites del enfoque:</strong> mercados incompletos y fallos de mercado.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/11-equilibrio-general-eficiencia.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Economía del comportamiento</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/12-economia-del-comportamiento.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Racionalidad limitada</strong> y heurísticos de decisión.</li>
+<li><strong>Sesgos cognitivos:</strong> aversión a la pérdida, sesgo de statu quo, descuento hiperbólico.</li>
+<li><strong>Teoría de la perspectiva</strong> (Kahneman y Tversky) frente a la utilidad esperada.</li>
+<li><strong>Aplicaciones:</strong> arquitectura de decisión (<em>nudges</em>), ahorro y autocontrol.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/12-economia-del-comportamiento.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Comercio internacional: ventaja comparativa</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Ventaja absoluta frente a ventaja comparativa:</strong> el modelo ricardiano.</li>
+<li><strong>Ganancias del comercio y términos de intercambio.</strong></li>
+<li><strong>Modelo de Heckscher-Ohlin:</strong> dotaciones de factores y patrones de comercio.</li>
+<li><strong>Aranceles, cuotas y proteccionismo:</strong> argumentos a favor y en contra.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+<item>
+  <title>Subastas y diseño de mecanismos</title>
+  <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/14-subastas-diseno-mecanismos.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<ul>
+<li><strong>Tipos de subasta:</strong> inglesa, holandesa, de primer precio y de segundo precio (Vickrey).</li>
+<li><strong>Equivalencia de ingresos</strong> y estrategias óptimas de puja.</li>
+<li><strong>Diseño de mecanismos:</strong> compatibilidad de incentivos y principio de revelación.</li>
+<li><strong>Aplicaciones:</strong> subastas de espectro, contratación pública.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>microeconomía</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/14-subastas-diseno-mecanismos.html</guid>
+  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+</item>
+</channel>
+</rss>
