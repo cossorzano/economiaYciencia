@@ -1,0 +1,10 @@
+---
+title: "Teoría de juegos (introducción a la interacción estratégica)"
+order: 6
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Elementos de un juego:** jugadores, estrategias y pagos.
+- **Estrategia dominante y equilibrio de Nash:** predicción de resultados en situaciones de interdependencia (por ejemplo, el dilema del prisionero).
+- **Juegos repetidos y secuenciales:** amenazas creíbles e inducción hacia atrás.

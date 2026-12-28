@@ -1,0 +1,12 @@
+---
+title: "Equilibrio general y eficiencia"
+order: 11
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Equilibrio general walrasiano frente a equilibrio parcial:** interdependencia entre mercados.
+- **Caja de Edgeworth:** intercambio puro y curva de contrato.
+- **Primer teorema del bienestar:** todo equilibrio competitivo es eficiente en el sentido de Pareto.
+- **Segundo teorema del bienestar:** redistribución mediante transferencias de dotaciones iniciales.
+- **Límites del enfoque:** mercados incompletos y fallos de mercado.

@@ -1,0 +1,11 @@
+---
+title: "Elección bajo incertidumbre"
+order: 10
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Utilidad esperada:** axiomas de von Neumann-Morgenstern y sus límites (paradoja de Allais).
+- **Aversión al riesgo:** funciones de utilidad cóncavas, equivalente cierto y prima de riesgo.
+- **Mercados de seguros:** demanda de seguro, deducibles y coaseguro.
+- **Diversificación y elección de cartera:** introducción a la relación rentabilidad-riesgo.

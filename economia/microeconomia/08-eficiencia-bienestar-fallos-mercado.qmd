@@ -1,0 +1,11 @@
+---
+title: "Eficiencia, bienestar y fallos de mercado"
+order: 8
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Excedente del consumidor y del productor:** medición del bienestar económico y el primer teorema del bienestar.
+- **Externalidades:** costes o beneficios externos (positivas y negativas, como la contaminación); soluciones privadas (teorema de Coase) y públicas (impuestos pigouvianos, subsidios, regulación).
+- **Bienes públicos y recursos comunes:** no rivalidad y no exclusión; el problema del polizón (*free-rider*) y la tragedia de los comunes.
+- **Información asimétrica:** selección adversa (por ejemplo, el mercado de los "limones") y riesgo moral (*moral hazard*); mecanismos de señalización y cribado.

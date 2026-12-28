@@ -1,0 +1,11 @@
+---
+title: "Comercio internacional: ventaja comparativa"
+order: 13
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Ventaja absoluta frente a ventaja comparativa:** el modelo ricardiano.
+- **Ganancias del comercio y términos de intercambio.**
+- **Modelo de Heckscher-Ohlin:** dotaciones de factores y patrones de comercio.
+- **Aranceles, cuotas y proteccionismo:** argumentos a favor y en contra.

@@ -1,0 +1,9 @@
+---
+title: "Mercado de factores"
+order: 7
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Mercado de trabajo:** demanda de trabajo (valor del producto marginal), oferta de trabajo (disyuntiva ocio-consumo) y determinación de salarios.
+- **Capital y tierra:** tipos de interés, rentas económicas y valoración de activos.

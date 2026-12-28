@@ -1,0 +1,11 @@
+---
+title: "Teoría del consumidor"
+order: 3
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Preferencias y utilidad:** curvas de indiferencia, relación marginal de sustitución (RMS) y utilidad marginal decreciente.
+- **Restricción presupuestaria:** el conjunto de cestas de consumo asequibles dados los precios y la renta.
+- **Elección óptima del consumidor:** maximización de la utilidad sujeta a la restricción presupuestaria.
+- **Efecto renta y efecto sustitución:** cómo responde el consumo ante un cambio en los precios (bienes ordinarios, Giffen, etc.).

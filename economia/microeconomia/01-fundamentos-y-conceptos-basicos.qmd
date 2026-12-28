@@ -1,0 +1,11 @@
+---
+title: "Fundamentos y conceptos básicos"
+order: 1
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Escasez y elección:** el problema económico fundamental (necesidades ilimitadas frente a recursos escasos).
+- **Coste de oportunidad:** el valor de la mejor alternativa a la que se renuncia al tomar una decisión.
+- **Frontera de posibilidades de producción (FPP):** eficiencia productiva, crecimiento económico y rendimientos decrecientes.
+- **Análisis marginal:** toma de decisiones comparando el beneficio marginal con el coste marginal.

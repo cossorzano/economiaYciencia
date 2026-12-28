@@ -1,0 +1,15 @@
+---
+title: "Macroeconomía"
+sidebar: economia
+listing:
+  contents: "."
+  type: default
+  sort: "date desc"
+  date-format: "D [de] MMMM, YYYY"
+  categories: true
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+
+Apuntes sobre crecimiento económico, ciclos, política fiscal y monetaria, inflación y desempleo.

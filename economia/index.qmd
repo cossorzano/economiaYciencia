@@ -1,0 +1,10 @@
+---
+title: "Economía"
+sidebar: economia
+---
+
+Apuntes de economía, organizados en los siguientes bloques:
+
+- **[Microeconomía](microeconomia/index.qmd)**: teoría del consumidor, de la empresa, mercados y fallos de mercado.
+- **[Macroeconomía](macroeconomia/index.qmd)**: crecimiento, ciclos económicos, política fiscal y monetaria.
+- **[Premios Nobel de Economía](premios-nobel/index.qmd)**: resúmenes de las aportaciones premiadas cada año.

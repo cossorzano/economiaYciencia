@@ -1,0 +1,15 @@
+---
+title: "Política científica"
+sidebar: ciencia
+listing:
+  contents: "."
+  type: default
+  sort: "date desc"
+  date-format: "D [de] MMMM, YYYY"
+  categories: true
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+
+Apuntes sobre financiación de la investigación, evaluación científica, políticas de I+D+i e instituciones científicas.

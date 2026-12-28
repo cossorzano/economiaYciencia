@@ -1,0 +1,10 @@
+---
+title: "Intervención del Estado"
+order: 9
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Controles de precios:** precios máximos y mínimos (y sus efectos en la escasez o el excedente).
+- **Impuestos y subvenciones:** incidencia fiscal (quién soporta realmente la carga) y pérdida irrecuperable de eficiencia.
+- **Política de competencia y regulación:** defensa de la competencia frente a monopolios y prácticas colusorias.

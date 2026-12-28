@@ -1,0 +1,9 @@
+---
+title: "Ciencia"
+sidebar: ciencia
+---
+
+Apuntes sobre ciencia desde una perspectiva económica y de política pública, organizados en:
+
+- **[Política científica](politica-cientifica/index.qmd)**: financiación de la investigación, evaluación científica, instituciones.
+- **[Impacto económico de la ciencia](impacto-economico-ciencia/index.qmd)**: retornos de la I+D, innovación y crecimiento.

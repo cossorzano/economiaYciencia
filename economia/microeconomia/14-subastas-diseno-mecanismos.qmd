@@ -1,0 +1,11 @@
+---
+title: "Subastas y diseño de mecanismos"
+order: 14
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Tipos de subasta:** inglesa, holandesa, de primer precio y de segundo precio (Vickrey).
+- **Equivalencia de ingresos** y estrategias óptimas de puja.
+- **Diseño de mecanismos:** compatibilidad de incentivos y principio de revelación.
+- **Aplicaciones:** subastas de espectro, contratación pública.

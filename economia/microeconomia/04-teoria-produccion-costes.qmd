@@ -1,0 +1,14 @@
+---
+title: "Teoría de la producción y los costes"
+order: 4
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **La función de producción:** relación entre factores productivos (trabajo, capital) y cantidad producida.
+- **Corto y largo plazo:** ley de los rendimientos marginales decrecientes (corto plazo) y rendimientos a escala (largo plazo: crecientes, constantes y decrecientes).
+- **Costes de producción:**
+  - Costes fijos, variables y totales.
+  - Costes medios y coste marginal.
+  - Relación entre costes a corto y largo plazo (economías y deseconomías de escala).
+- **Maximización de beneficios:** la regla general de producción ($IMg = CMg$).

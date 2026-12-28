@@ -1,0 +1,11 @@
+---
+title: "Estructuras de mercado"
+order: 5
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Competencia perfecta:** muchos compradores y vendedores, producto homogéneo, libre entrada y salida, empresas precio-aceptantes.
+- **Monopolio:** un único vendedor, barreras de entrada, poder de mercado, pérdida irrecuperable de eficiencia y discriminación de precios.
+- **Competencia monopolística:** muchos vendedores con productos diferenciados y libre entrada/salida.
+- **Oligopolio:** pocos vendedores interdependientes; modelos clásicos (Cournot, Bertrand, Stackelberg) y colusión o cárteles.

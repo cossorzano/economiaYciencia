@@ -1,0 +1,23 @@
+---
+title: "Apuntes de Economía y Ciencia"
+sidebar: false
+page-layout: full
+---
+
+Bienvenido/a a este cuaderno de apuntes, organizado en dos grandes bloques:
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### 📈 [Economía](economia/index.qmd)
+Microeconomía, macroeconomía y los premios Nobel de Economía.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 🔬 [Ciencia](ciencia/index.qmd)
+Política científica e impacto económico de la ciencia.
+:::
+
+:::
+
+Los apuntes se van ampliando con nuevas entradas dentro de cada tema. Usa el menú superior o la barra lateral de cada sección para navegar.

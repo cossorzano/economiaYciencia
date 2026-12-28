@@ -1,0 +1,82 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Apuntes de Economía y Ciencia"
+  site-url: "https://cossorzano.github.io/economiaYciencia/"
+  repo-url: "https://github.com/cossorzano/economiaYciencia"
+  repo-actions: [edit, issue]
+  page-navigation: true
+  bread-crumbs: true
+  lang: es
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Inicio
+      - text: Economía
+        menu:
+          - href: economia/index.qmd
+            text: Visión general
+          - href: economia/microeconomia/index.qmd
+            text: Microeconomía
+          - href: economia/macroeconomia/index.qmd
+            text: Macroeconomía
+          - href: economia/premios-nobel/index.qmd
+            text: Premios Nobel de Economía
+      - text: Ciencia
+        menu:
+          - href: ciencia/index.qmd
+            text: Visión general
+          - href: ciencia/politica-cientifica/index.qmd
+            text: Política científica
+          - href: ciencia/impacto-economico-ciencia/index.qmd
+            text: Impacto económico de la ciencia
+    right:
+      - icon: github
+        href: https://github.com/cossorzano/economiaYciencia
+        aria-label: Repositorio en GitHub
+
+  sidebar:
+    - id: economia
+      title: "Economía"
+      style: docked
+      collapse-level: 2
+      contents:
+        - economia/index.qmd
+        - section: "Microeconomía"
+          contents:
+            - economia/microeconomia/index.qmd
+        - section: "Macroeconomía"
+          contents:
+            - economia/macroeconomia/index.qmd
+        - section: "Premios Nobel de Economía"
+          contents:
+            - economia/premios-nobel/index.qmd
+    - id: ciencia
+      title: "Ciencia"
+      style: docked
+      collapse-level: 2
+      contents:
+        - ciencia/index.qmd
+        - section: "Política científica"
+          contents:
+            - ciencia/politica-cientifica/index.qmd
+        - section: "Impacto económico de la ciencia"
+          contents:
+            - ciencia/impacto-economico-ciencia/index.qmd
+
+  page-footer:
+    center: "Apuntes personales de economía y ciencia · [GitHub](https://github.com/cossorzano/economiaYciencia)"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-location: right
+    code-fold: true
+    smooth-scroll: true

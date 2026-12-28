@@ -1,0 +1,15 @@
+---
+title: "Premios Nobel de Economía"
+sidebar: economia
+listing:
+  contents: "."
+  type: default
+  sort: "date desc"
+  date-format: "D [de] MMMM, YYYY"
+  categories: true
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+
+Resúmenes de las aportaciones de los galardonados con el Premio en Ciencias Económicas en memoria de Alfred Nobel.

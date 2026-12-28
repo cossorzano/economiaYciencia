@@ -1,0 +1,30 @@
+---
+title: "Microeconomía"
+sidebar: economia
+listing:
+  contents: "."
+  type: default
+  sort: "order asc"
+  fields: [title, reading-time]
+  categories: true
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+
+Apuntes sobre teoría del consumidor, teoría de la empresa, estructuras de mercado y fallos de mercado, organizados siguiendo este temario:
+
+1. Fundamentos y conceptos básicos
+2. Oferta, demanda y equilibrio de mercado
+3. Teoría del consumidor
+4. Teoría de la producción y los costes
+5. Estructuras de mercado
+6. Teoría de juegos
+7. Mercado de factores
+8. Eficiencia, bienestar y fallos de mercado
+9. Intervención del Estado
+10. Elección bajo incertidumbre
+11. Equilibrio general y eficiencia
+12. Economía del comportamiento
+13. Comercio internacional: ventaja comparativa
+14. Subastas y diseño de mecanismos

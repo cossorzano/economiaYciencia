@@ -1,0 +1,11 @@
+---
+title: "Economía del comportamiento"
+order: 12
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **Racionalidad limitada** y heurísticos de decisión.
+- **Sesgos cognitivos:** aversión a la pérdida, sesgo de statu quo, descuento hiperbólico.
+- **Teoría de la perspectiva** (Kahneman y Tversky) frente a la utilidad esperada.
+- **Aplicaciones:** arquitectura de decisión (*nudges*), ahorro y autocontrol.

@@ -1,0 +1,14 @@
+---
+title: "Oferta, demanda y equilibrio de mercado"
+order: 2
+categories: [microeconomía]
+sidebar: economia
+---
+
+- **La demanda:** ley de la demanda, determinantes (renta, gustos, precios de bienes relacionados, expectativas) y desplazamientos frente a movimientos a lo largo de la curva.
+- **La oferta:** ley de la oferta, determinantes (costes de producción, tecnología, expectativas, número de vendedores).
+- **Equilibrio de mercado:** determinación del precio y cantidad de equilibrio; situaciones de exceso de oferta (excedente) y exceso de demanda (escasez).
+- **Elasticidades:**
+  - Elasticidad-precio de la demanda y de la oferta.
+  - Elasticidad-renta (bienes normales, inferiores y de lujo).
+  - Elasticidad cruzada (bienes sustitutivos y complementarios).
