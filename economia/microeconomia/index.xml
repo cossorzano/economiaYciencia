@@ -10,7 +10,7 @@
 <atom:link href="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Mon, 28 Dec 2026 21:07:30 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:13:02 GMT</lastBuildDate>
 <item>
   <title>Fundamentos y conceptos básicos</title>
   <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</link>
@@ -505,7 +505,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
 </table>
 <p>Mientras <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D%20%3E%20%5Ctext%7BCMg%7D"> cada unidad adicional aumenta el beneficio neto total, así que conviene seguir produciendo. En cuanto <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D"> supera a <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D"> (entre <img src="https://latex.codecogs.com/png.latex?q=6"> y <img src="https://latex.codecogs.com/png.latex?q=7"> en la tabla), seguir aumentando la cantidad reduce el beneficio neto. El óptimo exacto, igualando ambas funciones, es:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A100%20-%206q%20=%2010%20+%207q%20%5C;%5CLongrightarrow%5C;%20q%5E%7B*%7D%20=%20%5Cfrac%7B90%7D%7B13%7D%20%5Capprox%206%7B,%7D9%0A"></p>
-<p>Como <img src="https://latex.codecogs.com/png.latex?q"> debe ser un número entero de unidades en este ejemplo, el óptimo práctico es <img src="https://latex.codecogs.com/png.latex?q=6"> o <img src="https://latex.codecogs.com/png.latex?q=7"> según se pueda redondear o no la variable de decisión; lo importante es el razonamiento marginal, no el ajuste decimal.</p>
+<p>Como <img src="https://latex.codecogs.com/png.latex?q"> debe ser un número entero de unidades en este ejemplo, el óptimo práctico es <img src="https://latex.codecogs.com/png.latex?q=6">: la sexta unidad todavía suma 12 al beneficio neto, mientras que la séptima le resta 1. Redondear 6,9 a 7 sería un error; con variables discretas hay que comparar <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BBMg%7D"> y <img src="https://latex.codecogs.com/png.latex?%5Ctext%7BCMg%7D"> unidad a unidad.</p>
 </section>
 <section id="en-síntesis" class="level2">
 <h2 class="anchored" data-anchor-id="en-síntesis">En síntesis</h2>
@@ -521,7 +521,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Oferta, demanda y equilibrio de mercado</title>
@@ -549,7 +549,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Teoría del consumidor</title>
@@ -572,7 +572,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/03-teoria-del-consumidor.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de la producción y los costes</title>
@@ -600,7 +600,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/04-teoria-produccion-costes.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Estructuras de mercado</title>
@@ -623,7 +623,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/05-estructuras-de-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de juegos (introducción a la interacción estratégica)</title>
@@ -645,7 +645,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/06-teoria-de-juegos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Mercado de factores</title>
@@ -666,7 +666,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/07-mercado-de-factores.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Eficiencia, bienestar y fallos de mercado</title>
@@ -689,7 +689,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Intervención del Estado</title>
@@ -711,7 +711,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/09-intervencion-del-estado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Elección bajo incertidumbre</title>
@@ -734,7 +734,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/10-eleccion-bajo-incertidumbre.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Equilibrio general y eficiencia</title>
@@ -758,7 +758,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/11-equilibrio-general-eficiencia.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Economía del comportamiento</title>
@@ -781,7 +781,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/12-economia-del-comportamiento.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Comercio internacional: ventaja comparativa</title>
@@ -804,7 +804,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 <item>
   <title>Subastas y diseño de mecanismos</title>
@@ -827,7 +827,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/14-subastas-diseno-mecanismos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:07:30 GMT</pubDate>
+  <pubDate>Mon, 28 Dec 2026 21:13:02 GMT</pubDate>
 </item>
 </channel>
 </rss>
