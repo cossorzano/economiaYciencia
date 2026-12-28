@@ -11,6 +11,10 @@ ante la escasez de recursos. Este primer bloque introduce los conceptos que
 sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la
 frontera de posibilidades de producción y el análisis marginal.
 
+Para seguir los desarrollos basta con saber derivar funciones de una variable; en
+algún punto se usan también derivadas parciales, una integral y un multiplicador
+de Lagrange.
+
 ## 1. Escasez y elección
 
 La **escasez** es la situación en la que los recursos disponibles (tiempo,
@@ -117,22 +121,57 @@ En @fig-ppf se distinguen tres tipos de puntos:
 
 ### Coste de oportunidad y pendiente de la FPP
 
-La pendiente de la FPP en un punto mide el coste de oportunidad de producir
-una unidad adicional del bien representado en el eje horizontal, en términos
-del bien del eje vertical. Esta pendiente se conoce como **relación marginal
-de transformación (RMT)**:
+La pendiente de la FPP, cambiada de signo, mide el coste de oportunidad de
+producir una unidad adicional del bien del eje horizontal, en términos del bien
+del eje vertical. Es la **relación marginal de transformación (RMT)**. Para
+variaciones finitas es un cociente de incrementos; en el límite, una derivada:
 
 $$
-\text{RMT}_{X,Y} = -\frac{\Delta Y}{\Delta X} \Bigg|_{\text{sobre la FPP}}
+\text{RMT}_{X,Y} = -\lim_{\Delta X \to 0} \frac{\Delta Y}{\Delta X} \Bigg|_{\text{FPP}}
+= -\frac{dY}{dX}
 $$
 
-La FPP de @fig-ppf es **cóncava** (vista desde el origen): a medida que se
-producen más unidades del bien X, hay que renunciar a cantidades crecientes
-del bien Y. Esto refleja la **ley del coste de oportunidad creciente**: los
-recursos no son perfectamente adaptables entre ambos usos, por lo que al
-desplazar recursos de un bien a otro primero se reasignan los menos
-especializados y después los más especializados en la producción original,
-cada vez a mayor coste.
+Si la frontera se escribe en forma implícita, $T(X,Y)=0$, al diferenciar se
+obtiene $T_X\,dX + T_Y\,dY = 0$, donde $T_X$ y $T_Y$ son las derivadas
+parciales. Por tanto:
+
+$$
+\text{RMT}_{X,Y} = \frac{T_X}{T_Y}
+$$
+
+**Ejemplo.** La FPP de @fig-ppf es $X^2 + Y^2 = 100$, así que
+$\text{RMT} = 2X/2Y = X/Y$. En el punto A, $(6, 8)$, vale $0{,}75$: producir un
+poco más de X cuesta 0,75 unidades de Y por cada unidad de X.
+
+La RMT aumenta a lo largo de la frontera:
+
+$$
+\frac{d\,\text{RMT}}{dX} = -\frac{d^2Y}{dX^2} = \frac{100}{(100 - X^2)^{3/2}} > 0
+$$
+
+Como $d^2Y/dX^2 < 0$, la FPP es **cóncava**. Es la expresión matemática de la
+**ley del coste de oportunidad creciente**: cuanto más X se produce, más
+cantidad de Y hay que sacrificar por cada unidad adicional.
+
+### De dónde sale la concavidad
+
+Supón un único recurso, el trabajo, con $L_X + L_Y = 100$, y las funciones de
+producción $X = \sqrt{L_X}$ e $Y = \sqrt{L_Y}$. Despejando el trabajo se obtiene
+justamente $X^2 + Y^2 = 100$. El **producto marginal** del trabajo es la
+derivada de la producción respecto al trabajo: $\text{PMg}_X = dX/dL_X = 1/(2X)$
+y, del mismo modo, $\text{PMg}_Y = 1/(2Y)$.
+
+Mover una cantidad $dL$ de trabajo de Y a X aumenta X en $\text{PMg}_X\,dL$ y
+reduce Y en $\text{PMg}_Y\,dL$. El cociente es la RMT:
+
+$$
+\text{RMT}_{X,Y} = \frac{\text{PMg}_Y}{\text{PMg}_X} = \frac{1/(2Y)}{1/(2X)} = \frac{X}{Y}
+$$
+
+La concavidad aparece aquí porque los productos marginales son decrecientes. Al
+aumentar X, $\text{PMg}_X$ baja y $\text{PMg}_Y$ sube, de modo que el cociente
+crece. Otra causa posible es que los recursos no sean igual de aptos para
+producir ambos bienes.
 
 ### Crecimiento económico y desplazamientos de la FPP
 
@@ -146,25 +185,38 @@ hacia adentro.
 
 El **análisis marginal** es el método de decisión económica por excelencia:
 en lugar de preguntarse si una actividad es buena o mala "en su conjunto", se
-pregunta si **una unidad adicional** de esa actividad aporta más beneficio
-que coste.
+pregunta si **una unidad adicional** aporta más beneficio que coste.
 
-Se definen:
-
-- **Beneficio marginal (BMg):** el beneficio adicional que genera una unidad
-  más de una actividad.
-- **Coste marginal (CMg):** el coste adicional que genera esa misma unidad.
-
-**Regla de decisión marginal:** conviene aumentar una actividad mientras el
-beneficio marginal supere al coste marginal, y conviene reducirla si el coste
-marginal supera al beneficio marginal. El nivel óptimo $q^*$ es aquel en el
-que ambos se igualan (o, si las variables son discretas, el último punto en
-el que el beneficio marginal sigue siendo al menos tan grande como el coste
-marginal):
+Sean $B(q)$ el beneficio total y $C(q)$ el coste total de realizar una actividad
+a nivel $q$. Si ambas funciones son derivables, se definen:
 
 $$
-q^* : \quad \text{BMg}(q^*) = \text{CMg}(q^*)
+\text{BMg}(q) = \frac{dB}{dq} = B'(q), \qquad
+\text{CMg}(q) = \frac{dC}{dq} = C'(q)
 $$
+
+Con unidades enteras se usan incrementos: $\text{CMg}(q) = C(q) - C(q-1)$ es el
+coste de la unidad $q$-ésima.
+
+### El óptimo como problema de maximización
+
+El nivel óptimo maximiza el beneficio neto $N(q) = B(q) - C(q)$ con $q \ge 0$.
+Si el óptimo es interior ($q^*>0$), cumple dos condiciones:
+
+- **Primer orden (necesaria):** $N'(q^*) = 0$, es decir,
+
+$$
+\text{BMg}(q^*) = \text{CMg}(q^*)
+$$ {#eq-cpo}
+
+- **Segundo orden:** $N''(q^*) = B''(q^*) - C''(q^*) < 0$. Junto con la
+  anterior, garantiza un máximo local: el BMg corta al CMg desde arriba. Si
+  $N'' < 0$ para todo $q$, el máximo es global.
+
+La igualdad por sí sola no basta: si el BMg corta al CMg desde abajo, el punto
+es un mínimo. Además, puede haber una **solución de esquina**: con $N$ cóncava,
+si $\text{BMg}(0) \le \text{CMg}(0)$, lo mejor es no realizar la actividad
+($q^*=0$).
 
 ```{python}
 #| label: fig-marginal
@@ -190,7 +242,7 @@ plt.show()
 ```
 
 **Ejemplo numérico.** Supón que $\text{BMg}(q) = 100 - 6q$ y
-$\text{CMg}(q) = 10 + 7q$, para unidades enteras de $q$:
+$\text{CMg}(q) = 10 + 7q$. Para unidades enteras de $q$:
 
 | $q$ | BMg | CMg | BMg $-$ CMg |
 |---:|---:|---:|---:|
@@ -203,28 +255,251 @@ $\text{CMg}(q) = 10 + 7q$, para unidades enteras de $q$:
 | 7 | 58 | 59 | $-1$ |
 | 8 | 52 | 66 | $-14$ |
 
-Mientras $\text{BMg} > \text{CMg}$ cada unidad adicional aumenta el beneficio
-neto total, así que conviene seguir produciendo. En cuanto $\text{CMg}$
-supera a $\text{BMg}$ (entre $q=6$ y $q=7$ en la tabla), seguir aumentando la
-cantidad reduce el beneficio neto. El óptimo exacto, igualando ambas
-funciones, es:
+Mientras $\text{BMg} > \text{CMg}$, cada unidad adicional aumenta el beneficio
+neto total. En la séptima unidad el CMg ya supera al BMg.
+
+**Con $q$ continua**, la @eq-cpo da:
 
 $$
-100 - 6q = 10 + 7q \;\Longrightarrow\; q^{*} = \frac{90}{13} \approx 6{,}9
+100 - 6q = 10 + 7q \;\Longrightarrow\; q^{*} = \frac{90}{13} \approx 6{,}92
 $$
 
-Como $q$ debe ser un número entero de unidades en este ejemplo, el óptimo
-práctico es $q=6$: la sexta unidad todavía suma 12 al beneficio neto, mientras
-que la séptima le resta 1. Redondear 6,9 a 7 sería un error; con variables
-discretas hay que comparar $\text{BMg}$ y $\text{CMg}$ unidad a unidad.
+Es un máximo, porque $N''(q) = -6 - 7 = -13 < 0$.
+
+**Con $q$ entera**, el óptimo es $q=6$: la sexta unidad todavía suma 12 al
+beneficio neto, mientras que la séptima le resta 1. El beneficio neto acumulado
+es 267 con seis unidades y 266 con siete.
+
+::: {.callout-note collapse="true"}
+## ¿Por qué no basta con redondear 6,92 a 7?
+Porque un incremento no es lo mismo que una derivada. Por el teorema del valor
+medio, $C(q) - C(q-1) = C'(\xi)$ para algún $\xi$ entre $q-1$ y $q$; si $C$ es
+cuadrática, $\xi$ es exactamente el punto medio, $q - \tfrac{1}{2}$.
+
+Si los valores de la tabla son incrementos, el beneficio neto acumulado es
+$$
+N(q) = \sum_{k=1}^{q} (90 - 13k) = 83{,}5\,q - 6{,}5\,q^2 ,
+$$
+cuyo máximo continuo está en $83{,}5/13 \approx 6{,}42$, media unidad por debajo
+de 6,92. El entero más próximo es 6.
+:::
+
+## 5. El coste marginal y su relación con los demás costes
+
+Descompongamos el coste total en una parte fija y otra variable:
+$C(q) = F + V(q)$, con $V(0) = 0$. De aquí salen el **coste medio**
+$\text{CMe} = C/q$ y el **coste variable medio** $\text{CVMe} = V/q$.
+
+### El coste fijo no afecta al coste marginal
+
+Como $F$ es constante, desaparece al derivar:
+
+$$
+\text{CMg}(q) = \frac{d}{dq}\bigl[F + V(q)\bigr] = V'(q)
+$$
+
+Por eso los costes fijos no cambian la condición de la @eq-cpo. Sí pueden
+influir en la decisión de emprender o no la actividad, si todavía son evitables.
+Los que ya no se pueden recuperar (**costes hundidos**) deben ignorarse.
+
+A la inversa, integrando el coste marginal se recupera el coste variable, que
+es el área bajo la curva de CMg:
+
+$$
+V(q) = \int_0^q \text{CMg}(t)\,dt
+$$
+
+### El coste marginal corta al coste medio en su mínimo
+
+Aplicando la regla del cociente a $\text{CMe}(q) = C(q)/q$:
+
+$$
+\frac{d\,\text{CMe}}{dq} = \frac{q\,C'(q) - C(q)}{q^2}
+= \frac{\text{CMg}(q) - \text{CMe}(q)}{q}
+$$ {#eq-cme}
+
+El signo depende solo de la diferencia entre el coste marginal y el medio:
+
+- Si $\text{CMg} < \text{CMe}$, el coste medio **decrece**.
+- Si $\text{CMg} > \text{CMe}$, el coste medio **crece**.
+- Si $\text{CMg} = \text{CMe}$, el coste medio tiene un punto crítico, que es
+  un mínimo si el CMg es creciente en él.
+
+Ocurre lo mismo con las notas: si la del último examen está por debajo de tu
+media, la media baja; si está por encima, sube. El resultado vale también para
+el CVMe, ya que $d\,\text{CVMe}/dq = (\text{CMg} - \text{CVMe})/q$.
+
+**Ejemplo.** Sea $C(q) = q^3 - 6q^2 + 15q + 32$. Entonces:
+
+$$
+\begin{aligned}
+\text{CMg} &= 3q^2 - 12q + 15 \\
+\text{CVMe} &= q^2 - 6q + 15 \\
+\text{CMe} &= q^2 - 6q + 15 + \frac{32}{q}
+\end{aligned}
+$$
+
+| Curva | Mínimo en | Valor de la curva | CMg en ese punto |
+|:---|---:|---:|---:|
+| CMg | $q=2$ | 3 | 3 |
+| CVMe | $q=3$ | 6 | 6 |
+| CMe | $q=4$ | 15 | 15 |
+
+```{python}
+#| label: fig-costes
+#| fig-cap: "El coste marginal corta al coste variable medio y al coste medio en sus respectivos mínimos"
+import numpy as np
+import matplotlib.pyplot as plt
+
+q = np.linspace(0.8, 6, 300)
+cmg = 3 * q**2 - 12 * q + 15
+cvme = q**2 - 6 * q + 15
+cme = cvme + 32 / q
+
+fig, ax = plt.subplots(figsize=(6, 5))
+ax.plot(q, cmg, color="#c0392b", linewidth=2, label="CMg")
+ax.plot(q, cme, color="#2c3e50", linewidth=2, label="CMe")
+ax.plot(q, cvme, color="#2980b9", linewidth=2, label="CVMe")
+ax.scatter([3, 4], [6, 15], color="black", zorder=5)
+ax.annotate("mín. CVMe", (3, 6), textcoords="offset points", xytext=(6, -14))
+ax.annotate("mín. CMe", (4, 15), textcoords="offset points", xytext=(8, -14))
+ax.set_xlabel("Cantidad (q)")
+ax.set_ylabel("Coste por unidad")
+ax.set_xlim(0, 6)
+ax.set_ylim(0, 50)
+ax.set_title("Coste marginal y costes medios")
+ax.legend(loc="upper center")
+plt.tight_layout()
+plt.show()
+```
+
+### Elasticidad del coste
+
+La **elasticidad del coste** respecto a la producción indica en qué porcentaje
+aumenta el coste cuando la producción crece un 1 %:
+
+$$
+\varepsilon_C = \frac{d \ln C}{d \ln q} = \frac{dC}{dq}\,\frac{q}{C}
+= \frac{\text{CMg}}{\text{CMe}}
+$$
+
+Según la @eq-cme, $\varepsilon_C < 1$ equivale a que el coste medio sea
+decreciente. Cuando todos los factores son variables (largo plazo), eso
+significa que hay **economías de escala**; con $\varepsilon_C > 1$ hay
+deseconomías.
+
+### Coste marginal y productividad
+
+Si el único factor variable es el trabajo, con salario $w$ y producción
+$q = f(L)$, el coste es $C = F + wL$. Por la regla de la cadena:
+
+$$
+\text{CMg} = \frac{dC}{dL}\,\frac{dL}{dq} = \frac{w}{f'(L)} = \frac{w}{\text{PMg}_L}
+$$
+
+El coste marginal es inversamente proporcional al producto marginal: los
+**rendimientos decrecientes** ($\text{PMg}_L$ a la baja) implican un **coste
+marginal creciente**. Además, si dos bienes se producen con el mismo trabajo,
+$\text{CMg}_X/\text{CMg}_Y = \text{PMg}_Y/\text{PMg}_X$, que es la expresión
+hallada para la RMT:
+
+$$
+\text{RMT}_{X,Y} = \frac{\text{CMg}_X}{\text{CMg}_Y}
+$$
+
+La pendiente de la FPP es, por tanto, un cociente de costes marginales. Las
+curvas de costes se desarrollan en
+[Teoría de la producción y los costes](04-teoria-produccion-costes.qmd).
+
+## 6. Qué más se deduce de la condición marginal
+
+### Ingreso marginal, precio y elasticidad
+
+Para una empresa, el beneficio de producir es el ingreso $I(q) = p(q)\,q$, donde
+$p(q)$ es el precio al que puede vender $q$ unidades. Con la regla del producto:
+
+$$
+\text{IMg} = p + q\,\frac{dp}{dq} = p\left(1 - \frac{1}{|\varepsilon|}\right),
+\qquad \varepsilon = \frac{dq}{dp}\,\frac{p}{q}
+$$
+
+donde $\varepsilon < 0$ es la elasticidad-precio de la demanda. Vender una unidad
+más aporta su precio, pero obliga a rebajar todas las demás. Al igualar
+$\text{IMg} = \text{CMg}$ aparecen dos casos:
+
+- **Empresa precio-aceptante** ($dp/dq = 0$): $p = \text{CMg}$.
+- **Empresa con poder de mercado:** el margen relativo sobre el coste es el
+  **índice de Lerner**,
+
+$$
+\frac{p - \text{CMg}}{p} = \frac{1}{|\varepsilon|}
+$$
+
+Cuanto menos elástica es la demanda, mayor es el margen. Con un coste marginal
+positivo, la empresa siempre elige un punto donde $|\varepsilon| > 1$. Ambos
+casos se tratan en [Estructuras de mercado](05-estructuras-de-mercado.qmd).
+
+### Cómo cambia el óptimo: estática comparativa
+
+Supón que cada unidad paga un impuesto $t$. La condición de primer orden pasa a
+ser $B'(q^*) = C'(q^*) + t$. Derivándola respecto a $t$, con $q^*$ como función
+de $t$, y despejando:
+
+$$
+\frac{dq^*}{dt} = \frac{1}{B''(q^*) - C''(q^*)} < 0
+$$
+
+El signo lo garantiza la condición de segundo orden. En el ejemplo de la
+sección 4, con $q$ continua, $dq^*/dt = -1/13$: un impuesto de 13 por unidad
+reduce la cantidad óptima en una unidad, de 6,92 a 5,92.
+
+¿Y cuánto cae el beneficio neto máximo $N^*(t) = B(q^*) - C(q^*) - t\,q^*$?
+
+$$
+\frac{dN^*}{dt} = \underbrace{\bigl[B' - C' - t\bigr]}_{=\,0}\frac{dq^*}{dt} - q^* = -q^*
+$$
+
+Es el **teorema de la envolvente**: para un cambio pequeño, el ajuste de $q^*$
+no tiene efecto de primer orden y solo cuenta el efecto directo.
+
+### El coste de oportunidad como precio sombra
+
+Cerramos el círculo con la escasez. Hay que repartir una cantidad fija $R$ de un
+recurso entre $n$ usos, con beneficios $B_i(x_i)$ crecientes y cóncavos:
+
+$$
+\max_{x_1,\dots,x_n} \sum_{i=1}^{n} B_i(x_i)
+\quad \text{sujeto a} \quad \sum_{i=1}^{n} x_i = R
+$$
+
+Con el lagrangiano
+$\mathcal{L} = \sum_i B_i(x_i) + \lambda\,(R - \sum_i x_i)$, las condiciones de
+primer orden de una solución interior son:
+
+$$
+B_1'(x_1^*) = B_2'(x_2^*) = \dots = B_n'(x_n^*) = \lambda
+$$
+
+Es el **principio equimarginal**: en el óptimo, la última unidad del recurso
+rinde lo mismo en todos sus usos. Si no fuera así, convendría trasladar recurso
+de donde rinde menos a donde rinde más.
+
+El multiplicador $\lambda$ es el **precio sombra** del recurso: lo que aumentaría
+el beneficio máximo si se dispusiera de un poco más, $\lambda = dB^*/dR$. También
+es su coste de oportunidad marginal, porque mide lo que se pierde al retirarlo de
+cualquier otro uso. La misma lógica explica la elección óptima en la
+[teoría del consumidor](03-teoria-del-consumidor.qmd).
 
 ## En síntesis
 
-- La escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad.
-- La frontera de posibilidades de producción representa gráficamente la
-  escasez: su pendiente mide el coste de oportunidad y su forma cóncava
-  refleja el coste de oportunidad creciente.
-- El análisis marginal —comparar beneficio marginal con coste marginal— es
-  la herramienta básica para encontrar el nivel óptimo de cualquier
-  actividad económica, y reaparecerá en casi todos los bloques siguientes
-  (teoría del consumidor, de la empresa, de los mercados de factores...).
+- La escasez obliga a elegir, y elegir siempre tiene un coste de oportunidad. Su
+  versión marginal es el precio sombra $\lambda$ del recurso escaso.
+- La pendiente de la FPP, en valor absoluto, es la RMT, igual al cociente de
+  costes marginales. La concavidad de la frontera refleja un coste de
+  oportunidad creciente.
+- Un óptimo interior exige $\text{BMg} = \text{CMg}$ y que el BMg corte al CMg
+  desde arriba. Con unidades enteras hay que comparar unidad a unidad.
+- El coste marginal no depende de los costes fijos, corta al coste medio en su
+  mínimo y es inversamente proporcional al producto marginal.
+- De la misma condición salen $p = \text{CMg}$ en competencia, el índice de
+  Lerner con poder de mercado y la respuesta del óptimo a un impuesto.
