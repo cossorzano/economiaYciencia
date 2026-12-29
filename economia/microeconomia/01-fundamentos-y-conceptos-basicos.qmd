@@ -6,6 +6,32 @@ sidebar: economia
 jupyter: python3
 ---
 
+::: {.callout-tip icon="false"}
+## En pocas palabras: qué puedes sacar de aquí
+
+- **Todo lo que eliges te cuesta algo, aunque sea gratis.** Una tarde en el sofá
+  cuesta lo mejor que habrías podido hacer con ella. Antes de decidir, pregúntate
+  a qué renuncias.
+- **Decide paso a paso, no a todo o nada.** La pregunta útil no suele ser «¿es
+  bueno estudiar?», sino «¿me compensa estudiar una hora más?». Sigue mientras lo
+  que ganas con el siguiente paso supere lo que te cuesta, y para cuando deje de
+  hacerlo.
+- **Lo que ya has gastado y no puedes recuperar no debería pesar.** Si la película
+  es mala, haber pagado la entrada no es motivo para quedarte: el dinero está
+  perdido igualmente, pero el resto de la tarde no.
+- **Más no siempre es mejor.** Volcarse cada vez más en una sola cosa suele salir
+  cada vez más caro, porque obliga a sacrificar cosas más valiosas.
+- **Producir más abarata cada unidad solo hasta cierto punto.** Si fabricar una
+  unidad más cuesta menos que la media, la media baja; si cuesta más, sube.
+- **Quien tiene clientes con pocas alternativas puede cobrar más.** Por eso el agua
+  suele ser más cara dentro de un aeropuerto que en el supermercado.
+- **Reparte tu tiempo y tu dinero donde más rindan.** Si una hora te cunde más en
+  una asignatura que en otra, cambia horas de una a otra hasta que dé lo mismo.
+
+El resto de la entrada explica de dónde salen estas ideas, con ejemplos, gráficos y
+algo de matemáticas.
+:::
+
 La microeconomía estudia cómo individuos, empresas y mercados toman decisiones
 ante la escasez de recursos. Este primer bloque introduce los conceptos que
 sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la
