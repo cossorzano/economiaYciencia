@@ -1,0 +1,534 @@
+---
+title: "¿Cuánta ciencia conviene financiar? Una mirada desde el análisis marginal"
+date: 2026-12-29
+categories: [financiación de la ciencia, análisis marginal, crecimiento]
+sidebar: ciencia
+jupyter: python3
+bibliography: referencias.bib
+link-citations: true
+---
+
+::: {.callout-tip icon="false"}
+## En pocas palabras: qué puedes sacar de aquí
+
+- **La ciencia agranda la tarta, pero tarda.** Dedicar recursos a investigar
+  significa consumir algo menos hoy para poder producir más mañana. Entre un
+  descubrimiento académico y su efecto en la industria pueden pasar unos 20 años
+  [@adams1990].
+- **Gastamos menos de lo que convendría.** La mayoría de los estudios encuentra que
+  la sociedad gana con la investigación bastante más de lo que gana quien la paga
+  [@hall2010; @bloom2013]. Por eso el mercado, por sí solo, se queda corto.
+- **Que la ciencia sea rentable no significa que cualquier gasto lo sea.** Lo que
+  importa es qué aporta el *siguiente* euro, y suele aportar menos que la media
+  [@jonessummers2022].
+- **Dar cada vez más dinero a los mismos rinde cada vez menos.** Es lo que se observa
+  en muchos estudios sobre el tamaño de las ayudas [@aagaard2020].
+- **El dinero no crea científicos de un día para otro.** Si el presupuesto sube de
+  golpe, una parte se va en salarios más altos y no en más investigación
+  [@goolsbee1998].
+- **Pedir dinero también cuesta.** En una sola convocatoria australiana, preparar las
+  solicitudes consumió unos 550 años de trabajo de investigadores [@herbert2013].
+- **El dinero público no suele espantar al privado.** Los estudios recientes tienden a
+  encontrar que lo atrae, también en España [@moretti2025; @gonzalez2008].
+
+El resto de la entrada explica de dónde salen estas ideas, qué estudios las apoyan y
+hasta dónde llega la evidencia.
+:::
+
+En [Fundamentos y conceptos
+básicos](../../economia/microeconomia/01-fundamentos-y-conceptos-basicos.qmd) vimos
+cuatro herramientas: el coste de oportunidad, la frontera de posibilidades de
+producción (FPP), la regla $\text{BMg} = \text{CMg}$ y el precio sombra de un recurso
+escaso. Aquí las aplicamos a una pregunta concreta: cuánto gastar en ciencia y cómo
+repartirlo.
+
+Las afirmaciones empíricas llevan su referencia; al final está la lista completa, con
+enlace a cada trabajo. Las figuras 1 y 2 y los ejemplos marcados como *ilustrativos*
+usan números inventados para explicar la lógica, no datos.
+
+## 1. La ciencia y la frontera de posibilidades de producción
+
+### Elegir ciencia hoy es elegir la frontera de mañana
+
+La ciencia ocupa un lugar especial en la FPP. Es uno de los bienes entre los que se
+reparte la producción de hoy y, a la vez, una de las causas de que la frontera se
+desplace mañana. Si $S$ son los recursos dedicados a ciencia y $C$ el consumo:
+
+$$
+\underbrace{T(C_0, S_0) = 0}_{\text{frontera de hoy}}
+\qquad\Longrightarrow\qquad
+\underbrace{Y_1 = A_1(S_0)\,F(K,L)}_{\text{producción de mañana}},
+\qquad \frac{dA_1}{dS_0} > 0
+$$
+
+$A$ es la **productividad total de los factores** (PTF): lo que se produce de más con
+el mismo capital $K$ y el mismo trabajo $L$. El coste de oportunidad de la ciencia es
+el consumo al que se renuncia hoy; su beneficio es una frontera más amplia en el
+futuro.
+
+```{python}
+#| label: fig-fpp-ciencia
+#| fig-cap: "Ejemplo ilustrativo (números inventados). Pasar de A a B cuesta consumo hoy, pero la frontera de mañana se expande más"
+import numpy as np
+import matplotlib.pyplot as plt
+
+AZUL, NARANJA = "#257de0", "#f47230"
+TINTA, GRIS, REJILLA, EJE = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
+
+def estilo(ax):
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.spines[["left", "bottom"]].set_color(EJE)
+    ax.tick_params(colors=GRIS, length=0)
+    ax.xaxis.label.set_color(GRIS)
+    ax.yaxis.label.set_color(GRIS)
+    ax.title.set_color(TINTA)
+
+t = np.linspace(0, np.pi / 2, 200)
+fig, (a, b) = plt.subplots(1, 2, figsize=(6, 3.5), sharex=True, sharey=True)
+
+a.plot(10 * np.cos(t), 10 * np.sin(t), color=GRIS, linewidth=2)
+for s, color, nombre in [(2, AZUL, "A"), (6, NARANJA, "B")]:
+    c = np.sqrt(100 - s**2)
+    a.plot(s, c, "o", color=color, markersize=9, markeredgecolor="white", markeredgewidth=2)
+    a.annotate(nombre, (s, c), textcoords="offset points", xytext=(8, 6), color=TINTA)
+a.set_title("Hoy")
+a.set_ylabel("Consumo")
+
+b.plot(10 * np.cos(t), 10 * np.sin(t), color=EJE, linewidth=2, linestyle="--", label="Frontera de hoy")
+b.plot(11 * np.cos(t), 11 * np.sin(t), color=AZUL, linewidth=2, label="Si hoy se elige A")
+b.plot(13 * np.cos(t), 13 * np.sin(t), color=NARANJA, linewidth=2, label="Si hoy se elige B")
+b.set_title("Mañana")
+b.legend(frameon=False, loc="lower left", labelcolor=TINTA, fontsize=8)
+
+for ax in (a, b):
+    ax.set_xlabel("Ciencia")
+    ax.set_xlim(0, 14)
+    ax.set_ylim(0, 14)
+    ax.set_xticks(range(0, 15, 2))
+    ax.set_aspect("equal")
+    estilo(ax)
+plt.tight_layout()
+plt.show()
+```
+
+### Por qué las ideas mueven la frontera
+
+Un tractor solo puede usarse en un campo a la vez; una fórmula puede usarse en todos.
+Las ideas son bienes **no rivales**, y esa propiedad es el motor del crecimiento en el
+modelo de @romer1990. En términos de costes, descubrir algo tiene un coste fijo alto
+$F$, pero volver a utilizarlo tiene un coste marginal casi nulo:
+
+$$
+\text{CMe}(n) = \frac{F}{n} + c, \qquad \text{CMg}(n) = c \approx 0
+$$
+
+El coste medio baja sin parar a medida que crece el número de usos $n$. Como el CMg
+queda siempre por debajo del CMe, cobrar un precio igual al coste marginal no permite
+recuperar $F$. Por eso, señala @romer1990, un mercado competitivo con empresas
+precio-aceptantes no puede sostener la producción de ideas.
+
+### Qué dice la evidencia
+
+- **Productividad.** La I+D financiada por el Gobierno explicaría en torno a una quinta
+  parte del crecimiento de la PTF empresarial de Estados Unidos desde la Segunda Guerra
+  Mundial [@fieldhouse2026].
+- **Agricultura.** Las variedades de alto rendimiento de la Revolución Verde
+  aumentaron las cosechas un 44 % entre 1965 y 2010. Retrasarlas diez años habría
+  costado un 17 % del PIB per cápita de los países en desarrollo en 2010
+  [@gollin2021].
+- **Salud.** La frontera no solo mide bienes de mercado. Un modelo epidemiológico
+  estima que el primer año de vacunación contra la covid-19 evitó 19,8 millones de
+  muertes, usando el exceso de mortalidad [@watson2022]. Es el efecto de vacunar, no
+  solo de la ciencia que lo hizo posible.
+- **De los artículos a las patentes.** El 80 % de los artículos científicos con alguna
+  cita enlaza, directa o indirectamente, con una patente posterior, y el 61 % de las
+  patentes enlaza con un artículo previo [@ahmadpoor2017]. En biomedicina, cerca del
+  30 % de las ayudas de los NIH, los institutos nacionales de salud estadounidenses,
+  genera artículos que luego cita una patente; solo un 10 % produce una directamente
+  [@li2017].
+
+La ciencia propia también sirve para aprovechar la ajena. En doce países de la OCDE, la
+I+D aceleró tanto la innovación como la adopción de tecnología ya existente
+[@griffith2004]. Es la **capacidad de absorción**: investigar ayuda a llegar a la
+frontera, además de a moverla.
+
+## 2. El beneficio marginal: privado frente a social
+
+### Por qué el mercado se queda corto
+
+Una empresa que investiga compara su coste marginal con lo que *ella* gana. Pero parte
+del conocimiento se filtra a competidores, clientes y otros sectores. Si $E(S)$ es ese
+beneficio externo, las dos condiciones de óptimo son distintas:
+
+$$
+\begin{aligned}
+\text{Mercado:} &\quad \text{BMg}_{\text{priv}}(S^m) = \text{CMg}(S^m) \\
+\text{Sociedad:} &\quad \text{BMg}_{\text{priv}}(S^*) + E'(S^*) = \text{CMg}(S^*)
+\end{aligned}
+$$ {#eq-social}
+
+Si $E' > 0$, y con el CMg cortando a ambas curvas desde abajo, resulta $S^m < S^*$: se
+investiga menos de lo deseable. @nelson1959 aplicó esta idea a la investigación básica.
+@arrow1962 añadió otras dos razones, el riesgo y los rendimientos crecientes en el uso
+de la información, y concluyó que el problema es mayor cuanto más básica es la
+investigación.
+
+```{python}
+#| label: fig-infrainversion
+#| fig-cap: "Ejemplo ilustrativo (números inventados). El mercado se detiene en 6 unidades; a la sociedad le convendría llegar a 10"
+s = np.linspace(0, 13, 100)
+fig, ax = plt.subplots(figsize=(6, 4.6))
+ax.fill_between(s, 110 - 5 * s, 10 + 5 * s, where=(s >= 6) & (s <= 10), color="#cce3fd", linewidth=0)
+ax.plot(s, 110 - 5 * s, color=AZUL, linewidth=2)
+ax.plot(s, 70 - 5 * s, color=AZUL, linewidth=2, linestyle="--")
+ax.plot(s, 10 + 5 * s, color=NARANJA, linewidth=2)
+ax.text(1.2, 107, "Beneficio marginal social", color=TINTA)
+ax.text(0.3, 53, "Beneficio\nmarginal\nprivado", color=TINTA, va="top")
+ax.text(11.6, 74, "Coste\nmarginal", color=TINTA, ha="right", va="bottom")
+for x, y, nombre, alto in [(6, 40, "Mercado", 20), (10, 60, "Óptimo\nsocial", 38)]:
+    ax.plot([x, x], [0, y], color=EJE, linewidth=1, linestyle=":")
+    ax.plot(x, y, "o", color=TINTA, markersize=8, markeredgecolor="white", markeredgewidth=2)
+    ax.text(x + 0.2, alto, nombre, color=TINTA, va="center")
+ax.annotate("Valor que se pierde", (7.3, 60), xytext=(8.3, 88), color=TINTA,
+            arrowprops=dict(arrowstyle="-", color=GRIS))
+ax.set_xlabel("Inversión en ciencia (S)")
+ax.set_ylabel("Valor por unidad adicional")
+ax.set_xlim(0, 14)
+ax.set_ylim(0, 118)
+estilo(ax)
+plt.tight_layout()
+plt.show()
+```
+
+En este ejemplo, $\text{BMg}_{\text{priv}} = 70 - 5S$, $E' = 40$ y
+$\text{CMg} = 10 + 5S$. El mercado elige $S^m = 6$ y el óptimo social es $S^* = 10$. El
+valor perdido es el área sombreada, $\int_6^{10} (100 - 10S)\,dS = 80$. Una subvención
+de 40 por unidad, igual al beneficio externo, llevaría al mercado hasta el óptimo.
+
+### Cuánto mide la diferencia
+
+- La revisión de @hall2010 concluye que el retorno privado de la I+D es claramente
+  positivo y que el social es aún mayor, aunque variable y medido con poca precisión.
+- @bloom2013 separan los dos efectos que una empresa causa en las demás: les transmite
+  conocimiento, pero también les quita clientes. Domina el primero. En la [versión de
+  trabajo](https://cep.lse.ac.uk/pubs/download/dp0675.pdf) calculan un retorno social
+  del 55 %, frente a un 21 % privado.
+- @jones1998 traducen esa brecha a cantidades: con supuestos prudentes, la inversión
+  óptima en I+D sería al menos **entre dos y cuatro veces** la observada.
+- @fieldhouse2026 estiman para la I+D pública no militar de Estados Unidos retornos de
+  entre el **140 % y el 210 %**, que interpretan como señal de infrainversión.
+
+::: {.callout-note collapse="true"}
+## ¿Cómo puede salir un retorno del 200 %?
+Por una idea ya conocida: el producto marginal de un recurso escaso es alto. Si la
+elasticidad de la producción respecto al capital público en I+D es $\gamma$, entonces
+
+$$
+\frac{\partial Y}{\partial K_G} = \gamma\,\frac{Y}{K_G}
+$$
+
+En un [borrador de 2023](https://cdep.sipa.columbia.edu/sites/default/files/content/Fieldhouse.pdf),
+Fieldhouse y Mertens obtenían $\gamma \approx 0{,}12$, con un capital público en I+D
+cercano al 6 % del PIB. El producto marginal bruto es entonces $0{,}12/0{,}06 = 2$: un
+dólar más de ese capital se asocia con unos 2 dólares más de producción al año. A eso
+hay que restarle la depreciación. La cifra es grande porque $K_G$ es pequeño, y bajaría
+si $K_G$ creciera mucho.
+:::
+
+### El caso de la investigación básica
+
+La brecha entre lo privado y lo social no es igual en toda la ciencia. Con datos de
+empresas francesas, @akcigit2021 encuentran que la investigación básica y la aplicada
+generan externalidades de distinta naturaleza y tamaño. Subvencionarlas por igual
+puede acabar financiando demasiada investigación aplicada. Mejora más el bienestar
+orientar el apoyo a la investigación básica pública.
+
+También importa el plazo. @budish2015 muestran que la investigación privada contra el
+cáncer se desvía de los proyectos largos, como la prevención o los tratamientos en
+fases tempranas, hacia los de resultado rápido.
+
+## 3. Retorno medio y retorno marginal no son lo mismo
+
+Decir «cada euro invertido en ciencia devuelve cinco» describe un **promedio**. Para
+decidir si conviene gastar más hace falta el retorno del **siguiente** euro. Es la
+misma distinción que había entre coste medio y coste marginal.
+
+@jonessummers2022 calculan el promedio de una forma muy directa. Si toda la mejora de
+productividad $g$ procede de la innovación, que cuesta una fracción $x/y$ del PIB, y
+$r$ es la tasa de descuento, la relación entre beneficio y coste es:
+
+$$
+\rho_{\text{medio}} = \frac{g/r}{x/y} = \frac{0{,}018/0{,}05}{0{,}027} \approx 13{,}3
+$$
+
+Son 13,3 dólares por dólar en su [cálculo de
+partida](https://www.kellogg.northwestern.edu/faculty/jones-ben/htm/Social%20Returns%20_%20Jones%20Summers%20_%20NBER.pdf).
+Al tener en cuenta los retrasos y la inversión necesaria para aplicar las ideas, su
+cifra prudente baja a unos **5 dólares por dólar**.
+
+### Por qué el marginal es menor
+
+Supón que las ideas nuevas dependen del esfuerzo investigador $S$ y del conocimiento
+acumulado $A$:
+
+$$
+\dot{A} = \theta\, S^{\beta} A^{\phi}
+$$ {#eq-ideas}
+
+La derivada respecto al esfuerzo da la relación entre el producto marginal y el medio:
+
+$$
+\text{PMg}_S = \frac{\partial \dot{A}}{\partial S} = \beta\,\frac{\dot{A}}{S}
+= \beta \cdot \text{PMe}_S
+$$
+
+Si $\beta < 1$, hay rendimientos decrecientes: por ejemplo, porque varios equipos
+persiguen a la vez el mismo hallazgo. Con un coste $w$ por unidad de esfuerzo, la
+relación $\text{CMg} = w/\text{PMg}$ de la entrada anterior implica
+$\text{CMg} = \text{CMe}/\beta$: **la siguiente idea cuesta más que la idea media**.
+
+@jonessummers2022 llevan esta función a un modelo de crecimiento completo, en el que
+también cuenta cuánto facilitan las ideas de hoy las de mañana ($\phi$). Según el caso,
+el retorno marginal cae desde los 13,3 dólares de media hasta entre 11,4 y 3,7. Es
+menor que el medio, pero sigue siendo muy superior a 1.
+
+```{python}
+#| label: fig-medio-marginal
+#| fig-cap: "Beneficio social por dólar adicional de I+D según la intensidad de los rendimientos decrecientes. Cálculo de partida, sin retrasos. Datos: Jones y Summers (2022), tabla 7 de la versión de trabajo"
+beta = ["0,23", "0,45", "0,68", "0,90", "1,13", "1,35", "1,58"]
+marginal = [3.7, 6.1, 7.8, 9.0, 10.0, 10.8, 11.4]
+fig, ax = plt.subplots(figsize=(6, 4.2))
+barras = ax.barh(beta, marginal, color=AZUL, height=0.6)
+ax.bar_label(barras, [f"{m:.1f}".replace(".", ",") for m in marginal], padding=4, color=TINTA)
+ax.axvline(13.3, color=GRIS, linewidth=1.5, linestyle="--")
+ax.text(13.5, 6.3, "Retorno medio:\n13,3", color=TINTA, va="top")
+ax.axvline(1, color=NARANJA, linewidth=1.5)
+ax.text(1.2, 6.65, "Umbral: 1 $", color=TINTA, va="bottom")
+ax.set_xlabel("Dólares de beneficio social por dólar adicional")
+ax.set_ylabel("Elasticidad del esfuerzo (β)")
+ax.set_xlim(0, 17.5)
+ax.set_ylim(-0.6, 7.2)
+estilo(ax)
+plt.tight_layout()
+plt.show()
+```
+
+## 4. El coste marginal de la ciencia
+
+### Las ideas son cada vez más caras
+
+@bloom2020 estudian varios sectores, productos y empresas y ven el mismo patrón: el
+esfuerzo investigador crece mucho y su productividad cae. Mantener la ley de Moore
+exigía ya más de 18 veces los investigadores necesarios a principios de los años
+setenta. En la @eq-ideas, es lo que se espera si cada avance hace más difícil el
+siguiente.
+
+Una explicación es la **carga del conocimiento** [@jones2009]: cuanto más se sabe, más
+hay que estudiar para llegar a la frontera. Los inventores patentan por primera vez a
+mayor edad, se especializan más y trabajan en equipos más grandes.
+
+Que la idea siguiente cueste más no implica que haya que dejar de buscarla. La regla
+sigue siendo comparar ese coste con su beneficio, que hoy se reparte entre una economía
+mayor.
+
+### Los científicos no se improvisan
+
+La mayor parte del gasto en I+D son salarios, y formar a un investigador lleva años. Si
+la oferta de científicos es **inelástica** a corto plazo, un aumento brusco del
+presupuesto se va en buena parte en salarios más altos. @goolsbee1998 calcula que, por
+este motivo, las estimaciones habituales de la eficacia del gasto público podrían estar
+infladas entre un 30 % y un 50 %.
+
+El caso de los NIH ilustra la importancia del ritmo. Su presupuesto se duplicó entre
+1998 y 2003 y después se frenó, lo que provocó graves problemas de ajuste en el mercado
+de investigadores [@freeman2009]. Con costes de ajuste, un crecimiento gradual y
+previsible puede rendir más que un gran impulso seguido de un frenazo.
+
+### El coste de los fondos públicos
+
+Un euro público cuesta más de un euro, porque los impuestos distorsionan decisiones.
+@ballard1982 estimaron para Estados Unidos una pérdida adicional de entre 34 y 48
+centavos por cada dólar más recaudado. Si llamamos $\mu$ a esa pérdida, la condición de óptimo
+pasa a ser:
+
+$$
+\text{BMg}_{\text{social}} = (1 + \mu)\,\text{CMg}
+$$
+
+La ciencia pública debería rendir, por tanto, no 1, sino entre 1,34 y 1,48 por dólar.
+Las estimaciones anteriores superan ese listón con holgura.
+
+### El coste de oportunidad de pedir financiación
+
+El tiempo de los investigadores también es escaso. En la convocatoria australiana de
+2012 estudiada por @herbert2013 se presentaron 3727 propuestas, con una media de 34
+días de trabajo cada una, y se financiaron 731. Haciendo la cuenta, cada proyecto
+concedido «costó» unos $\frac{3727}{731} \times 34 \approx 173$ días de trabajo de
+solicitantes. Además, dedicar más tiempo a una propuesta no aumentaba su probabilidad
+de éxito.
+
+@gross2019 lo analizan como un concurso: cuando hay muy pocas ayudas, el esfuerzo
+gastado en competir puede llegar a ser comparable al valor científico de lo que se
+financia. Entre las alternativas proponen loterías parciales o financiar según los
+resultados pasados.
+
+## 5. Cómo repartir el dinero: el principio equimarginal
+
+Dado un presupuesto $R$, el reparto óptimo iguala el rendimiento del último euro en
+todos los proyectos:
+
+$$
+B_1'(x_1^*) = B_2'(x_2^*) = \dots = B_n'(x_n^*) = \lambda
+$$ {#eq-equi}
+
+El precio sombra $\lambda$ es lo que aportaría un euro más de presupuesto. Si es mayor
+que el coste de los fondos, $1 + \mu$, compensa ampliar el presupuesto y no solo
+repartirlo mejor.
+
+### ¿Concentrar o repartir?
+
+Si el rendimiento de cada grupo es decreciente, concentrarlo todo en unos pocos es
+ineficiente. La evidencia apunta en esa dirección:
+
+- En Canadá, el impacto científico crecía menos que proporcionalmente con la
+  financiación, así que el impacto por dólar era menor en las ayudas grandes
+  [@fortin2013].
+- En Quebec, con 12 720 investigadores, concentrar los fondos en una élite daba
+  rendimientos marginales decrecientes [@mongeon2016].
+- Una revisión de 92 trabajos encuentra un respaldo amplio a rendimientos estancados o
+  decrecientes con el tamaño de la ayuda, y más argumentos a favor de repartir
+  [@aagaard2020].
+
+Repartir mejor **no** significa repartir a partes iguales. *Ejemplo ilustrativo:* dos
+grupos producen $B_1 = 2\sqrt{x_1}$ y $B_2 = \sqrt{x_2}$, con $x_1 + x_2 = 1$. La
+@eq-equi exige $1/\sqrt{x_1} = 1/(2\sqrt{x_2})$, de donde $x_1 = 4x_2$:
+
+| Reparto | $x_1$ | $x_2$ | Resultado total |
+|:---|---:|---:|---:|
+| Todo al mejor | 100 % | 0 % | 2,00 |
+| A partes iguales | 50 % | 50 % | 2,12 |
+| Equimarginal | 80 % | 20 % | **2,24** |
+
+El grupo más productivo recibe más, pero no todo.
+
+### El problema: el rendimiento marginal no se ve de antemano
+
+Para aplicar la regla habría que saber qué proyecto rendirá más, y ahí la evidencia está
+dividida:
+
+- Con más de 130 000 proyectos de los NIH, @li2015 encuentran que una mejor puntuación
+  de los evaluadores va asociada a mejores resultados, incluso descontando el historial
+  del investigador.
+- @fang2016 reanalizan esos datos y ven que, *entre los proyectos ya bien puntuados*,
+  la nota apenas distingue cuáles serán más productivos.
+- En un experimento que reprodujo la evaluación de los NIH, los revisores no
+  coincidieron al valorar las mismas 25 solicitudes [@pier2018].
+
+Una lectura compatible con los tres es que la evaluación separa lo bueno de lo malo,
+pero no ordena bien lo que está cerca del corte, que es justo donde se decide en el
+margen.
+
+Al ser los resultados tan inciertos, también importa **cómo** se financia. Los
+investigadores del Howard Hughes Medical Institute, que tolera el fracaso inicial y
+premia el éxito a largo plazo, produjeron artículos de gran impacto a un ritmo mucho
+mayor que científicos comparables financiados por los NIH [@azoulay2011]. @franzoni2022
+revisan trabajos que sugieren un sesgo de los financiadores contra la investigación
+arriesgada, y toman como ejemplo las dificultades de quienes abrieron el camino del
+ARN mensajero.
+
+## 6. ¿Qué pasa en el margen cuando cambia la financiación?
+
+### Efecto sobre la propia investigación
+
+Varios estudios aprovechan cambios de financiación casi fortuitos, como quedar justo por
+encima o por debajo del corte. Miden, por tanto, un efecto cercano al marginal:
+
+- Diez millones de dólares adicionales de los NIH generan **2,3 patentes** más en
+  empresas farmacéuticas y biotecnológicas [@azoulay2019].
+- En cambio, para un investigador concreto, conseguir una ayuda estándar de los NIH
+  aumenta sus publicaciones solo un **7 %** en cinco años. Una posible razón es que
+  quien no la obtiene encuentra otra fuente [@jacob2011].
+- Los recortes también enseñan. Cuando cayó de golpe la financiación federal de un
+  campo, los investigadores publicaron menos y crearon menos empresas tecnológicas.
+  Patentaron más, pero con patentes de menor calidad y más a menudo en manos privadas
+  [@babina2023].
+
+No hay contradicción entre un retorno social muy alto y un efecto individual modesto:
+el primero suma los beneficios de toda la economía durante décadas; el segundo mide lo
+que cambia en el currículum de una persona.
+
+### ¿Desplaza el dinero público al privado?
+
+Si cada euro público sustituyera a uno privado, el beneficio marginal sería casi nulo.
+La revisión clásica de @david2000 no llegaba a una conclusión clara. Varios
+trabajos posteriores apuntan a la complementariedad o, al menos, a que no hay
+desplazamiento:
+
+| Estudio | Ámbito | Resultado |
+|:---|:---|:---|
+| @moretti2025 | OCDE y Francia | Un 10 % más de I+D pública genera un 5–6 % más de I+D privada |
+| @sussex2016 | Biomedicina, Reino Unido | Cada libra pública se asocia con 0,83–1,07 libras privadas adicionales |
+| @gonzalez2008 | Industria, España | Sin desplazamiento, ni total ni parcial; algunas empresas pequeñas no harían I+D sin ayuda |
+
+### El tiempo como parte del precio
+
+Un beneficio que llega dentro de $n$ años debe descontarse: vale $B/(1+r)^n$. Con el
+retraso de unos 20 años que halla @adams1990 entre la ciencia académica y la
+productividad, 100 euros futuros valen hoy unos 38 si $r = 5\,\%$, y unos 67 si
+$r = 2\,\%$. La decisión de financiar ciencia básica es, por eso, muy sensible a cuánto
+valoramos el futuro. El propio Adams deduce que una subida del tipo de interés real
+perjudica más a la investigación básica que al desarrollo.
+
+### Una externalidad entre países
+
+El conocimiento cruza fronteras. @desouza2026 calculan que los beneficios mundiales de
+la I+D pública no militar de Estados Unidos son aproximadamente el **doble** que los
+nacionales. Es la @eq-social a escala internacional: cada país compara el coste con su
+parte del beneficio, y tiende a invertir menos de lo que convendría al conjunto. Esto
+da un argumento económico a los programas compartidos.
+
+Ese flujo puede romperse. Cuando la Primera Guerra Mundial cortó la cooperación
+científica, los investigadores que dependían de avances extranjeros publicaron menos
+en las mejores revistas y produjeron menos trabajos nominados al Nobel [@iaria2018].
+
+## 7. Qué sabemos y qué no
+
+Esta valoración de la solidez es una lectura personal de los trabajos citados:
+
+| Idea | Solidez de la evidencia |
+|:---|:---|
+| El retorno social de la I+D supera al privado | **Alta** en la dirección; la magnitud es imprecisa [@hall2010] |
+| Se invierte menos de lo óptimo | **Media-alta**; coinciden métodos distintos, pero depende de modelos [@jones1998; @fieldhouse2026] |
+| El retorno marginal es menor que el medio | **Media**; se deduce de modelos con parámetros poco conocidos [@jonessummers2022] |
+| Las ayudas muy grandes rinden menos por euro | **Media**; muchos estudios, casi siempre correlacionales y medidos con publicaciones [@aagaard2020] |
+| Los evaluadores aciertan con los mejores proyectos | **Discutida** [@li2015; @fang2016; @pier2018] |
+
+Tres cautelas más:
+
+1. **Predomina Estados Unidos.** Una economía más pequeña, como la española,
+   retiene probablemente una parte menor de los beneficios de su ciencia, pero puede
+   ganar más en capacidad de absorción. Es una inferencia a partir de los estudios
+   anteriores, no un resultado medido en ellos.
+2. **Patentes y artículos no son bienestar.** Son lo que se puede contar, y dejan fuera
+   buena parte de lo que importa.
+3. **No toda la I+D es ciencia.** Varias cifras, como las de @jonessummers2022 o
+   @bloom2013, incluyen I+D empresarial y no pueden trasladarse sin más a un proyecto
+   universitario.
+
+## En síntesis
+
+- La ciencia compite por los recursos de hoy y amplía la frontera de mañana. Su coste
+  de oportunidad es inmediato; su beneficio llega tarde y se reparte entre muchos.
+- Como quien investiga no captura todo el beneficio, $\text{BMg}_{\text{priv}} <
+  \text{BMg}_{\text{social}}$ y el mercado invierte de menos.
+- Para decidir cuánto gastar importa el retorno marginal, no el medio. Es menor, pero
+  las estimaciones disponibles siguen muy por encima del coste.
+- El coste marginal crece: las ideas son más difíciles y los científicos, escasos a
+  corto plazo. Eso aconseja aumentos sostenidos antes que bruscos.
+- Repartir bien exige igualar rendimientos marginales. Ni todo a la élite ni todos lo
+  mismo, y con humildad sobre lo que se puede predecir.
+
+## Referencias
+
+::: {#refs}
+:::
