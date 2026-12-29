@@ -1,0 +1,445 @@
+---
+title: "¿Cuánto gana una empresa investigando? La I+D privada y su relación con la pública"
+date: 2026-12-29
+categories: [I+D empresarial, competitividad, análisis marginal]
+sidebar: ciencia
+jupyter: python3
+bibliography: referencias.bib
+link-citations: true
+---
+
+::: {.callout-tip icon="false"}
+## En pocas palabras: qué puedes sacar de aquí
+
+- **Las empresas dedican a I+D una parte importante de lo que ganan, pero depende
+  mucho del sector.** En las cotizadas de Estados Unidos son unos 24 dólares de cada
+  100 de beneficio antes de investigar: unos 40 en las farmacéuticas y 5 en la
+  alimentación [@damodaran2026].
+- **Investigar compensa, y más en los sectores tecnológicos.** En la industria alemana
+  eleva el valor de una empresa típica un 6,7 % en alta tecnología y un 2,8 % en baja
+  [@peters2017].
+- **La ventaja caduca.** Los rivales aprenden e imitan, así que hay que seguir
+  investigando para conservarla. Por eso muchas empresas confían más en el secreto y
+  en llegar antes que en las patentes [@cohen2000].
+- **No es una máquina de hacer dinero.** En bolsa, las empresas que investigan han
+  rendido, de media, lo mismo que las que no [@chan2001].
+- **Lo público y lo privado se necesitan.** Todos los medicamentos nuevos aprobados en
+  Estados Unidos entre 2010 y 2016 se apoyaban en investigación con financiación
+  pública [@cleary2018].
+- **Quien inventa se queda con una parte pequeña.** La mayor parte del beneficio acaba
+  en los consumidores, en forma de productos mejores o más baratos [@nordhaus2004].
+- **Los beneficios cruzan fronteras, pero no solos.** Para aprovechar lo que descubren
+  otros hace falta investigar también en casa [@keller2004].
+
+El resto de la entrada explica de dónde salen estas ideas, con datos por sectores y
+países.
+:::
+
+En la [entrada anterior](01-financiar-ciencia-analisis-marginal.qmd) miramos la ciencia
+con los ojos de la sociedad. Aquí nos ponemos en el lugar de la empresa: cuánto le
+conviene investigar, qué gana con ello y cómo se relaciona su I+D con la pública.
+
+Las afirmaciones empíricas llevan su referencia, con enlace en la lista final. Los
+ejemplos marcados como *ilustrativos* usan números inventados.
+
+## 1. Cuánto le conviene investigar a una empresa
+
+### La regla marginal, vista desde la empresa
+
+Una empresa vende $q$ unidades a un precio $p$, con un coste marginal $c$. Gasta $R$ en
+I+D, que mejora el producto y aumenta la demanda, $q(p, R)$. Su beneficio es:
+
+$$
+\pi = (p - c)\,q(p,R) - R
+$$
+
+Al derivar respecto a $R$ aparece la regla $\text{BMg} = \text{CMg}$. El último euro de
+I+D debe generar un euro de margen:
+
+$$
+(p - c)\,\frac{\partial q}{\partial R} = 1
+$$
+
+Multiplicando por $R/(pq)$ se obtiene la parte de las ventas que conviene dedicar a I+D:
+
+$$
+\frac{R}{pq} = \underbrace{\frac{p-c}{p}}_{\text{margen}} \cdot
+\underbrace{\frac{\partial q}{\partial R}\,\frac{R}{q}}_{\varepsilon_R}
+= \frac{\varepsilon_R}{|\varepsilon_p|}
+$$ {#eq-intensidad}
+
+El último paso usa el [índice de
+Lerner](../../economia/microeconomia/01-fundamentos-y-conceptos-basicos.qmd), que iguala
+el margen a $1/|\varepsilon_p|$. Es la condición que @dorfman1954 obtuvieron para la
+publicidad, aplicada aquí a la I+D. Dice que una empresa invertirá más cuando:
+
+- **la I+D mueva mucho la demanda** ($\varepsilon_R$ alta), porque hay oportunidades
+  tecnológicas;
+- **el margen sea amplio** ($|\varepsilon_p|$ baja), porque cada cliente ganado vale más.
+
+*Ejemplo ilustrativo.* Con un margen del 60 % y $\varepsilon_R = 0{,}3$, conviene
+dedicar a I+D el 18 % de las ventas. Con un margen del 10 % y $\varepsilon_R = 0{,}1$,
+basta el 1 %.
+
+La I+D también puede abaratar la producción en lugar de mejorar el producto. La lógica
+es la misma: invertir hasta que el último euro ahorre un euro.
+
+### Cuánto dura la ventaja
+
+Ese beneficio no llega de una vez ni dura siempre. Si una innovación aporta un margen
+$m$ al año, la tasa de descuento es $r$ y los imitadores erosionan la ventaja a un ritmo
+$\delta$, su valor es:
+
+$$
+V = \int_0^{\infty} m\,e^{-(r+\delta)t}\,dt = \frac{m}{r + \delta}
+$$
+
+*Ejemplo ilustrativo.* Con $m = 100$ y $r = 10\,\%$, una ventaja eterna valdría 1000. Si
+se erosiona un 20 % al año, vale 333. **La velocidad de imitación importa tanto como la
+calidad de la idea.**
+
+## 2. ¿Cuánto de sus beneficios invierten las empresas en I+D?
+
+La I+D se paga antes de calcular el beneficio, así que la comparación más limpia es con
+el **beneficio operativo antes de I+D**: lo que la empresa habría ganado si no hubiera
+investigado ese año.
+
+$$
+\text{esfuerzo} = \frac{\text{I+D}}{\text{beneficio operativo} + \text{I+D}}
+$$
+
+La figura aplica esta cuenta a las empresas cotizadas en Estados Unidos, con los datos
+sectoriales que publica Aswath Damodaran, de la Universidad de Nueva York.
+
+```{python}
+#| label: fig-sectores
+#| fig-cap: "Gasto en I+D de las empresas cotizadas en Estados Unidos, como porcentaje de las ventas y del beneficio operativo antes de I+D. Cálculo propio con datos de Damodaran (enero de 2026)"
+import matplotlib.pyplot as plt
+
+AZUL, NARANJA = "#257de0", "#f47230"
+TINTA, GRIS, EJE = "#191919", "#666666", "#c2c2c2"
+
+# sector: (I+D / ventas, margen operativo), en %
+datos = {
+    "Biotecnología": (42.89, 8.97),
+    "Automóviles": (5.30, 2.32),
+    "Farmacia": (20.94, 29.54),
+    "Equipos de telecom.": (14.36, 20.70),
+    "Software": (15.98, 32.98),
+    "Productos sanitarios": (7.20, 15.34),
+    "Aeroespacial y defensa": (4.02, 8.65),
+    "Semiconductores": (15.36, 35.33),
+    "Ordenadores": (7.08, 22.48),
+    "Total sin financieras": (4.14, 13.14),
+    "Química especializada": (2.61, 12.17),
+    "Maquinaria": (2.03, 15.86),
+    "Alimentación": (0.60, 10.63),
+}
+filas = sorted(((n, v, 100 * v / (v + m)) for n, (v, m) in datos.items()), key=lambda f: f[2])
+nombres = [f[0] for f in filas]
+colores = [GRIS if n.startswith("Total") else AZUL for n in nombres]
+
+fig, ejes = plt.subplots(1, 2, figsize=(6, 5), sharey=True)
+for ax, k, titulo, tope, dec in [(ejes[0], 1, "% de las ventas", 58, 1),
+                                 (ejes[1], 2, "% del beneficio\nantes de I+D", 108, 0)]:
+    vals = [f[k] for f in filas]
+    b = ax.barh(nombres, vals, color=colores, height=0.65)
+    ax.bar_label(b, [f"{v:.{dec}f}".replace(".", ",") for v in vals], padding=3, color=TINTA, fontsize=9)
+    ax.set_title(titulo, fontsize=10, color=TINTA)
+    ax.set_xlim(0, tope)
+    ax.set_xticks([])
+    ax.spines[["top", "right", "bottom"]].set_visible(False)
+    ax.spines["left"].set_color(EJE)
+    ax.tick_params(colors=TINTA, length=0, labelsize=9)
+plt.tight_layout()
+plt.show()
+```
+
+Tres lecturas:
+
+- **En conjunto**, las empresas no financieras dedican a I+D el 4,1 % de sus ventas,
+  que equivale a cerca del **24 % de su beneficio antes de investigar**.
+- **Los dos porcentajes cuentan historias distintas.** Los semiconductores gastan
+  mucho sobre ventas (15 %), pero con márgenes muy altos eso supone un 30 % del
+  beneficio. El automóvil gasta solo un 5 % de las ventas y, con márgenes mínimos,
+  destina a I+D el 70 % de lo que gana antes de investigar.
+- **En biotecnología** la I+D absorbe más del 80 %. Muchas de estas empresas aún no
+  venden nada: viven de inversores que apuestan por resultados futuros.
+
+La @eq-intensidad ayuda a entender el patrón: software, farmacia y semiconductores
+combinan oportunidades tecnológicas con márgenes amplios. El automóvil recuerda que la
+regla no lo explica todo. Allí la I+D se parece más al precio de seguir compitiendo.
+
+### Comparación entre regiones
+
+El *Scoreboard* de la Comisión Europea sigue a los 2000 mayores inversores en I+D del
+mundo. En 2024 gastaron de media un 5,4 % de sus ventas: un 8,4 % las empresas de
+Estados Unidos, un 4,4 % las de la UE, un 4,2 % las de Japón y un 4 % las de China
+[@jrc2025]. Parte de la diferencia es de composición: Estados Unidos concentra el 77 %
+de la inversión mundial en software, uno de los sectores que más I+D requieren.
+
+## 3. ¿Cuánta ventaja da investigar?
+
+### En general, un retorno positivo pero incierto
+
+La revisión de @hall2010 concluye que el retorno privado de la I+D es positivo y algo
+mayor que el del capital ordinario. Un metaanálisis posterior, con 1253 estimaciones de
+65 estudios, confirma el signo, pero encuentra efectos **menores** que los de revisiones
+anteriores y muy distintos entre empresas [@ugur2016].
+
+Hay buena evidencia para España. Con más de 1800 empresas manufactureras en los años
+noventa, @doraszelski2013 encuentran que la I+D es clave para explicar por qué unas son
+más productivas que otras. También ven que sus resultados son muy inciertos: dos
+empresas que invierten lo mismo pueden acabar en lugares muy distintos.
+
+### Dentro de cada sector
+
+| Estudio | Empresas | Qué diferencia encuentra entre sectores |
+|:---|:---|:---|
+| @peters2017 | Industria alemana | Hacer I+D eleva el valor de la empresa mediana un **6,7 %** en alta tecnología y un **2,8 %** en baja |
+| @montresor2015 | Más de 1000 grandes inversores del mundo | El conocimiento es el factor que más rinde, pero **solo en alta tecnología**; en el resto pesa más el capital físico |
+| @kumbhakar2012 | 532 grandes inversores europeos | La I+D eleva la productividad sobre todo en alta tecnología; en baja, el efecto es pequeño |
+
+El resultado es coherente con la @eq-intensidad: donde la I+D rinde más, se invierte
+más. Que en un sector tradicional rinda menos no significa que no sirva. Significa que
+el óptimo se alcanza antes.
+
+### Ventaja sobre los rivales
+
+La I+D cambia también la posición frente a los competidores. @cefis2005 observan que
+las empresas innovadoras ganan más que las no innovadoras, que la brecha es mayor para
+quienes innovan **de forma persistente** y que se mantiene a largo plazo. Es una
+asociación: también puede ocurrir que las empresas más rentables tengan más medios para
+innovar.
+
+Parte de esa ganancia es a costa de otros. @bloom2013 muestran que la I+D de una empresa
+ayuda a las que usan tecnologías parecidas y perjudica a las que venden productos
+parecidos. @kogan2017 llegan a algo similar con el valor bursátil de las patentes: las
+innovaciones valiosas van seguidas de crecimiento y también de **destrucción creativa**.
+
+Para la empresa, quitar clientes al rival cuenta como beneficio. Para la sociedad es,
+en gran parte, un traspaso.
+
+### Cuánto influye la competencia
+
+¿Investiga más quien tiene muchos rivales o quien tiene pocos? @aghion2005 encuentran
+una **U invertida**. Si las empresas van igualadas, competir empuja a innovar para
+escapar de las demás. Si una va muy rezagada, más competencia reduce el premio por
+alcanzar a la líder y la desanima. El máximo está en un punto intermedio.
+
+### Proteger la ventaja
+
+La imitación es rápida. En una muestra clásica de 48 innovaciones, el 60 % de las que
+estaban patentadas y tuvieron éxito fueron imitadas en cuatro años [@mansfield1981]. Una
+encuesta a 1478 laboratorios industriales de Estados Unidos halló que, en la mayoría de
+los sectores, las patentes eran el mecanismo de protección **menos** valorado, por
+detrás del secreto y de llegar antes al mercado [@cohen2000].
+
+### ¿Y para el accionista?
+
+En un estudio clásico con datos de Estados Unidos, las acciones de las empresas con I+D rindieron de
+media lo mismo que las de las empresas sin ella [@chan2001]. No quiere decir que
+investigar no sirva: en promedio, el mercado parece
+incluir ya en el precio los beneficios esperados. La excepción eran empresas castigadas en
+bolsa que seguían invirtiendo mucho en I+D: rindieron más de lo previsto. Es lo
+que cabe esperar si las empresas invierten hasta que el último euro rinde lo que cuesta
+el capital.
+
+El riesgo, en cambio, es mayor: cuanta más I+D, más oscila la acción [@chan2001]. En
+farmacia, llevar un medicamento nuevo al mercado cuesta una mediana de 985 millones de
+dólares, contando los ensayos fallidos y el coste del capital [@wouters2020].
+
+## 4. Investigación pública y privada en el mundo
+
+### Quién paga la I+D
+
+```{python}
+#| label: fig-paises
+#| fig-cap: "Origen de la financiación de toda la I+D de cada país en 2023. «Otros» incluye fondos del extranjero, universidades, entidades sin ánimo de lucro y gasto sin desglosar. Datos: Eurostat"
+paises = {
+    "España": (47.98, 38.30), "Italia": (51.14, 36.89), "UE-27": (56.72, 30.06),
+    "Alemania": (62.59, 29.76), "Estados Unidos": (68.78, 19.06), "Corea del Sur": (76.05, 22.85),
+    "Japón": (77.96, 15.94), "China": (79.27, 17.07),
+}
+nombres = list(paises)
+emp = [v[0] for v in paises.values()]
+gob = [v[1] for v in paises.values()]
+otros = [100 - e - g for e, g in zip(emp, gob)]
+
+fig, ax = plt.subplots(figsize=(6, 4.2))
+izq = [0] * len(nombres)
+for vals, color, etiqueta, tinta in [(emp, AZUL, "Empresas", "white"), (gob, NARANJA, "Gobierno", TINTA),
+                                     (otros, "#d9d9d9", "Otros", TINTA)]:
+    b = ax.barh(nombres, vals, left=izq, color=color, height=0.65, edgecolor="white", linewidth=1.5, label=etiqueta)
+    ax.bar_label(b, [f"{v:.0f}" if v >= 5 else "" for v in vals], label_type="center", color=tinta, fontsize=9)
+    izq = [i + v for i, v in zip(izq, vals)]
+ax.set_xlim(0, 100)
+ax.set_xticks([])
+ax.set_xlabel("% del gasto total en I+D", color=GRIS)
+ax.spines[["top", "right", "bottom"]].set_visible(False)
+ax.spines["left"].set_color(EJE)
+ax.tick_params(colors=TINTA, length=0)
+ax.legend(frameon=False, ncols=3, loc="lower center", bbox_to_anchor=(0.45, 1.0), labelcolor=TINTA)
+plt.tight_layout()
+plt.show()
+```
+
+Se distinguen tres perfiles [@eurostat2026]:
+
+- **Asia oriental** (China, Japón, Corea): las empresas financian más de tres cuartas
+  partes.
+- **Estados Unidos**: predominan las empresas, con un sector público cercano a la quinta
+  parte.
+- **Sur de Europa** (España, Italia): las empresas aportan alrededor de la mitad y el
+  Gobierno más de un tercio.
+
+Israel es un caso aparte. Sus empresas ejecutan el 94 % de la I+D, pero financian solo
+el 45 %; otro 45 % procede del extranjero y de otras fuentes nacionales [@bmftr2026].
+
+Pagar e investigar son cosas distintas. En 2023, las empresas de Estados Unidos
+ejecutaron el 78 % de la I+D y financiaron el 69 %. En Alemania fueron el 69 % y el 63 %
+[@bmftr2026]. La diferencia son fondos ajenos, en parte públicos, que se gastan dentro
+de las empresas.
+
+### Un reparto del trabajo
+
+La investigación pública y la privada no hacen lo mismo:
+
+- **Medicamentos.** La financiación de los NIH, los institutos de salud de Estados
+  Unidos, contribuyó a la ciencia asociada a los 210 fármacos nuevos aprobados entre
+  2010 y 2016. Más del 90 % era investigación básica sobre las dianas biológicas, no
+  sobre los fármacos [@cleary2018].
+- **Patentes.** Casi un tercio de las patentes de Estados Unidos se apoya directamente en
+  investigación con fondos federales [@fleming2019].
+- **Calidad.** Las patentes ligadas a la mejor ciencia valen el doble que las ligadas a
+  ciencia de menor calidad [@poege2019].
+
+Mientras tanto, las grandes empresas publican menos ciencia propia. Entre 1980 y 2006
+cayó el valor que obtenían de investigar, aunque sus inventos siguieron apoyándose en la
+ciencia [@arora2018]. Es
+coherente con la externalidad de la entrada anterior: cuanto más básica es la
+investigación, más difícil es que la empresa capture su beneficio.
+
+### Cómo pasa el conocimiento de un lado a otro
+
+En una encuesta a la industria de Estados Unidos, las vías principales eran los
+**artículos, los congresos, el contacto informal y la consultoría**.
+La investigación pública servía tanto para sugerir proyectos nuevos como para terminar
+los que estaban en marcha [@cohen2002].
+
+¿Compite el dinero público con el privado? La evidencia apunta en varias direcciones:
+
+| Lugar | Resultado | Lectura |
+|:---|:---|:---|
+| Francia [@bergeaud2025] | Cada euro para investigación académica generó 0,81 euros más de I+D privada cercana | Se complementan |
+| Reino Unido [@dechezlepretre2023] | Las deducciones fiscales aumentaron la innovación de las empresas y la de sus vecinas tecnológicas | Se complementan |
+| España [@gonzalez2008] | Las ayudas no desplazaron gasto privado | Compatibles |
+| China [@wei2017] | Las empresas estatales reciben más ayudas; las privadas innovan más | Fondos mal repartidos |
+| Estados Unidos [@arora2023] | Los doctores impulsan la innovación empresarial, pero los *inventos* universitarios sustituyen a los propios | Depende de la vía |
+
+El último trabajo es el más matizado. Los avances abstractos por sí solos apenas mueven
+a las empresas establecidas. Les llegan cuando vienen **incorporados en personas o en
+inventos**, y en este segundo caso pueden reducir su propia investigación, quizá por la
+competencia de empresas emergentes.
+
+Desde el punto de vista del análisis marginal, la pregunta es si la ciencia pública sube
+o baja el rendimiento del siguiente euro privado. Si llamamos $G$ a la I+D pública y $R$
+a la privada:
+
+$$
+\frac{\partial^2 \pi}{\partial R\,\partial G} > 0 \;\Rightarrow\; \text{complementarias},
+\qquad
+\frac{\partial^2 \pi}{\partial R\,\partial G} < 0 \;\Rightarrow\; \text{sustitutivas}
+$$
+
+Formar doctores entra en el primer caso; patentar lo mismo que haría la empresa, en el
+segundo.
+
+## 5. ¿Cómo fluyen los beneficios?
+
+### Entre personas y empresas
+
+| Quién gana | Cuánto | Fuente |
+|:---|:---|:---|
+| La empresa innovadora | En torno al **2,2 %** del beneficio social total de la innovación | @nordhaus2004 |
+| Sus trabajadores | Unos **30 centavos** de cada dólar que una patente valiosa genera *dentro* de la empresa, sobre todo los mejor pagados | @kline2019 |
+| Otras empresas y la sociedad | El retorno social de la I+D es unas **cuatro veces** el privado | @lucking2019 |
+| Los consumidores | La mayor parte, a través de precios más bajos | @nordhaus2004 |
+
+Las cifras no se pueden sumar: usan definiciones distintas. El 2,2 % compara beneficios
+extraordinarios con toda la mejora de productividad de la economía. El «cuatro a uno»
+compara retornos de la inversión en I+D. Coinciden en lo importante: **quien inventa se
+queda con una parte minoritaria**.
+
+### Entre países
+
+- **La creación está muy concentrada.** Unos pocos países ricos generan la mayor parte de
+  la tecnología nueva, y los demás dependen de su difusión. Pero esa difusión no es
+  automática: requiere inversión propia [@keller2004].
+- **Estar cerca ayuda.** Las empresas británicas con más inventores en Estados Unidos se
+  beneficiaron más del auge de la I+D estadounidense en los noventa. Sin él, su
+  productividad habría sido al menos un 5 % menor en 2000. En sentido contrario apenas
+  hubo efecto [@griffith2006].
+- **También fluye la inversión.** Cuando un Gobierno aumenta la I+D en una industria, crece
+  la I+D privada de esa misma industria en otros países [@moretti2025].
+- **La ciencia pública es la que más viaja.** Los beneficios mundiales de la I+D pública no
+  militar de Estados Unidos serían el doble que los nacionales, con un efecto
+  concentrado en países de fuera de la OCDE [@desouza2026].
+
+El recorrido completo puede resumirse así:
+
+```{mermaid}
+%%| fig-cap: "Flujos principales entre investigación pública, empresas y sociedad"
+flowchart TB
+    G["Gobierno"] -->|financia| U["Universidades y centros públicos"]
+    G -->|ayudas y deducciones| E["Empresas con I+D"]
+    U -->|artículos, doctores, inventos| E
+    E -->|contratos| U
+    E -->|imitación y aprendizaje| R["Otras empresas"]
+    E -->|productos mejores y más baratos| C["Consumidores"]
+    R --> C
+    U -->|ciencia abierta| P["Otros países"]
+    E -->|comercio y filiales| P
+    C -->|impuestos| G
+```
+
+## 6. Qué sabemos y qué no
+
+Lectura personal de la solidez de los trabajos citados:
+
+| Idea | Solidez de la evidencia |
+|:---|:---|
+| La I+D eleva la productividad de la empresa | **Alta** en el signo; tamaño variable [@hall2010; @ugur2016] |
+| Rinde más en alta tecnología | **Media-alta**; coinciden varios estudios, sobre todo europeos |
+| La I+D *causa* mayores beneficios frente a los rivales | **Media**; es difícil separarla de otras ventajas de la empresa |
+| La ciencia pública estimula la I+D privada | **Media-alta** en promedio, con excepciones importantes [@arora2023] |
+| La empresa captura solo una parte pequeña | **Alta** en la dirección; la cifra exacta depende de supuestos fuertes |
+
+Otras cautelas:
+
+1. **Los datos por sector son de empresas cotizadas en Estados Unidos.** Predominan las
+   grandes, y las pymes y las empresas españolas pueden comportarse de otra manera.
+2. **La contabilidad distorsiona.** En Estados Unidos la I+D se registra casi siempre como
+   gasto del año. Con las normas internacionales, parte del desarrollo se contabiliza
+   como inversión, así que los porcentajes no son del todo comparables.
+3. **Solo vemos la I+D declarada.** Muchas mejoras de proceso, sobre todo en servicios y
+   en empresas pequeñas, no aparecen como tal.
+
+## En síntesis
+
+- Una empresa invierte en I+D hasta que el último euro genera un euro de margen. Conviene
+  más cuanto mayores son el margen y la respuesta de la demanda.
+- Las cotizadas de Estados Unidos dedican a I+D cerca de una cuarta parte de su beneficio
+  antes de investigar, con enormes diferencias entre sectores.
+- La ventaja es real, mayor en alta tecnología, incierta y temporal. Se conserva
+  innovando de forma persistente.
+- La I+D pública aporta sobre todo base científica y personas; la privada, desarrollo y
+  productos. Suelen complementarse, aunque los inventos universitarios pueden sustituir a
+  los de las empresas.
+- La mayor parte del beneficio no se queda en la empresa que innova ni, a menudo, en su
+  país.
+
+## Referencias
+
+::: {#refs}
+:::
