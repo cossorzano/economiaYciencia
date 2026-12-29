@@ -10,7 +10,7 @@
 <atom:link href="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Mon, 28 Dec 2026 21:52:40 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 05:54:27 GMT</lastBuildDate>
 <item>
   <title>Fundamentos y conceptos básicos</title>
   <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</link>
@@ -20,6 +20,28 @@
 
 
 
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>En pocas palabras: qué puedes sacar de aquí
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Todo lo que eliges te cuesta algo, aunque sea gratis.</strong> Una tarde en el sofá cuesta lo mejor que habrías podido hacer con ella. Antes de decidir, pregúntate a qué renuncias.</li>
+<li><strong>Decide paso a paso, no a todo o nada.</strong> La pregunta útil no suele ser «¿es bueno estudiar?», sino «¿me compensa estudiar una hora más?». Sigue mientras lo que ganas con el siguiente paso supere lo que te cuesta, y para cuando deje de hacerlo.</li>
+<li><strong>Lo que ya has gastado y no puedes recuperar no debería pesar.</strong> Si la película es mala, haber pagado la entrada no es motivo para quedarte: el dinero está perdido igualmente, pero el resto de la tarde no.</li>
+<li><strong>Más no siempre es mejor.</strong> Volcarse cada vez más en una sola cosa suele salir cada vez más caro, porque obliga a sacrificar cosas más valiosas.</li>
+<li><strong>Producir más abarata cada unidad solo hasta cierto punto.</strong> Si fabricar una unidad más cuesta menos que la media, la media baja; si cuesta más, sube.</li>
+<li><strong>Quien tiene clientes con pocas alternativas puede cobrar más.</strong> Por eso el agua suele ser más cara dentro de un aeropuerto que en el supermercado.</li>
+<li><strong>Reparte tu tiempo y tu dinero donde más rindan.</strong> Si una hora te cunde más en una asignatura que en otra, cambia horas de una a otra hasta que dé lo mismo.</li>
+</ul>
+<p>El resto de la entrada explica de dónde salen estas ideas, con ejemplos, gráficos y algo de matemáticas.</p>
+</div>
+</div>
 <p>La microeconomía estudia cómo individuos, empresas y mercados toman decisiones ante la escasez de recursos. Este primer bloque introduce los conceptos que sostienen todo lo demás: la escasez y la elección, el coste de oportunidad, la frontera de posibilidades de producción y el análisis marginal.</p>
 <p>Para seguir los desarrollos basta con saber derivar funciones de una variable; en algún punto se usan también derivadas parciales, una integral y un multiplicador de Lagrange.</p>
 <section id="escasez-y-elección" class="level2">
@@ -529,7 +551,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
 <p>Es un máximo, porque <img src="https://latex.codecogs.com/png.latex?N''(q)%20=%20-6%20-%207%20=%20-13%20%3C%200">.</p>
 <p><strong>Con <img src="https://latex.codecogs.com/png.latex?q"> entera</strong>, el óptimo es <img src="https://latex.codecogs.com/png.latex?q=6">: la sexta unidad todavía suma 12 al beneficio neto, mientras que la séptima le resta 1. El beneficio neto acumulado es 267 con seis unidades y 266 con siete.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -538,7 +560,7 @@ Figura&nbsp;2: Beneficio marginal y coste marginal: el óptimo se alcanza donde 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Porque un incremento no es lo mismo que una derivada. Por el teorema del valor medio, <img src="https://latex.codecogs.com/png.latex?C(q)%20-%20C(q-1)%20=%20C'(%5Cxi)"> para algún <img src="https://latex.codecogs.com/png.latex?%5Cxi"> entre <img src="https://latex.codecogs.com/png.latex?q-1"> y <img src="https://latex.codecogs.com/png.latex?q">; si <img src="https://latex.codecogs.com/png.latex?C"> es cuadrática, <img src="https://latex.codecogs.com/png.latex?%5Cxi"> es exactamente el punto medio, <img src="https://latex.codecogs.com/png.latex?q%20-%20%5Ctfrac%7B1%7D%7B2%7D">.</p>
 <p>Si los valores de la tabla son incrementos, el beneficio neto acumulado es <img src="https://latex.codecogs.com/png.latex?%0AN(q)%20=%20%5Csum_%7Bk=1%7D%5E%7Bq%7D%20(90%20-%2013k)%20=%2083%7B,%7D5%5C,q%20-%206%7B,%7D5%5C,q%5E2%20,%0A"> cuyo máximo continuo está en <img src="https://latex.codecogs.com/png.latex?83%7B,%7D5/13%20%5Capprox%206%7B,%7D42">, media unidad por debajo de 6,92. El entero más próximo es 6.</p>
@@ -880,7 +902,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Oferta, demanda y equilibrio de mercado</title>
@@ -908,7 +930,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Teoría del consumidor</title>
@@ -931,7 +953,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/03-teoria-del-consumidor.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de la producción y los costes</title>
@@ -959,7 +981,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/04-teoria-produccion-costes.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Estructuras de mercado</title>
@@ -982,7 +1004,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/05-estructuras-de-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de juegos (introducción a la interacción estratégica)</title>
@@ -1004,7 +1026,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/06-teoria-de-juegos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Mercado de factores</title>
@@ -1025,7 +1047,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/07-mercado-de-factores.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Eficiencia, bienestar y fallos de mercado</title>
@@ -1048,7 +1070,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Intervención del Estado</title>
@@ -1070,7 +1092,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/09-intervencion-del-estado.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Elección bajo incertidumbre</title>
@@ -1093,7 +1115,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/10-eleccion-bajo-incertidumbre.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Equilibrio general y eficiencia</title>
@@ -1117,7 +1139,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/11-equilibrio-general-eficiencia.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Economía del comportamiento</title>
@@ -1140,7 +1162,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/12-economia-del-comportamiento.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Comercio internacional: ventaja comparativa</title>
@@ -1163,7 +1185,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 <item>
   <title>Subastas y diseño de mecanismos</title>
@@ -1186,7 +1208,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/14-subastas-diseno-mecanismos.html</guid>
-  <pubDate>Mon, 28 Dec 2026 21:52:40 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 05:54:27 GMT</pubDate>
 </item>
 </channel>
 </rss>
