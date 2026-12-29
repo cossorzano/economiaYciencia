@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>¿Cuánta ciencia conviene financiar? Una mirada desde el análisis marginal – Apuntes de Economía y Ciencia</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-ce9f277e0c3119db339df154b60b7ded.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-b1a595a0ac4692ea109a3a0a88fe4c55.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-ce9f277e0c3119db339df154b60b7ded.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Apuntes de Economía y Ciencia</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Inicio</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-economía" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Economía</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-economía">    
+        <li>
+    <a class="dropdown-item" href="../../economia/index.html">
+ <span class="dropdown-text">Visión general</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../economia/microeconomia/index.html">
+ <span class="dropdown-text">Microeconomía</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../economia/macroeconomia/index.html">
+ <span class="dropdown-text">Macroeconomía</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../economia/premios-nobel/index.html">
+ <span class="dropdown-text">Premios Nobel de Economía</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ciencia" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Ciencia</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ciencia">    
+        <li>
+    <a class="dropdown-item" href="../../ciencia/index.html">
+ <span class="dropdown-text">Visión general</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../ciencia/politica-cientifica/index.html">
+ <span class="dropdown-text">Política científica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../ciencia/impacto-economico-ciencia/index.html">
+ <span class="dropdown-text">Impacto económico de la ciencia</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/cossorzano/economiaYciencia"> <i class="bi bi-github" role="img" aria-label="Repositorio en GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro" aria-label="Alternar modo oscuro"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item">¿Cuánta ciencia conviene financiar? Una mirada desde el análisis marginal</li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Sección">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../ciencia/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ciencia</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Política científica</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../ciencia/politica-cientifica/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Política científica</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Impacto económico de la ciencia</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../ciencia/impacto-economico-ciencia/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Impacto económico de la ciencia</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#la-ciencia-y-la-frontera-de-posibilidades-de-producción" id="toc-la-ciencia-y-la-frontera-de-posibilidades-de-producción" class="nav-link active" data-scroll-target="#la-ciencia-y-la-frontera-de-posibilidades-de-producción">1. La ciencia y la frontera de posibilidades de producción</a>
+  <ul class="collapse">
+  <li><a href="#elegir-ciencia-hoy-es-elegir-la-frontera-de-mañana" id="toc-elegir-ciencia-hoy-es-elegir-la-frontera-de-mañana" class="nav-link" data-scroll-target="#elegir-ciencia-hoy-es-elegir-la-frontera-de-mañana">Elegir ciencia hoy es elegir la frontera de mañana</a></li>
+  <li><a href="#por-qué-las-ideas-mueven-la-frontera" id="toc-por-qué-las-ideas-mueven-la-frontera" class="nav-link" data-scroll-target="#por-qué-las-ideas-mueven-la-frontera">Por qué las ideas mueven la frontera</a></li>
+  <li><a href="#qué-dice-la-evidencia" id="toc-qué-dice-la-evidencia" class="nav-link" data-scroll-target="#qué-dice-la-evidencia">Qué dice la evidencia</a></li>
+  </ul></li>
+  <li><a href="#el-beneficio-marginal-privado-frente-a-social" id="toc-el-beneficio-marginal-privado-frente-a-social" class="nav-link" data-scroll-target="#el-beneficio-marginal-privado-frente-a-social">2. El beneficio marginal: privado frente a social</a>
+  <ul class="collapse">
+  <li><a href="#por-qué-el-mercado-se-queda-corto" id="toc-por-qué-el-mercado-se-queda-corto" class="nav-link" data-scroll-target="#por-qué-el-mercado-se-queda-corto">Por qué el mercado se queda corto</a></li>
+  <li><a href="#cuánto-mide-la-diferencia" id="toc-cuánto-mide-la-diferencia" class="nav-link" data-scroll-target="#cuánto-mide-la-diferencia">Cuánto mide la diferencia</a></li>
+  <li><a href="#el-caso-de-la-investigación-básica" id="toc-el-caso-de-la-investigación-básica" class="nav-link" data-scroll-target="#el-caso-de-la-investigación-básica">El caso de la investigación básica</a></li>
+  </ul></li>
+  <li><a href="#retorno-medio-y-retorno-marginal-no-son-lo-mismo" id="toc-retorno-medio-y-retorno-marginal-no-son-lo-mismo" class="nav-link" data-scroll-target="#retorno-medio-y-retorno-marginal-no-son-lo-mismo">3. Retorno medio y retorno marginal no son lo mismo</a>
+  <ul class="collapse">
+  <li><a href="#por-qué-el-marginal-es-menor" id="toc-por-qué-el-marginal-es-menor" class="nav-link" data-scroll-target="#por-qué-el-marginal-es-menor">Por qué el marginal es menor</a></li>
+  </ul></li>
+  <li><a href="#el-coste-marginal-de-la-ciencia" id="toc-el-coste-marginal-de-la-ciencia" class="nav-link" data-scroll-target="#el-coste-marginal-de-la-ciencia">4. El coste marginal de la ciencia</a>
+  <ul class="collapse">
+  <li><a href="#las-ideas-son-cada-vez-más-caras" id="toc-las-ideas-son-cada-vez-más-caras" class="nav-link" data-scroll-target="#las-ideas-son-cada-vez-más-caras">Las ideas son cada vez más caras</a></li>
+  <li><a href="#los-científicos-no-se-improvisan" id="toc-los-científicos-no-se-improvisan" class="nav-link" data-scroll-target="#los-científicos-no-se-improvisan">Los científicos no se improvisan</a></li>
+  <li><a href="#el-coste-de-los-fondos-públicos" id="toc-el-coste-de-los-fondos-públicos" class="nav-link" data-scroll-target="#el-coste-de-los-fondos-públicos">El coste de los fondos públicos</a></li>
+  <li><a href="#el-coste-de-oportunidad-de-pedir-financiación" id="toc-el-coste-de-oportunidad-de-pedir-financiación" class="nav-link" data-scroll-target="#el-coste-de-oportunidad-de-pedir-financiación">El coste de oportunidad de pedir financiación</a></li>
+  </ul></li>
+  <li><a href="#cómo-repartir-el-dinero-el-principio-equimarginal" id="toc-cómo-repartir-el-dinero-el-principio-equimarginal" class="nav-link" data-scroll-target="#cómo-repartir-el-dinero-el-principio-equimarginal">5. Cómo repartir el dinero: el principio equimarginal</a>
+  <ul class="collapse">
+  <li><a href="#concentrar-o-repartir" id="toc-concentrar-o-repartir" class="nav-link" data-scroll-target="#concentrar-o-repartir">¿Concentrar o repartir?</a></li>
+  <li><a href="#el-problema-el-rendimiento-marginal-no-se-ve-de-antemano" id="toc-el-problema-el-rendimiento-marginal-no-se-ve-de-antemano" class="nav-link" data-scroll-target="#el-problema-el-rendimiento-marginal-no-se-ve-de-antemano">El problema: el rendimiento marginal no se ve de antemano</a></li>
+  </ul></li>
+  <li><a href="#qué-pasa-en-el-margen-cuando-cambia-la-financiación" id="toc-qué-pasa-en-el-margen-cuando-cambia-la-financiación" class="nav-link" data-scroll-target="#qué-pasa-en-el-margen-cuando-cambia-la-financiación">6. ¿Qué pasa en el margen cuando cambia la financiación?</a>
+  <ul class="collapse">
+  <li><a href="#efecto-sobre-la-propia-investigación" id="toc-efecto-sobre-la-propia-investigación" class="nav-link" data-scroll-target="#efecto-sobre-la-propia-investigación">Efecto sobre la propia investigación</a></li>
+  <li><a href="#desplaza-el-dinero-público-al-privado" id="toc-desplaza-el-dinero-público-al-privado" class="nav-link" data-scroll-target="#desplaza-el-dinero-público-al-privado">¿Desplaza el dinero público al privado?</a></li>
+  <li><a href="#el-tiempo-como-parte-del-precio" id="toc-el-tiempo-como-parte-del-precio" class="nav-link" data-scroll-target="#el-tiempo-como-parte-del-precio">El tiempo como parte del precio</a></li>
+  <li><a href="#una-externalidad-entre-países" id="toc-una-externalidad-entre-países" class="nav-link" data-scroll-target="#una-externalidad-entre-países">Una externalidad entre países</a></li>
+  </ul></li>
+  <li><a href="#qué-sabemos-y-qué-no" id="toc-qué-sabemos-y-qué-no" class="nav-link" data-scroll-target="#qué-sabemos-y-qué-no">7. Qué sabemos y qué no</a></li>
+  <li><a href="#en-síntesis" id="toc-en-síntesis" class="nav-link" data-scroll-target="#en-síntesis">En síntesis</a></li>
+  <li><a href="#referencias" id="toc-referencias" class="nav-link" data-scroll-target="#referencias">Referencias</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/cossorzano/economiaYciencia/edit/main/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.qmd" class="toc-action"><i class="bi bi-github"></i>Editar esta página</a></li><li><a href="https://github.com/cossorzano/economiaYciencia/issues/new" class="toc-action"><i class="bi empty"></i>Informar sobre problema</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">¿Cuánta ciencia conviene financiar? Una mirada desde el análisis marginal</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">financiación de la ciencia</div>
+    <div class="quarto-category">análisis marginal</div>
+    <div class="quarto-category">crecimiento</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Fecha de publicación</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">29 de diciembre de 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>En pocas palabras: qué puedes sacar de aquí
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>La ciencia agranda la tarta, pero tarda.</strong> Dedicar recursos a investigar significa consumir algo menos hoy para poder producir más mañana. Entre un descubrimiento académico y su efecto en la industria pueden pasar unos 20 años <span class="citation" data-cites="adams1990">(<a href="#ref-adams1990" role="doc-biblioref">Adams 1990</a>)</span>.</li>
+<li><strong>Gastamos menos de lo que convendría.</strong> La mayoría de los estudios encuentra que la sociedad gana con la investigación bastante más de lo que gana quien la paga <span class="citation" data-cites="hall2010 bloom2013">(<a href="#ref-hall2010" role="doc-biblioref">Hall et&nbsp;al. 2010</a>; <a href="#ref-bloom2013" role="doc-biblioref">Bloom et&nbsp;al. 2013</a>)</span>. Por eso el mercado, por sí solo, se queda corto.</li>
+<li><strong>Que la ciencia sea rentable no significa que cualquier gasto lo sea.</strong> Lo que importa es qué aporta el <em>siguiente</em> euro, y suele aportar menos que la media <span class="citation" data-cites="jonessummers2022">(<a href="#ref-jonessummers2022" role="doc-biblioref">Jones y Summers 2022</a>)</span>.</li>
+<li><strong>Dar cada vez más dinero a los mismos rinde cada vez menos.</strong> Es lo que se observa en muchos estudios sobre el tamaño de las ayudas <span class="citation" data-cites="aagaard2020">(<a href="#ref-aagaard2020" role="doc-biblioref">Aagaard et&nbsp;al. 2020</a>)</span>.</li>
+<li><strong>El dinero no crea científicos de un día para otro.</strong> Si el presupuesto sube de golpe, una parte se va en salarios más altos y no en más investigación <span class="citation" data-cites="goolsbee1998">(<a href="#ref-goolsbee1998" role="doc-biblioref">Goolsbee 1998</a>)</span>.</li>
+<li><strong>Pedir dinero también cuesta.</strong> En una sola convocatoria australiana, preparar las solicitudes consumió unos 550 años de trabajo de investigadores <span class="citation" data-cites="herbert2013">(<a href="#ref-herbert2013" role="doc-biblioref">Herbert et&nbsp;al. 2013</a>)</span>.</li>
+<li><strong>El dinero público no suele espantar al privado.</strong> Los estudios recientes tienden a encontrar que lo atrae, también en España <span class="citation" data-cites="moretti2025 gonzalez2008">(<a href="#ref-moretti2025" role="doc-biblioref">Moretti et&nbsp;al. 2025</a>; <a href="#ref-gonzalez2008" role="doc-biblioref">González y Pazó 2008</a>)</span>.</li>
+</ul>
+<p>El resto de la entrada explica de dónde salen estas ideas, qué estudios las apoyan y hasta dónde llega la evidencia.</p>
+</div>
+</div>
+<p>En <a href="../../economia/microeconomia/01-fundamentos-y-conceptos-basicos.html">Fundamentos y conceptos básicos</a> vimos cuatro herramientas: el coste de oportunidad, la frontera de posibilidades de producción (FPP), la regla <span class="math inline">\(\text{BMg} = \text{CMg}\)</span> y el precio sombra de un recurso escaso. Aquí las aplicamos a una pregunta concreta: cuánto gastar en ciencia y cómo repartirlo.</p>
+<p>Las afirmaciones empíricas llevan su referencia; al final está la lista completa, con enlace a cada trabajo. Las figuras 1 y 2 y los ejemplos marcados como <em>ilustrativos</em> usan números inventados para explicar la lógica, no datos.</p>
+<section id="la-ciencia-y-la-frontera-de-posibilidades-de-producción" class="level2">
+<h2 class="anchored" data-anchor-id="la-ciencia-y-la-frontera-de-posibilidades-de-producción">1. La ciencia y la frontera de posibilidades de producción</h2>
+<section id="elegir-ciencia-hoy-es-elegir-la-frontera-de-mañana" class="level3">
+<h3 class="anchored" data-anchor-id="elegir-ciencia-hoy-es-elegir-la-frontera-de-mañana">Elegir ciencia hoy es elegir la frontera de mañana</h3>
+<p>La ciencia ocupa un lugar especial en la FPP. Es uno de los bienes entre los que se reparte la producción de hoy y, a la vez, una de las causas de que la frontera se desplace mañana. Si <span class="math inline">\(S\)</span> son los recursos dedicados a ciencia y <span class="math inline">\(C\)</span> el consumo:</p>
+<p><span class="math display">\[
+\underbrace{T(C_0, S_0) = 0}_{\text{frontera de hoy}}
+\qquad\Longrightarrow\qquad
+\underbrace{Y_1 = A_1(S_0)\,F(K,L)}_{\text{producción de mañana}},
+\qquad \frac{dA_1}{dS_0} &gt; 0
+\]</span></p>
+<p><span class="math inline">\(A\)</span> es la <strong>productividad total de los factores</strong> (PTF): lo que se produce de más con el mismo capital <span class="math inline">\(K\)</span> y el mismo trabajo <span class="math inline">\(L\)</span>. El coste de oportunidad de la ciencia es el consumo al que se renuncia hoy; su beneficio es una frontera más amplia en el futuro.</p>
+<div id="cell-fig-fpp-ciencia" class="cell" data-execution_count="1">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>AZUL, NARANJA <span class="op">=</span> <span class="st">"#257de0"</span>, <span class="st">"#f47230"</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>TINTA, GRIS, REJILLA, EJE <span class="op">=</span> <span class="st">"#191919"</span>, <span class="st">"#666666"</span>, <span class="st">"#e7e7e7"</span>, <span class="st">"#c2c2c2"</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> estilo(ax):</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    ax.spines[[<span class="st">"top"</span>, <span class="st">"right"</span>]].set_visible(<span class="va">False</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    ax.spines[[<span class="st">"left"</span>, <span class="st">"bottom"</span>]].set_color(EJE)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    ax.tick_params(colors<span class="op">=</span>GRIS, length<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    ax.xaxis.label.set_color(GRIS)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    ax.yaxis.label.set_color(GRIS)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    ax.title.set_color(TINTA)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.linspace(<span class="dv">0</span>, np.pi <span class="op">/</span> <span class="dv">2</span>, <span class="dv">200</span>)</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>fig, (a, b) <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.5</span>), sharex<span class="op">=</span><span class="va">True</span>, sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>a.plot(<span class="dv">10</span> <span class="op">*</span> np.cos(t), <span class="dv">10</span> <span class="op">*</span> np.sin(t), color<span class="op">=</span>GRIS, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> s, color, nombre <span class="kw">in</span> [(<span class="dv">2</span>, AZUL, <span class="st">"A"</span>), (<span class="dv">6</span>, NARANJA, <span class="st">"B"</span>)]:</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    c <span class="op">=</span> np.sqrt(<span class="dv">100</span> <span class="op">-</span> s<span class="op">**</span><span class="dv">2</span>)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    a.plot(s, c, <span class="st">"o"</span>, color<span class="op">=</span>color, markersize<span class="op">=</span><span class="dv">9</span>, markeredgecolor<span class="op">=</span><span class="st">"white"</span>, markeredgewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>    a.annotate(nombre, (s, c), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">8</span>, <span class="dv">6</span>), color<span class="op">=</span>TINTA)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>a.set_title(<span class="st">"Hoy"</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>a.set_ylabel(<span class="st">"Consumo"</span>)</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>b.plot(<span class="dv">10</span> <span class="op">*</span> np.cos(t), <span class="dv">10</span> <span class="op">*</span> np.sin(t), color<span class="op">=</span>EJE, linewidth<span class="op">=</span><span class="dv">2</span>, linestyle<span class="op">=</span><span class="st">"--"</span>, label<span class="op">=</span><span class="st">"Frontera de hoy"</span>)</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>b.plot(<span class="dv">11</span> <span class="op">*</span> np.cos(t), <span class="dv">11</span> <span class="op">*</span> np.sin(t), color<span class="op">=</span>AZUL, linewidth<span class="op">=</span><span class="dv">2</span>, label<span class="op">=</span><span class="st">"Si hoy se elige A"</span>)</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>b.plot(<span class="dv">13</span> <span class="op">*</span> np.cos(t), <span class="dv">13</span> <span class="op">*</span> np.sin(t), color<span class="op">=</span>NARANJA, linewidth<span class="op">=</span><span class="dv">2</span>, label<span class="op">=</span><span class="st">"Si hoy se elige B"</span>)</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>b.set_title(<span class="st">"Mañana"</span>)</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>b.legend(frameon<span class="op">=</span><span class="va">False</span>, loc<span class="op">=</span><span class="st">"lower left"</span>, labelcolor<span class="op">=</span>TINTA, fontsize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax <span class="kw">in</span> (a, b):</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">"Ciencia"</span>)</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(<span class="dv">0</span>, <span class="dv">14</span>)</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(<span class="dv">0</span>, <span class="dv">14</span>)</span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>    ax.set_xticks(<span class="bu">range</span>(<span class="dv">0</span>, <span class="dv">15</span>, <span class="dv">2</span>))</span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>    ax.set_aspect(<span class="st">"equal"</span>)</span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>    estilo(ax)</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-fpp-ciencia" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fpp-ciencia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="01-financiar-ciencia-analisis-marginal_files/figure-html/fig-fpp-ciencia-output-1.png" width="568" height="313" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fpp-ciencia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Ejemplo ilustrativo (números inventados). Pasar de A a B cuesta consumo hoy, pero la frontera de mañana se expande más
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="por-qué-las-ideas-mueven-la-frontera" class="level3">
+<h3 class="anchored" data-anchor-id="por-qué-las-ideas-mueven-la-frontera">Por qué las ideas mueven la frontera</h3>
+<p>Un tractor solo puede usarse en un campo a la vez; una fórmula puede usarse en todos. Las ideas son bienes <strong>no rivales</strong>, y esa propiedad es el motor del crecimiento en el modelo de <span class="citation" data-cites="romer1990">Romer (<a href="#ref-romer1990" role="doc-biblioref">1990</a>)</span>. En términos de costes, descubrir algo tiene un coste fijo alto <span class="math inline">\(F\)</span>, pero volver a utilizarlo tiene un coste marginal casi nulo:</p>
+<p><span class="math display">\[
+\text{CMe}(n) = \frac{F}{n} + c, \qquad \text{CMg}(n) = c \approx 0
+\]</span></p>
+<p>El coste medio baja sin parar a medida que crece el número de usos <span class="math inline">\(n\)</span>. Como el CMg queda siempre por debajo del CMe, cobrar un precio igual al coste marginal no permite recuperar <span class="math inline">\(F\)</span>. Por eso, señala <span class="citation" data-cites="romer1990">Romer (<a href="#ref-romer1990" role="doc-biblioref">1990</a>)</span>, un mercado competitivo con empresas precio-aceptantes no puede sostener la producción de ideas.</p>
+</section>
+<section id="qué-dice-la-evidencia" class="level3">
+<h3 class="anchored" data-anchor-id="qué-dice-la-evidencia">Qué dice la evidencia</h3>
+<ul>
+<li><strong>Productividad.</strong> La I+D financiada por el Gobierno explicaría en torno a una quinta parte del crecimiento de la PTF empresarial de Estados Unidos desde la Segunda Guerra Mundial <span class="citation" data-cites="fieldhouse2026">(<a href="#ref-fieldhouse2026" role="doc-biblioref">Fieldhouse y Mertens 2026</a>)</span>.</li>
+<li><strong>Agricultura.</strong> Las variedades de alto rendimiento de la Revolución Verde aumentaron las cosechas un 44 % entre 1965 y 2010. Retrasarlas diez años habría costado un 17 % del PIB per cápita de los países en desarrollo en 2010 <span class="citation" data-cites="gollin2021">(<a href="#ref-gollin2021" role="doc-biblioref">Gollin et&nbsp;al. 2021</a>)</span>.</li>
+<li><strong>Salud.</strong> La frontera no solo mide bienes de mercado. Un modelo epidemiológico estima que el primer año de vacunación contra la covid-19 evitó 19,8 millones de muertes, usando el exceso de mortalidad <span class="citation" data-cites="watson2022">(<a href="#ref-watson2022" role="doc-biblioref">Watson et&nbsp;al. 2022</a>)</span>. Es el efecto de vacunar, no solo de la ciencia que lo hizo posible.</li>
+<li><strong>De los artículos a las patentes.</strong> El 80 % de los artículos científicos con alguna cita enlaza, directa o indirectamente, con una patente posterior, y el 61 % de las patentes enlaza con un artículo previo <span class="citation" data-cites="ahmadpoor2017">(<a href="#ref-ahmadpoor2017" role="doc-biblioref">Ahmadpoor y Jones 2017</a>)</span>. En biomedicina, cerca del 30 % de las ayudas de los NIH, los institutos nacionales de salud estadounidenses, genera artículos que luego cita una patente; solo un 10 % produce una directamente <span class="citation" data-cites="li2017">(<a href="#ref-li2017" role="doc-biblioref">Li et&nbsp;al. 2017</a>)</span>.</li>
+</ul>
+<p>La ciencia propia también sirve para aprovechar la ajena. En doce países de la OCDE, la I+D aceleró tanto la innovación como la adopción de tecnología ya existente <span class="citation" data-cites="griffith2004">(<a href="#ref-griffith2004" role="doc-biblioref">Griffith et&nbsp;al. 2004</a>)</span>. Es la <strong>capacidad de absorción</strong>: investigar ayuda a llegar a la frontera, además de a moverla.</p>
+</section>
+</section>
+<section id="el-beneficio-marginal-privado-frente-a-social" class="level2">
+<h2 class="anchored" data-anchor-id="el-beneficio-marginal-privado-frente-a-social">2. El beneficio marginal: privado frente a social</h2>
+<section id="por-qué-el-mercado-se-queda-corto" class="level3">
+<h3 class="anchored" data-anchor-id="por-qué-el-mercado-se-queda-corto">Por qué el mercado se queda corto</h3>
+<p>Una empresa que investiga compara su coste marginal con lo que <em>ella</em> gana. Pero parte del conocimiento se filtra a competidores, clientes y otros sectores. Si <span class="math inline">\(E(S)\)</span> es ese beneficio externo, las dos condiciones de óptimo son distintas:</p>
+<p><span id="eq-social"><span class="math display">\[
+\begin{aligned}
+\text{Mercado:} &amp;\quad \text{BMg}_{\text{priv}}(S^m) = \text{CMg}(S^m) \\
+\text{Sociedad:} &amp;\quad \text{BMg}_{\text{priv}}(S^*) + E'(S^*) = \text{CMg}(S^*)
+\end{aligned}
+\tag{1}\]</span></span></p>
+<p>Si <span class="math inline">\(E' &gt; 0\)</span>, y con el CMg cortando a ambas curvas desde abajo, resulta <span class="math inline">\(S^m &lt; S^*\)</span>: se investiga menos de lo deseable. <span class="citation" data-cites="nelson1959">Nelson (<a href="#ref-nelson1959" role="doc-biblioref">1959</a>)</span> aplicó esta idea a la investigación básica. <span class="citation" data-cites="arrow1962">Arrow (<a href="#ref-arrow1962" role="doc-biblioref">1962</a>)</span> añadió otras dos razones, el riesgo y los rendimientos crecientes en el uso de la información, y concluyó que el problema es mayor cuanto más básica es la investigación.</p>
+<div id="cell-fig-infrainversion" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>s <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">13</span>, <span class="dv">100</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">4.6</span>))</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>ax.fill_between(s, <span class="dv">110</span> <span class="op">-</span> <span class="dv">5</span> <span class="op">*</span> s, <span class="dv">10</span> <span class="op">+</span> <span class="dv">5</span> <span class="op">*</span> s, where<span class="op">=</span>(s <span class="op">&gt;=</span> <span class="dv">6</span>) <span class="op">&amp;</span> (s <span class="op">&lt;=</span> <span class="dv">10</span>), color<span class="op">=</span><span class="st">"#cce3fd"</span>, linewidth<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>ax.plot(s, <span class="dv">110</span> <span class="op">-</span> <span class="dv">5</span> <span class="op">*</span> s, color<span class="op">=</span>AZUL, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>ax.plot(s, <span class="dv">70</span> <span class="op">-</span> <span class="dv">5</span> <span class="op">*</span> s, color<span class="op">=</span>AZUL, linewidth<span class="op">=</span><span class="dv">2</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>ax.plot(s, <span class="dv">10</span> <span class="op">+</span> <span class="dv">5</span> <span class="op">*</span> s, color<span class="op">=</span>NARANJA, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>ax.text(<span class="fl">1.2</span>, <span class="dv">107</span>, <span class="st">"Beneficio marginal social"</span>, color<span class="op">=</span>TINTA)</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>ax.text(<span class="fl">0.3</span>, <span class="dv">53</span>, <span class="st">"Beneficio</span><span class="ch">\n</span><span class="st">marginal</span><span class="ch">\n</span><span class="st">privado"</span>, color<span class="op">=</span>TINTA, va<span class="op">=</span><span class="st">"top"</span>)</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>ax.text(<span class="fl">11.6</span>, <span class="dv">74</span>, <span class="st">"Coste</span><span class="ch">\n</span><span class="st">marginal"</span>, color<span class="op">=</span>TINTA, ha<span class="op">=</span><span class="st">"right"</span>, va<span class="op">=</span><span class="st">"bottom"</span>)</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> x, y, nombre, alto <span class="kw">in</span> [(<span class="dv">6</span>, <span class="dv">40</span>, <span class="st">"Mercado"</span>, <span class="dv">20</span>), (<span class="dv">10</span>, <span class="dv">60</span>, <span class="st">"Óptimo</span><span class="ch">\n</span><span class="st">social"</span>, <span class="dv">38</span>)]:</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>    ax.plot([x, x], [<span class="dv">0</span>, y], color<span class="op">=</span>EJE, linewidth<span class="op">=</span><span class="dv">1</span>, linestyle<span class="op">=</span><span class="st">":"</span>)</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>    ax.plot(x, y, <span class="st">"o"</span>, color<span class="op">=</span>TINTA, markersize<span class="op">=</span><span class="dv">8</span>, markeredgecolor<span class="op">=</span><span class="st">"white"</span>, markeredgewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>    ax.text(x <span class="op">+</span> <span class="fl">0.2</span>, alto, nombre, color<span class="op">=</span>TINTA, va<span class="op">=</span><span class="st">"center"</span>)</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"Valor que se pierde"</span>, (<span class="fl">7.3</span>, <span class="dv">60</span>), xytext<span class="op">=</span>(<span class="fl">8.3</span>, <span class="dv">88</span>), color<span class="op">=</span>TINTA,</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>            arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">"-"</span>, color<span class="op">=</span>GRIS))</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Inversión en ciencia (S)"</span>)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">"Valor por unidad adicional"</span>)</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>ax.set_xlim(<span class="dv">0</span>, <span class="dv">14</span>)</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>ax.set_ylim(<span class="dv">0</span>, <span class="dv">118</span>)</span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>estilo(ax)</span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-infrainversion" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-infrainversion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="01-financiar-ciencia-analisis-marginal_files/figure-html/fig-infrainversion-output-1.png" width="568" height="432" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-infrainversion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2: Ejemplo ilustrativo (números inventados). El mercado se detiene en 6 unidades; a la sociedad le convendría llegar a 10
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>En este ejemplo, <span class="math inline">\(\text{BMg}_{\text{priv}} = 70 - 5S\)</span>, <span class="math inline">\(E' = 40\)</span> y <span class="math inline">\(\text{CMg} = 10 + 5S\)</span>. El mercado elige <span class="math inline">\(S^m = 6\)</span> y el óptimo social es <span class="math inline">\(S^* = 10\)</span>. El valor perdido es el área sombreada, <span class="math inline">\(\int_6^{10} (100 - 10S)\,dS = 80\)</span>. Una subvención de 40 por unidad, igual al beneficio externo, llevaría al mercado hasta el óptimo.</p>
+</section>
+<section id="cuánto-mide-la-diferencia" class="level3">
+<h3 class="anchored" data-anchor-id="cuánto-mide-la-diferencia">Cuánto mide la diferencia</h3>
+<ul>
+<li>La revisión de <span class="citation" data-cites="hall2010">Hall et&nbsp;al. (<a href="#ref-hall2010" role="doc-biblioref">2010</a>)</span> concluye que el retorno privado de la I+D es claramente positivo y que el social es aún mayor, aunque variable y medido con poca precisión.</li>
+<li><span class="citation" data-cites="bloom2013">Bloom et&nbsp;al. (<a href="#ref-bloom2013" role="doc-biblioref">2013</a>)</span> separan los dos efectos que una empresa causa en las demás: les transmite conocimiento, pero también les quita clientes. Domina el primero. En la <a href="https://cep.lse.ac.uk/pubs/download/dp0675.pdf">versión de trabajo</a> calculan un retorno social del 55 %, frente a un 21 % privado.</li>
+<li><span class="citation" data-cites="jones1998">Jones y Williams (<a href="#ref-jones1998" role="doc-biblioref">1998</a>)</span> traducen esa brecha a cantidades: con supuestos prudentes, la inversión óptima en I+D sería al menos <strong>entre dos y cuatro veces</strong> la observada.</li>
+<li><span class="citation" data-cites="fieldhouse2026">Fieldhouse y Mertens (<a href="#ref-fieldhouse2026" role="doc-biblioref">2026</a>)</span> estiman para la I+D pública no militar de Estados Unidos retornos de entre el <strong>140 % y el 210 %</strong>, que interpretan como señal de infrainversión.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>¿Cómo puede salir un retorno del 200 %?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Por una idea ya conocida: el producto marginal de un recurso escaso es alto. Si la elasticidad de la producción respecto al capital público en I+D es <span class="math inline">\(\gamma\)</span>, entonces</p>
+<p><span class="math display">\[
+\frac{\partial Y}{\partial K_G} = \gamma\,\frac{Y}{K_G}
+\]</span></p>
+<p>En un <a href="https://cdep.sipa.columbia.edu/sites/default/files/content/Fieldhouse.pdf">borrador de 2023</a>, Fieldhouse y Mertens obtenían <span class="math inline">\(\gamma \approx 0{,}12\)</span>, con un capital público en I+D cercano al 6 % del PIB. El producto marginal bruto es entonces <span class="math inline">\(0{,}12/0{,}06 = 2\)</span>: un dólar más de ese capital se asocia con unos 2 dólares más de producción al año. A eso hay que restarle la depreciación. La cifra es grande porque <span class="math inline">\(K_G\)</span> es pequeño, y bajaría si <span class="math inline">\(K_G\)</span> creciera mucho.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="el-caso-de-la-investigación-básica" class="level3">
+<h3 class="anchored" data-anchor-id="el-caso-de-la-investigación-básica">El caso de la investigación básica</h3>
+<p>La brecha entre lo privado y lo social no es igual en toda la ciencia. Con datos de empresas francesas, <span class="citation" data-cites="akcigit2021">Akcigit et&nbsp;al. (<a href="#ref-akcigit2021" role="doc-biblioref">2021</a>)</span> encuentran que la investigación básica y la aplicada generan externalidades de distinta naturaleza y tamaño. Subvencionarlas por igual puede acabar financiando demasiada investigación aplicada. Mejora más el bienestar orientar el apoyo a la investigación básica pública.</p>
+<p>También importa el plazo. <span class="citation" data-cites="budish2015">Budish et&nbsp;al. (<a href="#ref-budish2015" role="doc-biblioref">2015</a>)</span> muestran que la investigación privada contra el cáncer se desvía de los proyectos largos, como la prevención o los tratamientos en fases tempranas, hacia los de resultado rápido.</p>
+</section>
+</section>
+<section id="retorno-medio-y-retorno-marginal-no-son-lo-mismo" class="level2">
+<h2 class="anchored" data-anchor-id="retorno-medio-y-retorno-marginal-no-son-lo-mismo">3. Retorno medio y retorno marginal no son lo mismo</h2>
+<p>Decir «cada euro invertido en ciencia devuelve cinco» describe un <strong>promedio</strong>. Para decidir si conviene gastar más hace falta el retorno del <strong>siguiente</strong> euro. Es la misma distinción que había entre coste medio y coste marginal.</p>
+<p><span class="citation" data-cites="jonessummers2022">Jones y Summers (<a href="#ref-jonessummers2022" role="doc-biblioref">2022</a>)</span> calculan el promedio de una forma muy directa. Si toda la mejora de productividad <span class="math inline">\(g\)</span> procede de la innovación, que cuesta una fracción <span class="math inline">\(x/y\)</span> del PIB, y <span class="math inline">\(r\)</span> es la tasa de descuento, la relación entre beneficio y coste es:</p>
+<p><span class="math display">\[
+\rho_{\text{medio}} = \frac{g/r}{x/y} = \frac{0{,}018/0{,}05}{0{,}027} \approx 13{,}3
+\]</span></p>
+<p>Son 13,3 dólares por dólar en su <a href="https://www.kellogg.northwestern.edu/faculty/jones-ben/htm/Social%20Returns%20_%20Jones%20Summers%20_%20NBER.pdf">cálculo de partida</a>. Al tener en cuenta los retrasos y la inversión necesaria para aplicar las ideas, su cifra prudente baja a unos <strong>5 dólares por dólar</strong>.</p>
+<section id="por-qué-el-marginal-es-menor" class="level3">
+<h3 class="anchored" data-anchor-id="por-qué-el-marginal-es-menor">Por qué el marginal es menor</h3>
+<p>Supón que las ideas nuevas dependen del esfuerzo investigador <span class="math inline">\(S\)</span> y del conocimiento acumulado <span class="math inline">\(A\)</span>:</p>
+<p><span id="eq-ideas"><span class="math display">\[
+\dot{A} = \theta\, S^{\beta} A^{\phi}
+\tag{2}\]</span></span></p>
+<p>La derivada respecto al esfuerzo da la relación entre el producto marginal y el medio:</p>
+<p><span class="math display">\[
+\text{PMg}_S = \frac{\partial \dot{A}}{\partial S} = \beta\,\frac{\dot{A}}{S}
+= \beta \cdot \text{PMe}_S
+\]</span></p>
+<p>Si <span class="math inline">\(\beta &lt; 1\)</span>, hay rendimientos decrecientes: por ejemplo, porque varios equipos persiguen a la vez el mismo hallazgo. Con un coste <span class="math inline">\(w\)</span> por unidad de esfuerzo, la relación <span class="math inline">\(\text{CMg} = w/\text{PMg}\)</span> de la entrada anterior implica <span class="math inline">\(\text{CMg} = \text{CMe}/\beta\)</span>: <strong>la siguiente idea cuesta más que la idea media</strong>.</p>
+<p><span class="citation" data-cites="jonessummers2022">Jones y Summers (<a href="#ref-jonessummers2022" role="doc-biblioref">2022</a>)</span> llevan esta función a un modelo de crecimiento completo, en el que también cuenta cuánto facilitan las ideas de hoy las de mañana (<span class="math inline">\(\phi\)</span>). Según el caso, el retorno marginal cae desde los 13,3 dólares de media hasta entre 11,4 y 3,7. Es menor que el medio, pero sigue siendo muy superior a 1.</p>
+<div id="cell-fig-medio-marginal" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>beta <span class="op">=</span> [<span class="st">"0,23"</span>, <span class="st">"0,45"</span>, <span class="st">"0,68"</span>, <span class="st">"0,90"</span>, <span class="st">"1,13"</span>, <span class="st">"1,35"</span>, <span class="st">"1,58"</span>]</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>marginal <span class="op">=</span> [<span class="fl">3.7</span>, <span class="fl">6.1</span>, <span class="fl">7.8</span>, <span class="fl">9.0</span>, <span class="fl">10.0</span>, <span class="fl">10.8</span>, <span class="fl">11.4</span>]</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">4.2</span>))</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>barras <span class="op">=</span> ax.barh(beta, marginal, color<span class="op">=</span>AZUL, height<span class="op">=</span><span class="fl">0.6</span>)</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>ax.bar_label(barras, [<span class="ss">f"</span><span class="sc">{</span>m<span class="sc">:.1f}</span><span class="ss">"</span>.replace(<span class="st">"."</span>, <span class="st">","</span>) <span class="cf">for</span> m <span class="kw">in</span> marginal], padding<span class="op">=</span><span class="dv">4</span>, color<span class="op">=</span>TINTA)</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>ax.axvline(<span class="fl">13.3</span>, color<span class="op">=</span>GRIS, linewidth<span class="op">=</span><span class="fl">1.5</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>ax.text(<span class="fl">13.5</span>, <span class="fl">6.3</span>, <span class="st">"Retorno medio:</span><span class="ch">\n</span><span class="st">13,3"</span>, color<span class="op">=</span>TINTA, va<span class="op">=</span><span class="st">"top"</span>)</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>ax.axvline(<span class="dv">1</span>, color<span class="op">=</span>NARANJA, linewidth<span class="op">=</span><span class="fl">1.5</span>)</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>ax.text(<span class="fl">1.2</span>, <span class="fl">6.65</span>, <span class="st">"Umbral: 1 $"</span>, color<span class="op">=</span>TINTA, va<span class="op">=</span><span class="st">"bottom"</span>)</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Dólares de beneficio social por dólar adicional"</span>)</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">"Elasticidad del esfuerzo (β)"</span>)</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>ax.set_xlim(<span class="dv">0</span>, <span class="fl">17.5</span>)</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>ax.set_ylim(<span class="op">-</span><span class="fl">0.6</span>, <span class="fl">7.2</span>)</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>estilo(ax)</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-medio-marginal" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-medio-marginal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="01-financiar-ciencia-analisis-marginal_files/figure-html/fig-medio-marginal-output-1.png" width="568" height="394" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-medio-marginal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: Beneficio social por dólar adicional de I+D según la intensidad de los rendimientos decrecientes. Cálculo de partida, sin retrasos. Datos: Jones y Summers (2022), tabla 7 de la versión de trabajo
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="el-coste-marginal-de-la-ciencia" class="level2">
+<h2 class="anchored" data-anchor-id="el-coste-marginal-de-la-ciencia">4. El coste marginal de la ciencia</h2>
+<section id="las-ideas-son-cada-vez-más-caras" class="level3">
+<h3 class="anchored" data-anchor-id="las-ideas-son-cada-vez-más-caras">Las ideas son cada vez más caras</h3>
+<p><span class="citation" data-cites="bloom2020">Bloom et&nbsp;al. (<a href="#ref-bloom2020" role="doc-biblioref">2020</a>)</span> estudian varios sectores, productos y empresas y ven el mismo patrón: el esfuerzo investigador crece mucho y su productividad cae. Mantener la ley de Moore exigía ya más de 18 veces los investigadores necesarios a principios de los años setenta. En la <a href="#eq-ideas" class="quarto-xref">Ecuación&nbsp;2</a>, es lo que se espera si cada avance hace más difícil el siguiente.</p>
+<p>Una explicación es la <strong>carga del conocimiento</strong> <span class="citation" data-cites="jones2009">(<a href="#ref-jones2009" role="doc-biblioref">Jones 2009</a>)</span>: cuanto más se sabe, más hay que estudiar para llegar a la frontera. Los inventores patentan por primera vez a mayor edad, se especializan más y trabajan en equipos más grandes.</p>
+<p>Que la idea siguiente cueste más no implica que haya que dejar de buscarla. La regla sigue siendo comparar ese coste con su beneficio, que hoy se reparte entre una economía mayor.</p>
+</section>
+<section id="los-científicos-no-se-improvisan" class="level3">
+<h3 class="anchored" data-anchor-id="los-científicos-no-se-improvisan">Los científicos no se improvisan</h3>
+<p>La mayor parte del gasto en I+D son salarios, y formar a un investigador lleva años. Si la oferta de científicos es <strong>inelástica</strong> a corto plazo, un aumento brusco del presupuesto se va en buena parte en salarios más altos. <span class="citation" data-cites="goolsbee1998">Goolsbee (<a href="#ref-goolsbee1998" role="doc-biblioref">1998</a>)</span> calcula que, por este motivo, las estimaciones habituales de la eficacia del gasto público podrían estar infladas entre un 30 % y un 50 %.</p>
+<p>El caso de los NIH ilustra la importancia del ritmo. Su presupuesto se duplicó entre 1998 y 2003 y después se frenó, lo que provocó graves problemas de ajuste en el mercado de investigadores <span class="citation" data-cites="freeman2009">(<a href="#ref-freeman2009" role="doc-biblioref">Freeman y Van Reenen 2009</a>)</span>. Con costes de ajuste, un crecimiento gradual y previsible puede rendir más que un gran impulso seguido de un frenazo.</p>
+</section>
+<section id="el-coste-de-los-fondos-públicos" class="level3">
+<h3 class="anchored" data-anchor-id="el-coste-de-los-fondos-públicos">El coste de los fondos públicos</h3>
+<p>Un euro público cuesta más de un euro, porque los impuestos distorsionan decisiones. <span class="citation" data-cites="ballard1982">Ballard et&nbsp;al. (<a href="#ref-ballard1982" role="doc-biblioref">1982</a>)</span> estimaron para Estados Unidos una pérdida adicional de entre 34 y 48 centavos por cada dólar más recaudado. Si llamamos <span class="math inline">\(\mu\)</span> a esa pérdida, la condición de óptimo pasa a ser:</p>
+<p><span class="math display">\[
+\text{BMg}_{\text{social}} = (1 + \mu)\,\text{CMg}
+\]</span></p>
+<p>La ciencia pública debería rendir, por tanto, no 1, sino entre 1,34 y 1,48 por dólar. Las estimaciones anteriores superan ese listón con holgura.</p>
+</section>
+<section id="el-coste-de-oportunidad-de-pedir-financiación" class="level3">
+<h3 class="anchored" data-anchor-id="el-coste-de-oportunidad-de-pedir-financiación">El coste de oportunidad de pedir financiación</h3>
+<p>El tiempo de los investigadores también es escaso. En la convocatoria australiana de 2012 estudiada por <span class="citation" data-cites="herbert2013">Herbert et&nbsp;al. (<a href="#ref-herbert2013" role="doc-biblioref">2013</a>)</span> se presentaron 3727 propuestas, con una media de 34 días de trabajo cada una, y se financiaron 731. Haciendo la cuenta, cada proyecto concedido «costó» unos <span class="math inline">\(\frac{3727}{731} \times 34 \approx 173\)</span> días de trabajo de solicitantes. Además, dedicar más tiempo a una propuesta no aumentaba su probabilidad de éxito.</p>
+<p><span class="citation" data-cites="gross2019">Gross y Bergstrom (<a href="#ref-gross2019" role="doc-biblioref">2019</a>)</span> lo analizan como un concurso: cuando hay muy pocas ayudas, el esfuerzo gastado en competir puede llegar a ser comparable al valor científico de lo que se financia. Entre las alternativas proponen loterías parciales o financiar según los resultados pasados.</p>
+</section>
+</section>
+<section id="cómo-repartir-el-dinero-el-principio-equimarginal" class="level2">
+<h2 class="anchored" data-anchor-id="cómo-repartir-el-dinero-el-principio-equimarginal">5. Cómo repartir el dinero: el principio equimarginal</h2>
+<p>Dado un presupuesto <span class="math inline">\(R\)</span>, el reparto óptimo iguala el rendimiento del último euro en todos los proyectos:</p>
+<p><span id="eq-equi"><span class="math display">\[
+B_1'(x_1^*) = B_2'(x_2^*) = \dots = B_n'(x_n^*) = \lambda
+\tag{3}\]</span></span></p>
+<p>El precio sombra <span class="math inline">\(\lambda\)</span> es lo que aportaría un euro más de presupuesto. Si es mayor que el coste de los fondos, <span class="math inline">\(1 + \mu\)</span>, compensa ampliar el presupuesto y no solo repartirlo mejor.</p>
+<section id="concentrar-o-repartir" class="level3">
+<h3 class="anchored" data-anchor-id="concentrar-o-repartir">¿Concentrar o repartir?</h3>
+<p>Si el rendimiento de cada grupo es decreciente, concentrarlo todo en unos pocos es ineficiente. La evidencia apunta en esa dirección:</p>
+<ul>
+<li>En Canadá, el impacto científico crecía menos que proporcionalmente con la financiación, así que el impacto por dólar era menor en las ayudas grandes <span class="citation" data-cites="fortin2013">(<a href="#ref-fortin2013" role="doc-biblioref">Fortin y Currie 2013</a>)</span>.</li>
+<li>En Quebec, con 12 720 investigadores, concentrar los fondos en una élite daba rendimientos marginales decrecientes <span class="citation" data-cites="mongeon2016">(<a href="#ref-mongeon2016" role="doc-biblioref">Mongeon et&nbsp;al. 2016</a>)</span>.</li>
+<li>Una revisión de 92 trabajos encuentra un respaldo amplio a rendimientos estancados o decrecientes con el tamaño de la ayuda, y más argumentos a favor de repartir <span class="citation" data-cites="aagaard2020">(<a href="#ref-aagaard2020" role="doc-biblioref">Aagaard et&nbsp;al. 2020</a>)</span>.</li>
+</ul>
+<p>Repartir mejor <strong>no</strong> significa repartir a partes iguales. <em>Ejemplo ilustrativo:</em> dos grupos producen <span class="math inline">\(B_1 = 2\sqrt{x_1}\)</span> y <span class="math inline">\(B_2 = \sqrt{x_2}\)</span>, con <span class="math inline">\(x_1 + x_2 = 1\)</span>. La <a href="#eq-equi" class="quarto-xref">Ecuación&nbsp;3</a> exige <span class="math inline">\(1/\sqrt{x_1} = 1/(2\sqrt{x_2})\)</span>, de donde <span class="math inline">\(x_1 = 4x_2\)</span>:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Reparto</th>
+<th style="text-align: right;"><span class="math inline">\(x_1\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_2\)</span></th>
+<th style="text-align: right;">Resultado total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Todo al mejor</td>
+<td style="text-align: right;">100 %</td>
+<td style="text-align: right;">0 %</td>
+<td style="text-align: right;">2,00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A partes iguales</td>
+<td style="text-align: right;">50 %</td>
+<td style="text-align: right;">50 %</td>
+<td style="text-align: right;">2,12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Equimarginal</td>
+<td style="text-align: right;">80 %</td>
+<td style="text-align: right;">20 %</td>
+<td style="text-align: right;"><strong>2,24</strong></td>
+</tr>
+</tbody>
+</table>
+<p>El grupo más productivo recibe más, pero no todo.</p>
+</section>
+<section id="el-problema-el-rendimiento-marginal-no-se-ve-de-antemano" class="level3">
+<h3 class="anchored" data-anchor-id="el-problema-el-rendimiento-marginal-no-se-ve-de-antemano">El problema: el rendimiento marginal no se ve de antemano</h3>
+<p>Para aplicar la regla habría que saber qué proyecto rendirá más, y ahí la evidencia está dividida:</p>
+<ul>
+<li>Con más de 130 000 proyectos de los NIH, <span class="citation" data-cites="li2015">Li y Agha (<a href="#ref-li2015" role="doc-biblioref">2015</a>)</span> encuentran que una mejor puntuación de los evaluadores va asociada a mejores resultados, incluso descontando el historial del investigador.</li>
+<li><span class="citation" data-cites="fang2016">Fang et&nbsp;al. (<a href="#ref-fang2016" role="doc-biblioref">2016</a>)</span> reanalizan esos datos y ven que, <em>entre los proyectos ya bien puntuados</em>, la nota apenas distingue cuáles serán más productivos.</li>
+<li>En un experimento que reprodujo la evaluación de los NIH, los revisores no coincidieron al valorar las mismas 25 solicitudes <span class="citation" data-cites="pier2018">(<a href="#ref-pier2018" role="doc-biblioref">Pier et&nbsp;al. 2018</a>)</span>.</li>
+</ul>
+<p>Una lectura compatible con los tres es que la evaluación separa lo bueno de lo malo, pero no ordena bien lo que está cerca del corte, que es justo donde se decide en el margen.</p>
+<p>Al ser los resultados tan inciertos, también importa <strong>cómo</strong> se financia. Los investigadores del Howard Hughes Medical Institute, que tolera el fracaso inicial y premia el éxito a largo plazo, produjeron artículos de gran impacto a un ritmo mucho mayor que científicos comparables financiados por los NIH <span class="citation" data-cites="azoulay2011">(<a href="#ref-azoulay2011" role="doc-biblioref">Azoulay et&nbsp;al. 2011</a>)</span>. <span class="citation" data-cites="franzoni2022">Franzoni et&nbsp;al. (<a href="#ref-franzoni2022" role="doc-biblioref">2022</a>)</span> revisan trabajos que sugieren un sesgo de los financiadores contra la investigación arriesgada, y toman como ejemplo las dificultades de quienes abrieron el camino del ARN mensajero.</p>
+</section>
+</section>
+<section id="qué-pasa-en-el-margen-cuando-cambia-la-financiación" class="level2">
+<h2 class="anchored" data-anchor-id="qué-pasa-en-el-margen-cuando-cambia-la-financiación">6. ¿Qué pasa en el margen cuando cambia la financiación?</h2>
+<section id="efecto-sobre-la-propia-investigación" class="level3">
+<h3 class="anchored" data-anchor-id="efecto-sobre-la-propia-investigación">Efecto sobre la propia investigación</h3>
+<p>Varios estudios aprovechan cambios de financiación casi fortuitos, como quedar justo por encima o por debajo del corte. Miden, por tanto, un efecto cercano al marginal:</p>
+<ul>
+<li>Diez millones de dólares adicionales de los NIH generan <strong>2,3 patentes</strong> más en empresas farmacéuticas y biotecnológicas <span class="citation" data-cites="azoulay2019">(<a href="#ref-azoulay2019" role="doc-biblioref">Azoulay et&nbsp;al. 2019</a>)</span>.</li>
+<li>En cambio, para un investigador concreto, conseguir una ayuda estándar de los NIH aumenta sus publicaciones solo un <strong>7 %</strong> en cinco años. Una posible razón es que quien no la obtiene encuentra otra fuente <span class="citation" data-cites="jacob2011">(<a href="#ref-jacob2011" role="doc-biblioref">Jacob y Lefgren 2011</a>)</span>.</li>
+<li>Los recortes también enseñan. Cuando cayó de golpe la financiación federal de un campo, los investigadores publicaron menos y crearon menos empresas tecnológicas. Patentaron más, pero con patentes de menor calidad y más a menudo en manos privadas <span class="citation" data-cites="babina2023">(<a href="#ref-babina2023" role="doc-biblioref">Babina et&nbsp;al. 2023</a>)</span>.</li>
+</ul>
+<p>No hay contradicción entre un retorno social muy alto y un efecto individual modesto: el primero suma los beneficios de toda la economía durante décadas; el segundo mide lo que cambia en el currículum de una persona.</p>
+</section>
+<section id="desplaza-el-dinero-público-al-privado" class="level3">
+<h3 class="anchored" data-anchor-id="desplaza-el-dinero-público-al-privado">¿Desplaza el dinero público al privado?</h3>
+<p>Si cada euro público sustituyera a uno privado, el beneficio marginal sería casi nulo. La revisión clásica de <span class="citation" data-cites="david2000">David et&nbsp;al. (<a href="#ref-david2000" role="doc-biblioref">2000</a>)</span> no llegaba a una conclusión clara. Varios trabajos posteriores apuntan a la complementariedad o, al menos, a que no hay desplazamiento:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Estudio</th>
+<th style="text-align: left;">Ámbito</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="citation" data-cites="moretti2025">Moretti et&nbsp;al. (<a href="#ref-moretti2025" role="doc-biblioref">2025</a>)</span></td>
+<td style="text-align: left;">OCDE y Francia</td>
+<td style="text-align: left;">Un 10 % más de I+D pública genera un 5–6 % más de I+D privada</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="citation" data-cites="sussex2016">Sussex et&nbsp;al. (<a href="#ref-sussex2016" role="doc-biblioref">2016</a>)</span></td>
+<td style="text-align: left;">Biomedicina, Reino Unido</td>
+<td style="text-align: left;">Cada libra pública se asocia con 0,83–1,07 libras privadas adicionales</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="citation" data-cites="gonzalez2008">González y Pazó (<a href="#ref-gonzalez2008" role="doc-biblioref">2008</a>)</span></td>
+<td style="text-align: left;">Industria, España</td>
+<td style="text-align: left;">Sin desplazamiento, ni total ni parcial; algunas empresas pequeñas no harían I+D sin ayuda</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="el-tiempo-como-parte-del-precio" class="level3">
+<h3 class="anchored" data-anchor-id="el-tiempo-como-parte-del-precio">El tiempo como parte del precio</h3>
+<p>Un beneficio que llega dentro de <span class="math inline">\(n\)</span> años debe descontarse: vale <span class="math inline">\(B/(1+r)^n\)</span>. Con el retraso de unos 20 años que halla <span class="citation" data-cites="adams1990">Adams (<a href="#ref-adams1990" role="doc-biblioref">1990</a>)</span> entre la ciencia académica y la productividad, 100 euros futuros valen hoy unos 38 si <span class="math inline">\(r = 5\,\%\)</span>, y unos 67 si <span class="math inline">\(r = 2\,\%\)</span>. La decisión de financiar ciencia básica es, por eso, muy sensible a cuánto valoramos el futuro. El propio Adams deduce que una subida del tipo de interés real perjudica más a la investigación básica que al desarrollo.</p>
+</section>
+<section id="una-externalidad-entre-países" class="level3">
+<h3 class="anchored" data-anchor-id="una-externalidad-entre-países">Una externalidad entre países</h3>
+<p>El conocimiento cruza fronteras. <span class="citation" data-cites="desouza2026">De Souza et&nbsp;al. (<a href="#ref-desouza2026" role="doc-biblioref">2026</a>)</span> calculan que los beneficios mundiales de la I+D pública no militar de Estados Unidos son aproximadamente el <strong>doble</strong> que los nacionales. Es la <a href="#eq-social" class="quarto-xref">Ecuación&nbsp;1</a> a escala internacional: cada país compara el coste con su parte del beneficio, y tiende a invertir menos de lo que convendría al conjunto. Esto da un argumento económico a los programas compartidos.</p>
+<p>Ese flujo puede romperse. Cuando la Primera Guerra Mundial cortó la cooperación científica, los investigadores que dependían de avances extranjeros publicaron menos en las mejores revistas y produjeron menos trabajos nominados al Nobel <span class="citation" data-cites="iaria2018">(<a href="#ref-iaria2018" role="doc-biblioref">Iaria et&nbsp;al. 2018</a>)</span>.</p>
+</section>
+</section>
+<section id="qué-sabemos-y-qué-no" class="level2">
+<h2 class="anchored" data-anchor-id="qué-sabemos-y-qué-no">7. Qué sabemos y qué no</h2>
+<p>Esta valoración de la solidez es una lectura personal de los trabajos citados:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Idea</th>
+<th style="text-align: left;">Solidez de la evidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">El retorno social de la I+D supera al privado</td>
+<td style="text-align: left;"><strong>Alta</strong> en la dirección; la magnitud es imprecisa <span class="citation" data-cites="hall2010">(<a href="#ref-hall2010" role="doc-biblioref">Hall et&nbsp;al. 2010</a>)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Se invierte menos de lo óptimo</td>
+<td style="text-align: left;"><strong>Media-alta</strong>; coinciden métodos distintos, pero depende de modelos <span class="citation" data-cites="jones1998 fieldhouse2026">(<a href="#ref-jones1998" role="doc-biblioref">Jones y Williams 1998</a>; <a href="#ref-fieldhouse2026" role="doc-biblioref">Fieldhouse y Mertens 2026</a>)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">El retorno marginal es menor que el medio</td>
+<td style="text-align: left;"><strong>Media</strong>; se deduce de modelos con parámetros poco conocidos <span class="citation" data-cites="jonessummers2022">(<a href="#ref-jonessummers2022" role="doc-biblioref">Jones y Summers 2022</a>)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Las ayudas muy grandes rinden menos por euro</td>
+<td style="text-align: left;"><strong>Media</strong>; muchos estudios, casi siempre correlacionales y medidos con publicaciones <span class="citation" data-cites="aagaard2020">(<a href="#ref-aagaard2020" role="doc-biblioref">Aagaard et&nbsp;al. 2020</a>)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Los evaluadores aciertan con los mejores proyectos</td>
+<td style="text-align: left;"><strong>Discutida</strong> <span class="citation" data-cites="li2015 fang2016 pier2018">(<a href="#ref-li2015" role="doc-biblioref">Li y Agha 2015</a>; <a href="#ref-fang2016" role="doc-biblioref">Fang et&nbsp;al. 2016</a>; <a href="#ref-pier2018" role="doc-biblioref">Pier et&nbsp;al. 2018</a>)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Tres cautelas más:</p>
+<ol type="1">
+<li><strong>Predomina Estados Unidos.</strong> Una economía más pequeña, como la española, retiene probablemente una parte menor de los beneficios de su ciencia, pero puede ganar más en capacidad de absorción. Es una inferencia a partir de los estudios anteriores, no un resultado medido en ellos.</li>
+<li><strong>Patentes y artículos no son bienestar.</strong> Son lo que se puede contar, y dejan fuera buena parte de lo que importa.</li>
+<li><strong>No toda la I+D es ciencia.</strong> Varias cifras, como las de <span class="citation" data-cites="jonessummers2022">Jones y Summers (<a href="#ref-jonessummers2022" role="doc-biblioref">2022</a>)</span> o <span class="citation" data-cites="bloom2013">Bloom et&nbsp;al. (<a href="#ref-bloom2013" role="doc-biblioref">2013</a>)</span>, incluyen I+D empresarial y no pueden trasladarse sin más a un proyecto universitario.</li>
+</ol>
+</section>
+<section id="en-síntesis" class="level2">
+<h2 class="anchored" data-anchor-id="en-síntesis">En síntesis</h2>
+<ul>
+<li>La ciencia compite por los recursos de hoy y amplía la frontera de mañana. Su coste de oportunidad es inmediato; su beneficio llega tarde y se reparte entre muchos.</li>
+<li>Como quien investiga no captura todo el beneficio, <span class="math inline">\(\text{BMg}_{\text{priv}} &lt;
+\text{BMg}_{\text{social}}\)</span> y el mercado invierte de menos.</li>
+<li>Para decidir cuánto gastar importa el retorno marginal, no el medio. Es menor, pero las estimaciones disponibles siguen muy por encima del coste.</li>
+<li>El coste marginal crece: las ideas son más difíciles y los científicos, escasos a corto plazo. Eso aconseja aumentos sostenidos antes que bruscos.</li>
+<li>Repartir bien exige igualar rendimientos marginales. Ni todo a la élite ni todos lo mismo, y con humildad sobre lo que se puede predecir.</li>
+</ul>
+</section>
+<section id="referencias" class="level2">
+<h2 class="anchored" data-anchor-id="referencias">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-aagaard2020" class="csl-entry" role="listitem">
+Aagaard, Kaare, Alexander Kladakis, y Mathias W. Nielsen. 2020. <span>«Concentration or dispersal of research funding?»</span> <em>Quantitative Science Studies</em> 1 (1): 117-49. <a href="https://doi.org/10.1162/qss_a_00002">https://doi.org/10.1162/qss_a_00002</a>.
+</div>
+<div id="ref-adams1990" class="csl-entry" role="listitem">
+Adams, James D. 1990. <span>«Fundamental Stocks of Knowledge and Productivity Growth»</span>. <em>Journal of Political Economy</em> 98 (4): 673-702. <a href="https://doi.org/10.1086/261702">https://doi.org/10.1086/261702</a>.
+</div>
+<div id="ref-ahmadpoor2017" class="csl-entry" role="listitem">
+Ahmadpoor, Mohammad, y Benjamin F. Jones. 2017. <span>«The dual frontier: Patented inventions and prior scientific advance»</span>. <em>Science</em> 357 (6351): 583-87. <a href="https://doi.org/10.1126/science.aam9527">https://doi.org/10.1126/science.aam9527</a>.
+</div>
+<div id="ref-akcigit2021" class="csl-entry" role="listitem">
+Akcigit, Ufuk, Douglas Hanley, y Nicolas Serrano-Velarde. 2021. <span>«Back to Basics: Basic Research Spillovers, Innovation Policy, and Growth»</span>. <em>The Review of Economic Studies</em> 88 (1): 1-43. <a href="https://doi.org/10.1093/restud/rdaa061">https://doi.org/10.1093/restud/rdaa061</a>.
+</div>
+<div id="ref-arrow1962" class="csl-entry" role="listitem">
+Arrow, Kenneth J. 1962. <span>«Economic Welfare and the Allocation of Resources for Invention»</span>. En <em>The Rate and Direction of Inventive Activity</em>. Princeton University Press. <a href="https://doi.org/10.1515/9781400879762-024">https://doi.org/10.1515/9781400879762-024</a>.
+</div>
+<div id="ref-azoulay2019" class="csl-entry" role="listitem">
+Azoulay, Pierre, Joshua S Graff Zivin, Danielle Li, y Bhaven N Sampat. 2019. <span>«Public R&amp;D Investments and Private-sector Patenting: Evidence from NIH Funding Rules»</span>. <em>The Review of Economic Studies</em> 86 (1): 117-52. <a href="https://doi.org/10.1093/restud/rdy034">https://doi.org/10.1093/restud/rdy034</a>.
+</div>
+<div id="ref-azoulay2011" class="csl-entry" role="listitem">
+Azoulay, Pierre, Joshua S. Graff Zivin, y Gustavo Manso. 2011. <span>«Incentives and creativity: evidence from the academic life sciences»</span>. <em>The RAND Journal of Economics</em> 42 (3): 527-54. <a href="https://doi.org/10.1111/j.1756-2171.2011.00140.x">https://doi.org/10.1111/j.1756-2171.2011.00140.x</a>.
+</div>
+<div id="ref-babina2023" class="csl-entry" role="listitem">
+Babina, Tania, Alex Xi He, Sabrina T Howell, Elisabeth Ruth Perlman, y Joseph Staudt. 2023. <span>«Cutting the Innovation Engine: How Federal Funding Shocks Affect University Patenting, Entrepreneurship, and Publications»</span>. <em>The Quarterly Journal of Economics</em> 138 (2): 895-954. <a href="https://doi.org/10.1093/qje/qjac046">https://doi.org/10.1093/qje/qjac046</a>.
+</div>
+<div id="ref-ballard1982" class="csl-entry" role="listitem">
+Ballard, Charles L., John B. Shoven, y John Whalley. 1982. <em>The Welfare Cost of Distortions in the United States Tax System: A General Equilibrium Approach</em>. Working Paper No. 1043. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w1043">https://doi.org/10.3386/w1043</a>.
+</div>
+<div id="ref-bloom2020" class="csl-entry" role="listitem">
+Bloom, Nicholas, Charles I. Jones, John Van Reenen, y Michael Webb. 2020. <span>«Are Ideas Getting Harder to Find?»</span> <em>American Economic Review</em> 110 (4): 1104-44. <a href="https://doi.org/10.1257/aer.20180338">https://doi.org/10.1257/aer.20180338</a>.
+</div>
+<div id="ref-bloom2013" class="csl-entry" role="listitem">
+Bloom, Nicholas, Mark Schankerman, y John Van Reenen. 2013. <span>«Identifying Technology Spillovers and Product Market Rivalry»</span>. <em>Econometrica</em> 81 (4): 1347-93. <a href="https://doi.org/10.3982/ecta9466">https://doi.org/10.3982/ecta9466</a>.
+</div>
+<div id="ref-budish2015" class="csl-entry" role="listitem">
+Budish, Eric, Benjamin N. Roin, y Heidi Williams. 2015. <span>«Do Firms Underinvest in Long-Term Research? Evidence from Cancer Clinical Trials»</span>. <em>American Economic Review</em> 105 (7): 2044-85. <a href="https://doi.org/10.1257/aer.20131176">https://doi.org/10.1257/aer.20131176</a>.
+</div>
+<div id="ref-david2000" class="csl-entry" role="listitem">
+David, Paul A., Bronwyn H. Hall, y Andrew A. Toole. 2000. <span>«Is public R&amp;D a complement or substitute for private R&amp;D? A review of the econometric evidence»</span>. <em>Research Policy</em> 29 (4-5): 497-529. <a href="https://doi.org/10.1016/s0048-7333(99)00087-6">https://doi.org/10.1016/s0048-7333(99)00087-6</a>.
+</div>
+<div id="ref-desouza2026" class="csl-entry" role="listitem">
+De Souza, Gustavo, Andrew J. Fieldhouse, Karel Mertens, Ishan B. Nath, y Valerie A. Ramey. 2026. <em>The Effects of U.S. Public R&amp;D on Global Growth</em>. Working Paper No. 2622. Vol. 2026. Federal Reserve Bank of Dallas. <a href="https://doi.org/10.24149/wp2622">https://doi.org/10.24149/wp2622</a>.
+</div>
+<div id="ref-fang2016" class="csl-entry" role="listitem">
+Fang, Ferric C, Anthony Bowen, y Arturo Casadevall. 2016. <span>«NIH peer review percentile scores are poorly predictive of grant productivity»</span>. <em>eLife</em> 5. <a href="https://doi.org/10.7554/elife.13323">https://doi.org/10.7554/elife.13323</a>.
+</div>
+<div id="ref-fieldhouse2026" class="csl-entry" role="listitem">
+Fieldhouse, Andrew J., y Karel Mertens. 2026. <span>«The Returns to Government R&amp;D: Evidence from US Appropriations Shocks»</span>. <em>American Economic Review</em> 116 (11): 3959-4002. <a href="https://doi.org/10.1257/aer.20231684">https://doi.org/10.1257/aer.20231684</a>.
+</div>
+<div id="ref-fortin2013" class="csl-entry" role="listitem">
+Fortin, Jean-Michel, y David J. Currie. 2013. <span>«Big Science vs. Little Science: How Scientific Impact Scales with Funding»</span>. <em>PLoS ONE</em> 8 (6): e65263. <a href="https://doi.org/10.1371/journal.pone.0065263">https://doi.org/10.1371/journal.pone.0065263</a>.
+</div>
+<div id="ref-franzoni2022" class="csl-entry" role="listitem">
+Franzoni, Chiara, Paula Stephan, y Reinhilde Veugelers. 2022. <span>«Funding Risky Research»</span>. <em>Entrepreneurship and Innovation Policy and the Economy</em> 1: 103-33. <a href="https://doi.org/10.1086/719252">https://doi.org/10.1086/719252</a>.
+</div>
+<div id="ref-freeman2009" class="csl-entry" role="listitem">
+Freeman, Richard, y John Van Reenen. 2009. <span>«What If Congress Doubled R&amp;D Spending on the Physical Sciences?»</span> <em>Innovation Policy and the Economy</em> 9: 1-38. <a href="https://doi.org/10.1086/592419">https://doi.org/10.1086/592419</a>.
+</div>
+<div id="ref-gollin2021" class="csl-entry" role="listitem">
+Gollin, Douglas, Casper Worm Hansen, y Asger Mose Wingender. 2021. <span>«Two Blades of Grass: The Impact of the Green Revolution»</span>. <em>Journal of Political Economy</em> 129 (8): 2344-84. <a href="https://doi.org/10.1086/714444">https://doi.org/10.1086/714444</a>.
+</div>
+<div id="ref-gonzalez2008" class="csl-entry" role="listitem">
+González, Xulia, y Consuelo Pazó. 2008. <span>«Do public subsidies stimulate private R&amp;D spending?»</span> <em>Research Policy</em> 37 (3): 371-89. <a href="https://doi.org/10.1016/j.respol.2007.10.009">https://doi.org/10.1016/j.respol.2007.10.009</a>.
+</div>
+<div id="ref-goolsbee1998" class="csl-entry" role="listitem">
+Goolsbee, Austan. 1998. <em>Does Government R&amp;D Policy Mainly Benefit Scientists and Engineers?</em> National Bureau of Economic Research. <a href="https://doi.org/10.3386/w6532">https://doi.org/10.3386/w6532</a>.
+</div>
+<div id="ref-griffith2004" class="csl-entry" role="listitem">
+Griffith, Rachel, Stephen Redding, y John Van Reenen. 2004. <span>«Mapping the Two Faces of R&amp;D: Productivity Growth in a Panel of OECD Industries»</span>. <em>Review of Economics and Statistics</em> 86 (4): 883-95. <a href="https://doi.org/10.1162/0034653043125194">https://doi.org/10.1162/0034653043125194</a>.
+</div>
+<div id="ref-gross2019" class="csl-entry" role="listitem">
+Gross, Kevin, y Carl T. Bergstrom. 2019. <span>«Contest models highlight inherent inefficiencies of scientific funding competitions»</span>. <em>PLOS Biology</em> 17 (1): e3000065. <a href="https://doi.org/10.1371/journal.pbio.3000065">https://doi.org/10.1371/journal.pbio.3000065</a>.
+</div>
+<div id="ref-hall2010" class="csl-entry" role="listitem">
+Hall, Bronwyn H., Jacques Mairesse, y Pierre Mohnen. 2010. <span>«Measuring the Returns to R&amp;D»</span>. En <em>Handbook of the Economics of Innovation, Volume 2</em>. Elsevier. <a href="https://doi.org/10.1016/s0169-7218(10)02008-3">https://doi.org/10.1016/s0169-7218(10)02008-3</a>.
+</div>
+<div id="ref-herbert2013" class="csl-entry" role="listitem">
+Herbert, Danielle L, Adrian G Barnett, Philip Clarke, y Nicholas Graves. 2013. <span>«On the time spent preparing grant proposals: an observational study of Australian researchers»</span>. <em>BMJ Open</em> 3 (5): e002800. <a href="https://doi.org/10.1136/bmjopen-2013-002800">https://doi.org/10.1136/bmjopen-2013-002800</a>.
+</div>
+<div id="ref-iaria2018" class="csl-entry" role="listitem">
+Iaria, Alessandro, Carlo Schwarz, y Fabian Waldinger. 2018. <span>«Frontier Knowledge and Scientific Production: Evidence from the Collapse of International Science»</span>. <em>The Quarterly Journal of Economics</em> 133 (2): 927-91. <a href="https://doi.org/10.1093/qje/qjx046">https://doi.org/10.1093/qje/qjx046</a>.
+</div>
+<div id="ref-jacob2011" class="csl-entry" role="listitem">
+Jacob, Brian A., y Lars Lefgren. 2011. <span>«The impact of research grant funding on scientific productivity»</span>. <em>Journal of Public Economics</em> 95 (9-10): 1168-77. <a href="https://doi.org/10.1016/j.jpubeco.2011.05.005">https://doi.org/10.1016/j.jpubeco.2011.05.005</a>.
+</div>
+<div id="ref-jones2009" class="csl-entry" role="listitem">
+Jones, Benjamin F. 2009. <span>«The Burden of Knowledge and the <span>“Death of the Renaissance Man”</span>: Is Innovation Getting Harder?»</span> <em>Review of Economic Studies</em> 76 (1): 283-317. <a href="https://doi.org/10.1111/j.1467-937x.2008.00531.x">https://doi.org/10.1111/j.1467-937x.2008.00531.x</a>.
+</div>
+<div id="ref-jonessummers2022" class="csl-entry" role="listitem">
+Jones, Benjamin F., y Lawrence H. Summers. 2022. <span>«A Calculation of the Social Returns to Innovation»</span>. En <em>Innovation and Public Policy</em>. University of Chicago Press. <a href="https://doi.org/10.7208/chicago/9780226805597.003.0002">https://doi.org/10.7208/chicago/9780226805597.003.0002</a>.
+</div>
+<div id="ref-jones1998" class="csl-entry" role="listitem">
+Jones, C. I., y J. C. Williams. 1998. <span>«Measuring the Social Return to R&amp;D»</span>. <em>The Quarterly Journal of Economics</em> 113 (4): 1119-35. <a href="https://doi.org/10.1162/003355398555856">https://doi.org/10.1162/003355398555856</a>.
+</div>
+<div id="ref-li2015" class="csl-entry" role="listitem">
+Li, Danielle, y Leila Agha. 2015. <span>«Big names or big ideas: Do peer-review panels select the best science proposals?»</span> <em>Science</em> 348 (6233): 434-38. <a href="https://doi.org/10.1126/science.aaa0185">https://doi.org/10.1126/science.aaa0185</a>.
+</div>
+<div id="ref-li2017" class="csl-entry" role="listitem">
+Li, Danielle, Pierre Azoulay, y Bhaven N. Sampat. 2017. <span>«The applied value of public investments in biomedical research»</span>. <em>Science</em> 356 (6333): 78-81. <a href="https://doi.org/10.1126/science.aal0010">https://doi.org/10.1126/science.aal0010</a>.
+</div>
+<div id="ref-mongeon2016" class="csl-entry" role="listitem">
+Mongeon, Philippe, Christine Brodeur, Catherine Beaudry, y Vincent Larivière. 2016. <span>«Concentration of research funding leads to decreasing marginal returns»</span>. <em>Research Evaluation</em>, rvw007. <a href="https://doi.org/10.1093/reseval/rvw007">https://doi.org/10.1093/reseval/rvw007</a>.
+</div>
+<div id="ref-moretti2025" class="csl-entry" role="listitem">
+Moretti, Enrico, Claudia Steinwender, y John Van Reenen. 2025. <span>«The Intellectual Spoils of War? Defense R&amp;D, Productivity, and International Spillovers»</span>. <em>Review of Economics and Statistics</em> 107 (1): 14-27. <a href="https://doi.org/10.1162/rest_a_01293">https://doi.org/10.1162/rest_a_01293</a>.
+</div>
+<div id="ref-nelson1959" class="csl-entry" role="listitem">
+Nelson, Richard R. 1959. <span>«The Simple Economics of Basic Scientific Research»</span>. <em>Journal of Political Economy</em> 67 (3): 297-306. <a href="https://doi.org/10.1086/258177">https://doi.org/10.1086/258177</a>.
+</div>
+<div id="ref-pier2018" class="csl-entry" role="listitem">
+Pier, Elizabeth L., Markus Brauer, Amarette Filut, et&nbsp;al. 2018. <span>«Low agreement among reviewers evaluating the same NIH grant applications»</span>. <em>Proceedings of the National Academy of Sciences</em> 115 (12): 2952-57. <a href="https://doi.org/10.1073/pnas.1714379115">https://doi.org/10.1073/pnas.1714379115</a>.
+</div>
+<div id="ref-romer1990" class="csl-entry" role="listitem">
+Romer, Paul M. 1990. <span>«Endogenous Technological Change»</span>. <em>Journal of Political Economy</em> 98 (5, Part 2): S71-102. <a href="https://doi.org/10.1086/261725">https://doi.org/10.1086/261725</a>.
+</div>
+<div id="ref-sussex2016" class="csl-entry" role="listitem">
+Sussex, Jon, Yan Feng, Jorge Mestre-Ferrandiz, et&nbsp;al. 2016. <span>«Quantifying the economic impact of government and charity funding of medical research on private research and development funding in the United Kingdom»</span>. <em>BMC Medicine</em> 14 (1). <a href="https://doi.org/10.1186/s12916-016-0564-z">https://doi.org/10.1186/s12916-016-0564-z</a>.
+</div>
+<div id="ref-watson2022" class="csl-entry" role="listitem">
+Watson, Oliver J, Gregory Barnsley, Jaspreet Toor, Alexandra B Hogan, Peter Winskill, y Azra C Ghani. 2022. <span>«Global impact of the first year of COVID-19 vaccination: a mathematical modelling study»</span>. <em>The Lancet Infectious Diseases</em> 22 (9): 1293-302. <a href="https://doi.org/10.1016/s1473-3099(22)00320-6">https://doi.org/10.1016/s1473-3099(22)00320-6</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Alternar modo oscuro");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Alternar modo oscuro");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/cossorzano\.github\.io\/economiaYciencia\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Apuntes personales de economía y ciencia · <a href="https://github.com/cossorzano/economiaYciencia">GitHub</a></p>
+<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/cossorzano/economiaYciencia/edit/main/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.qmd" class="toc-action"><i class="bi bi-github"></i>Editar esta página</a></li><li><a href="https://github.com/cossorzano/economiaYciencia/issues/new" class="toc-action"><i class="bi empty"></i>Informar sobre problema</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -24,7 +24,9 @@
   },
   {
     "listing": "/ciencia/impacto-economico-ciencia/index.html",
-    "items": []
+    "items": [
+      "/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html"
+    ]
   },
   {
     "listing": "/economia/premios-nobel/index.html",
