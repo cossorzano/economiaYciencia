@@ -10,6 +10,1083 @@
 <atom:link href="https://cossorzano.github.io/economiaYciencia/ciencia/politica-cientifica/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Wed, 30 Dec 2026 07:03:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Mercados raros de la ciencia: revistas, convocatorias y herramientas</title>
+  <link>https://cossorzano.github.io/economiaYciencia/ciencia/politica-cientifica/01-mercados-raros-de-la-ciencia.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>En pocas palabras: qué puedes sacar de aquí
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Si quien elige no paga, los precios suben.</strong> El investigador elige la revista y paga la biblioteca. Pasa lo mismo con los libros de texto o las medicinas con receta.</li>
+<li><strong>Que leer sea gratis no significa que publicar lo sea.</strong> El acceso abierto cambia quién paga: a menudo, el autor en lugar del lector.</li>
+<li><strong>Si algo valioso se reparte gratis, se paga de otra forma.</strong> Con colas, papeleo o tiempo. Investigadores australianos dedicaron el equivalente a 550 años de trabajo a preparar las solicitudes de una sola convocatoria <span class="citation" data-cites="herbert2013">(Herbert et&nbsp;al. 2013)</span>.</li>
+<li><strong>Repartir más ayudas no siempre hace más fácil conseguirlas</strong>, porque se presenta más gente.</li>
+<li><strong>Cuando una herramienta se abarata, lo escaso pasa a ser lo que la acompaña.</strong> Leer ADN es hoy muy barato; lo que falta es quien sepa interpretarlo <span class="citation" data-cites="barone2017">(Barone et&nbsp;al. 2017)</span>.</li>
+<li><strong>Antes de comprar una máquina, pregúntate quién la va a usar.</strong> El cuello de botella cambia de sitio con el tiempo.</li>
+</ul>
+<p>El resto de la entrada explica de dónde salen estas ideas, con modelos, datos y estudios.</p>
+</div>
+</div>
+<p>La oferta y la demanda funcionan bien cuando quien decide es quien paga, y cuando el precio puede moverse. En la ciencia, muchas veces no ocurre ninguna de las dos cosas. Aquí vemos tres casos con las herramientas de <a href="../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html">Oferta, demanda y equilibrio</a>: un mercado donde paga otro, un reparto sin precios y un precio que se hunde.</p>
+<p>Las afirmaciones empíricas llevan su referencia, con enlace en la lista final. Los ejemplos marcados como <em>ilustrativos</em> usan números inventados.</p>
+<section id="las-revistas-cuando-elige-uno-y-paga-otro" class="level2">
+<h2 class="anchored" data-anchor-id="las-revistas-cuando-elige-uno-y-paga-otro">1. Las revistas: cuando elige uno y paga otro</h2>
+<section id="un-negocio-peculiar" class="level3">
+<h3 class="anchored" data-anchor-id="un-negocio-peculiar">Un negocio peculiar</h3>
+<p>Los investigadores escriben los artículos sin cobrar, otros los revisan gratis y las bibliotecas de sus universidades pagan por leerlos. <span class="citation" data-cites="bergstrom2001">Bergstrom (2001)</span> lo resumió en el título de un artículo: <em>trabajo gratis para revistas caras</em>.</p>
+<p>El resultado es muy rentable. La división científica de RELX, el grupo propietario de Elsevier, obtuvo en 2025 un margen operativo ajustado del <strong>38,1&nbsp;%</strong> <span class="citation" data-cites="relx2026">(RELX 2026)</span>. Es una división amplia, que incluye también bases de datos y otros productos.</p>
+</section>
+<section id="por-qué-la-demanda-responde-poco-al-precio" class="level3">
+<h3 class="anchored" data-anchor-id="por-qué-la-demanda-responde-poco-al-precio">Por qué la demanda responde poco al precio</h3>
+<p>Hay tres razones:</p>
+<ol type="1">
+<li><strong>Decide uno y paga otro.</strong> Al investigador no le cuesta nada pedir una revista cara. Si no ve el precio, su demanda no depende de él.</li>
+<li><strong>No hay sustitutivos.</strong> Si necesitas un artículo concreto, no te sirve otro más barato. La elasticidad cruzada entre revistas es casi cero para el lector.</li>
+<li><strong>El prestigio se retroalimenta.</strong> Los autores quieren publicar donde se lee, y los lectores leer donde se publica lo bueno. Una revista nueva y barata lo tiene difícil.</li>
+</ol>
+<p>Con poder de mercado, el margen depende de la elasticidad según el índice de Lerner:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bp%20-%20%5Ctext%7BCMg%7D%7D%7Bp%7D%20=%20%5Cfrac%7B1%7D%7B%5Clvert%5Cvarepsilon_D%5Crvert%7D%0A"></p>
+<p>El coste marginal de que un lector más descargue un artículo es casi cero, así que esta fórmula lleva al editor a buscar el precio que maximiza el ingreso, donde <img src="https://latex.codecogs.com/png.latex?%5Clvert%5Cvarepsilon_D%5Crvert%20=%201">. Todo lector que valore el artículo en menos se queda sin él, aunque servírselo no costaría nada.</p>
+<p>La evidencia sobre los precios:</p>
+<ul>
+<li>Entre 1986 y 2004, el coste medio de cada publicación periódica en las grandes bibliotecas de investigación de Norteamérica subió un <strong>188&nbsp;%</strong>, frente a un 73&nbsp;% de los precios en general <span class="citation" data-cites="uw2006">(University of Washington 2006)</span>.</li>
+<li>Los cinco mayores editores publicaron en 2013 más de la mitad de los artículos indexados. En ciencias sociales llegaban al 70&nbsp;% <span class="citation" data-cites="lariviere2015">(Larivière et&nbsp;al. 2015)</span>.</li>
+<li>Las revistas comerciales salían mucho más caras que las de sociedades científicas para una misma cantidad de citas <span class="citation" data-cites="bergstrom2014">(Bergstrom et&nbsp;al. 2014)</span>:</li>
+</ul>
+<div id="cell-fig-citas" class="cell" data-execution_count="1">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb1-2"></span>
+<span id="cb1-3">datos <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Taylor &amp; Francis"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10.94</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Sage"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">7.24</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Emerald"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6.94</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>),</span>
+<span id="cb1-4">         (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Wiley"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5.19</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Cambridge Univ. Press"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4.06</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Springer"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3.08</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>),</span>
+<span id="cb1-5">         (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Elsevier"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2.24</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Oxford Univ. Press"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.27</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>),</span>
+<span id="cb1-6">         (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"American Chemical Society"</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.50</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>)][::<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]</span>
+<span id="cb1-7">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>))</span>
+<span id="cb1-8"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> tipo, color, nombre <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> ((<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#257de0"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Editor comercial"</span>),</span>
+<span id="cb1-9">                            (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#f47230"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Sin ánimo de lucro"</span>)):</span>
+<span id="cb1-10">    ii <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [i <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> i, d <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">enumerate</span>(datos) <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> d[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">==</span> tipo]</span>
+<span id="cb1-11">    ax.barh(ii, [datos[i][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> i <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> ii], height<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.62</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>color, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>nombre)</span>
+<span id="cb1-12"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> i, d <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">enumerate</span>(datos):</span>
+<span id="cb1-13">    ax.text(d[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.15</span>, i, <span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>d[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:.2f}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>.replace(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"."</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">","</span>), va<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"center"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>,</span>
+<span id="cb1-14">            color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#191919"</span>)</span>
+<span id="cb1-15">ax.set_yticks(<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">len</span>(datos)), [d[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> d <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> datos])</span>
+<span id="cb1-16">ax.tick_params(axis<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"y"</span>, length<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>)</span>
+<span id="cb1-17">ax.set_xticks([])</span>
+<span id="cb1-18">ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">12.5</span>)</span>
+<span id="cb1-19">ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Dólares por cita"</span>)</span>
+<span id="cb1-20"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> s <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"top"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"right"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"bottom"</span>):</span>
+<span id="cb1-21">    ax.spines[s].set_visible(<span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb1-22">ax.spines[<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"left"</span>].set_color(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c2c2c2"</span>)</span>
+<span id="cb1-23">ax.legend(frameon<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>, loc<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"lower right"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>)</span>
+<span id="cb1-24">plt.tight_layout()</span>
+<span id="cb1-25">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-citas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-citas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/politica-cientifica/01-mercados-raros-de-la-ciencia_files/figure-html/fig-citas-output-1.png" width="575" height="374" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-citas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Lo que pagaban las grandes universidades de investigación de Estados Unidos por cada cita recibida por las revistas contratadas en paquete, en dólares de 2009. Datos: Bergstrom et al.&nbsp;(2014)
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>La Figura&nbsp;1 tiene una sorpresa: Elsevier, uno de los más criticados, era el más barato de los comerciales por cita. Publica revistas muy citadas. Las disciplinas influyen también, porque en unas se cita mucho más que en otras.</p>
+<p><strong>No toda la evidencia va en la misma dirección.</strong> <span class="citation" data-cites="dubois2007">Dubois et&nbsp;al. (2007)</span> analizaron las bibliotecas francesas. En una versión previa de su trabajo encontraban una demanda bastante sensible al precio y márgenes moderados. Que un lector no pueda sustituir un artículo no impide que una biblioteca cancele una revista.</p>
+</section>
+<section id="el-truco-del-paquete" class="level3">
+<h3 class="anchored" data-anchor-id="el-truco-del-paquete">El truco del paquete</h3>
+<p>Las editoriales no suelen vender revista a revista, sino en grandes paquetes. ¿Por qué?</p>
+<p><em>Ejemplo ilustrativo.</em> Dos universidades valoran así dos revistas:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Revista A</th>
+<th style="text-align: right;">Revista B</th>
+<th style="text-align: right;">Las dos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Universidad 1</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">120</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Universidad 2</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">120</td>
+</tr>
+</tbody>
+</table>
+<p>Por separado, lo mejor para el editor es cobrar 100 por cada una. Cada universidad compra solo la suya y él ingresa 200. Si vende <strong>solo el paquete</strong> a 120, ambas lo compran e ingresa 240.</p>
+<p>El paquete iguala lo que cada cliente está dispuesto a pagar, y así el editor puede cobrarlo casi todo. Tiene un lado bueno, porque ahora las dos leen todo. También tiene un coste: las universidades se quedan sin excedente, y cancelar una sola revista ya no ahorra nada.</p>
+<p><span class="citation" data-cites="bergstrom2014">Bergstrom et&nbsp;al. (2014)</span> comprobaron que el precio de un mismo paquete variaba drásticamente entre instituciones, y que no se hacía público. Es <strong>discriminación de precios</strong>: cobrar a cada cliente según lo que puede pagar.</p>
+</section>
+<section id="varios-monopolios-a-la-vez" class="level3">
+<h3 class="anchored" data-anchor-id="varios-monopolios-a-la-vez">Varios monopolios a la vez</h3>
+<p>Una biblioteca necesita a varios editores, no a uno. Si sus catálogos son complementarios perfectos y la demanda del conjunto es <img src="https://latex.codecogs.com/png.latex?Q%20=%20a%20-%20%5Csum_i%20p_i">, cada editor maximiza <img src="https://latex.codecogs.com/png.latex?p_i%5C,Q"> tomando los demás precios como dados. Con <img src="https://latex.codecogs.com/png.latex?n"> editores iguales:</p>
+<p><span id="eq-complementos"><img src="https://latex.codecogs.com/png.latex?%0Aa%20-%20%5Csum_j%20p_j%20-%20p_i%20=%200%20%5C;%5CLongrightarrow%5C;%20p_i%20=%20%5Cfrac%7Ba%7D%7Bn+1%7D,%20%5Cqquad%0A%5Csum_i%20p_i%20=%20%5Cfrac%7Bn%7D%7Bn+1%7D%5C,a%0A%5Ctag%7B1%7D"></span></p>
+<p>Con un solo editor, el conjunto costaría <img src="https://latex.codecogs.com/png.latex?a/2">. Con cinco, <img src="https://latex.codecogs.com/png.latex?%5Ctfrac56%20a">. <strong>Repartir el mercado entre varios monopolios complementarios lo encarece</strong>, porque ninguno tiene en cuenta que al subir su precio perjudica a los demás. Aquí tener más empresas no equivale a tener más competencia.</p>
+</section>
+<section id="el-acceso-abierto-ahora-paga-el-autor" class="level3">
+<h3 class="anchored" data-anchor-id="el-acceso-abierto-ahora-paga-el-autor">El acceso abierto: ahora paga el autor</h3>
+<p>En el acceso abierto cualquiera puede leer gratis. Eso resuelve la ineficiencia anterior, porque el precio de leer iguala su coste marginal, que es casi cero. Pero editar tiene costes. En muchas revistas los cubre el autor con una <strong>tarifa por publicar</strong> (APC).</p>
+<p>Se cambia así un problema por otro:</p>
+<ul>
+<li><strong>La factura no desaparece.</strong> Entre 2015 y 2018, los autores pagaron a los cinco grandes editores unos <strong>1060 millones de dólares</strong> en tarifas <span class="citation" data-cites="butler2023">(Butler et&nbsp;al. 2023)</span>.</li>
+<li><strong>El incentivo se invierte.</strong> Quien cobra por lector quiere artículos que interesen. Quien cobra por artículo gana más cuantos más acepte. <span class="citation" data-cites="jeon2010">Jeon y Rochet (2010)</span> muestran en un modelo que una revista abierta que no persiga el bienestar social tiende a exigir una calidad inferior a la deseable.</li>
+<li><strong>Quien no tiene fondos no puede publicar</strong>, en lugar de no poder leer.</li>
+</ul>
+<p>La diferencia es que el autor ve el precio y puede compararlo. Para que eso haga bajar las tarifas, tiene que importarle, y muchas veces las paga su proyecto.</p>
+</section>
+</section>
+<section id="las-convocatorias-repartir-sin-precios" class="level2">
+<h2 class="anchored" data-anchor-id="las-convocatorias-repartir-sin-precios">2. Las convocatorias: repartir sin precios</h2>
+<section id="exceso-de-demanda-permanente" class="level3">
+<h3 class="anchored" data-anchor-id="exceso-de-demanda-permanente">Exceso de demanda permanente</h3>
+<p>El tiempo de un telescopio o una ayuda de investigación se entregan sin cobrar. Con precio cero, la demanda supera de largo a la oferta:</p>
+<div id="cell-fig-colas" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb2-2"></span>
+<span id="cb2-3">d <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"ERC Starting Grants, 2026"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4807</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">421</span>),</span>
+<span id="cb2-4">     (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Telescopio James Webb, ciclo 4"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">75138</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8500</span>),</span>
+<span id="cb2-5">     (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"NHMRC de Australia, 2012"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3727</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">731</span>),</span>
+<span id="cb2-6">     (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"NIH de Estados Unidos, 2005"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.23</span>),</span>
+<span id="cb2-7">     (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"NIH de Estados Unidos, 1998"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.31</span>)][::<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]</span>
+<span id="cb2-8">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2.9</span>))</span>
+<span id="cb2-9">ax.barh([x[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> x <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> d], [x[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> x <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> d], height<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.6</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#257de0"</span>)</span>
+<span id="cb2-10"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> i, x <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">enumerate</span>(d):</span>
+<span id="cb2-11">    ax.text(x[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.15</span>, i, <span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>x[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:.1f}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>.replace(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"."</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">","</span>), va<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"center"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9.5</span>)</span>
+<span id="cb2-12">ax.axvline(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#666666"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, linestyle<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"--"</span>)</span>
+<span id="cb2-13">ax.set_xticks([])</span>
+<span id="cb2-14">ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">12.8</span>)</span>
+<span id="cb2-15">ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Pedido / concedido (línea: habría para todos)"</span>)</span>
+<span id="cb2-16">ax.tick_params(axis<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"y"</span>, length<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>)</span>
+<span id="cb2-17"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> s <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"top"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"right"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"bottom"</span>):</span>
+<span id="cb2-18">    ax.spines[s].set_visible(<span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb2-19">ax.spines[<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"left"</span>].set_color(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c2c2c2"</span>)</span>
+<span id="cb2-20">plt.tight_layout()</span>
+<span id="cb2-21">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-colas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-colas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/politica-cientifica/01-mercados-raros-de-la-ciencia_files/figure-html/fig-colas-output-1.png" width="577" height="269" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-colas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2: Cuánto se pide por cada unidad que se concede. En el telescopio se mide en horas; en el resto, en solicitudes. Cálculo propio con datos de STScI (2025), ERC (2026), Herbert et al.&nbsp;(2013) y Nature (2006)
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Para el cuarto ciclo del telescopio James Webb se pidieron 75 138 horas y había 8500 <span class="citation" data-cites="stsci2025">(Space Telescope Science Institute 2025)</span>. En las ayudas europeas para investigadores jóvenes de 2026 se presentaron 4807 propuestas y se financiaron 421, un <strong>8,8&nbsp;%</strong> <span class="citation" data-cites="erc2026">(European Research Council 2026)</span>.</p>
+<p>¿Por qué no subir el precio, como en cualquier mercado? Porque el precio asignaría el telescopio a quien más dinero tiene, no a quien tiene la mejor idea. Se renuncia a él a propósito y se sustituye por la <strong>evaluación</strong>.</p>
+</section>
+<section id="el-precio-escondido" class="level3">
+<h3 class="anchored" data-anchor-id="el-precio-escondido">El precio escondido</h3>
+<p>Renunciar al precio no elimina el coste. Lo cambia de forma: ahora se paga en horas de trabajo.</p>
+<p>Supón que hay <img src="https://latex.codecogs.com/png.latex?m"> ayudas, que cada una vale <img src="https://latex.codecogs.com/png.latex?V"> para quien la consigue y que preparar una solicitud cuesta <img src="https://latex.codecogs.com/png.latex?c">. Si <img src="https://latex.codecogs.com/png.latex?n"> investigadores iguales se presentan, cada uno gana con probabilidad <img src="https://latex.codecogs.com/png.latex?m/n">. Se presentarán más mientras lo que esperan ganar supere lo que cuesta:</p>
+<p><span id="eq-entrada"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bm%7D%7Bn%7D%5C,V%20=%20c%20%5C;%5CLongrightarrow%5C;%20n%5E*%20=%20%5Cfrac%7Bm%5C,V%7D%7Bc%7D%0A%5Ctag%7B2%7D"></span></p>
+<p>De aquí salen tres resultados que sorprenden:</p>
+<ol type="1">
+<li><strong>La probabilidad de éxito no depende del número de ayudas.</strong> Es <img src="https://latex.codecogs.com/png.latex?m/n%5E*%20=%20c/V">. Si se duplican las ayudas, se duplican las solicitudes.</li>
+<li><strong>Simplificar el papeleo baja la tasa de éxito.</strong> Si <img src="https://latex.codecogs.com/png.latex?c"> se reduce a la mitad, se presenta el doble de gente.</li>
+<li><strong>El esfuerzo total iguala el valor de lo repartido:</strong> <img src="https://latex.codecogs.com/png.latex?n%5E*%5C,c%20=%20m%5C,V">. En este caso extremo, la comunidad gasta en solicitudes tanto como recibe.</li>
+</ol>
+<p>El modelo exagera, porque los investigadores no son iguales ni infinitos, y una solicitud ayuda también a pensar. Pero el primer resultado se parece a lo que ocurrió en Estados Unidos. El presupuesto de los NIH se duplicó entre 1998 y 2003, y la tasa de éxito acabó <strong>bajando</strong> del 31&nbsp;% al 23&nbsp;% <span class="citation" data-cites="nature2006">(Giles y Wadman 2006)</span>. Lo contamos en <a href="../../ciencia/impacto-economico-ciencia/03-mercado-de-cientificos.html#el-caso-de-los-nih">El mercado de científicos</a>.</p>
+</section>
+<section id="qué-dicen-los-estudios" class="level3">
+<h3 class="anchored" data-anchor-id="qué-dicen-los-estudios">Qué dicen los estudios</h3>
+<ul>
+<li><strong>El coste es grande.</strong> Las 3727 propuestas de una convocatoria australiana consumieron unos 550 años de trabajo. Dedicar más tiempo a una solicitud no aumentó sus probabilidades de éxito <span class="citation" data-cites="herbert2013">(Herbert et&nbsp;al. 2013)</span>.</li>
+<li><strong>Puede llegar a anular el beneficio.</strong> <span class="citation" data-cites="gross2019">Gross y Bergstrom (2019)</span> lo analizan como un concurso. Cuando hay pocas ayudas, el esfuerzo perdido puede ser comparable al valor científico de lo que se financia.</li>
+<li><strong>Pero no todo se pierde.</strong> <span class="citation" data-cites="ayoubi2019">Ayoubi et&nbsp;al. (2019)</span> estudian un programa suizo. Los participantes publicaron más y ampliaron sus colaboraciones, <strong>ganaran o no</strong>.</li>
+</ul>
+</section>
+<section id="hay-alternativas" class="level3">
+<h3 class="anchored" data-anchor-id="hay-alternativas">¿Hay alternativas?</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 29%">
+<col style="width: 35%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Mecanismo</th>
+<th style="text-align: left;">Qué arregla</th>
+<th style="text-align: left;">Qué estropea</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Solicitud breve y, si pasa, una completa</td>
+<td style="text-align: left;">Menos horas perdidas</td>
+<td style="text-align: left;">Se presenta más gente; se juzga con poca información</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sorteo entre las propuestas buenas</td>
+<td style="text-align: left;">Quita sentido a pulir los detalles</td>
+<td style="text-align: left;">Renuncia a distinguir entre las mejores</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Limitar las solicitudes por persona o centro</td>
+<td style="text-align: left;">Frena la avalancha</td>
+<td style="text-align: left;">Traslada la selección a cada centro</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Financiación estable de base</td>
+<td style="text-align: left;">Evita el concurso</td>
+<td style="text-align: left;">Menos presión para renovarse</td>
+</tr>
+</tbody>
+</table>
+<p><span class="citation" data-cites="gross2019">Gross y Bergstrom (2019)</span> encuentran que un sorteo parcial puede ser más eficiente que un concurso puro. La razón está en la Ecuación&nbsp;2: lo que se desperdicia es el esfuerzo por adelantar a los demás, no el de pensar un buen proyecto.</p>
+</section>
+</section>
+<section id="las-herramientas-cuando-un-precio-se-hunde" class="level2">
+<h2 class="anchored" data-anchor-id="las-herramientas-cuando-un-precio-se-hunde">3. Las herramientas: cuando un precio se hunde</h2>
+<section id="de-cien-millones-a-quinientos-dólares" class="level3">
+<h3 class="anchored" data-anchor-id="de-cien-millones-a-quinientos-dólares">De cien millones a quinientos dólares</h3>
+<p>Secuenciar un genoma humano costaba unos 95 millones de dólares en 2001 y unos 500 en 2022 <span class="citation" data-cites="owid2023">(Our World in Data 2023)</span>:</p>
+<div id="cell-fig-genoma" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb3-2"></span>
+<span id="cb3-3">coste <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">95263070</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">61448420</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">40157556</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">18519312</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">13801124</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10474556</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">7147571.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">342502.06</span>,</span>
+<span id="cb3-4">         <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">70333.33</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">29091.73</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">7743.44</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5901.29</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5096.08</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4008.11</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1245.31</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1175.74</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1015.38</span>,</span>
+<span id="cb3-5">         <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1232.28</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">606.32</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">511.97</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">454.05</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">524.62</span>]</span>
+<span id="cb3-6">años <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2001</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2023</span>)</span>
+<span id="cb3-7">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3.8</span>))</span>
+<span id="cb3-8">ax.plot(años, coste, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#257de0"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, marker<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"o"</span>, markersize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>)</span>
+<span id="cb3-9">ax.set_yscale(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"log"</span>)</span>
+<span id="cb3-10">ax.set_yticks([<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e8</span>],</span>
+<span id="cb3-11">              [<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"100"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"1000"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"10 000"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"100 000"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"1 millón"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"10 millones"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"100 millones"</span>])</span>
+<span id="cb3-12">ax.minorticks_off()</span>
+<span id="cb3-13">ax.grid(axis<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"y"</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#e6e6e6"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.8</span>)</span>
+<span id="cb3-14">ax.set_axisbelow(<span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">True</span>)</span>
+<span id="cb3-15">ax.set_ylabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Dólares por genoma"</span>)</span>
+<span id="cb3-16">ax.set_xlim(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2000.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2022.5</span>)</span>
+<span id="cb3-17">ax.set_xticks([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2001</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2004</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2007</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2010</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2013</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2016</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2019</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2022</span>])</span>
+<span id="cb3-18"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> s <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"top"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"right"</span>):</span>
+<span id="cb3-19">    ax.spines[s].set_visible(<span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb3-20">plt.tight_layout()</span>
+<span id="cb3-21">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-genoma" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-genoma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/politica-cientifica/01-mercados-raros-de-la-ciencia_files/figure-html/fig-genoma-output-1.png" width="571" height="355" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-genoma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: Coste de secuenciar un genoma humano, en dólares. Escala logarítmica: cada división es diez veces menor que la anterior. Datos: NHGRI, a través de Our World in Data
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>¿Qué ocurre con lo que se usa <strong>junto</strong> a esa herramienta?</p>
+</section>
+<section id="el-cuello-de-botella-se-desplaza" class="level3">
+<h3 class="anchored" data-anchor-id="el-cuello-de-botella-se-desplaza">El cuello de botella se desplaza</h3>
+<p>Supón que cada resultado requiere datos y análisis en proporción fija, con costes <img src="https://latex.codecogs.com/png.latex?c_D"> y <img src="https://latex.codecogs.com/png.latex?c_A">. El resultado cuesta <img src="https://latex.codecogs.com/png.latex?C%20=%20c_D%20+%20c_A">, y la demanda de resultados tiene elasticidad <img src="https://latex.codecogs.com/png.latex?-%5Ceta"> respecto a <img src="https://latex.codecogs.com/png.latex?C">. Como hace falta una unidad de análisis por resultado, la demanda de análisis es la misma que la de resultados. Su elasticidad respecto al precio <strong>de los datos</strong> es:</p>
+<p><span id="eq-cruzada"><img src="https://latex.codecogs.com/png.latex?%0A%5Cvarepsilon_%7BA,D%7D%20=%20%5Cfrac%7B%5Cpartial%20%5Cln%20Q%7D%7B%5Cpartial%20%5Cln%20c_D%7D%0A=%20-%5Ceta%5C,%5Cfrac%7Bc_D%7D%7Bc_D%20+%20c_A%7D%20%3C%200%0A%5Ctag%7B3%7D"></span></p>
+<p>Es negativa: datos y análisis son <strong>complementarios</strong>. Al abaratarse los datos, se demandan más analistas.</p>
+<p><em>Ejemplo ilustrativo.</em> Al principio un resultado cuesta 80 en datos y 20 en análisis, con <img src="https://latex.codecogs.com/png.latex?%5Ceta%20=%201%7B,%7D5">:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Coste de los datos</th>
+<th style="text-align: right;">Coste total</th>
+<th style="text-align: right;">Parte del análisis</th>
+<th style="text-align: right;">Demanda de análisis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">20&nbsp;%</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">33&nbsp;%</td>
+<td style="text-align: right;">2,2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">0,8</td>
+<td style="text-align: right;">20,8</td>
+<td style="text-align: right;">96&nbsp;%</td>
+<td style="text-align: right;">10,5</td>
+</tr>
+</tbody>
+</table>
+<p>Cuando los datos son casi gratis, el análisis es prácticamente todo el coste. Y la Ecuación&nbsp;3 muestra algo más: como <img src="https://latex.codecogs.com/png.latex?c_D/(c_D+c_A)"> tiende a cero, <strong>seguir abaratando los datos deja de servir</strong>. El siguiente avance tiene que venir del análisis.</p>
+<p>El cálculo supone que el precio del análisis no cambia. Si faltan analistas, su salario subirá, y parte del ahorro acabará en él, como en <a href="../../ciencia/impacto-economico-ciencia/03-mercado-de-cientificos.html">el mercado de científicos</a>.</p>
+</section>
+<section id="qué-dicen-los-estudios-1" class="level3">
+<h3 class="anchored" data-anchor-id="qué-dicen-los-estudios-1">Qué dicen los estudios</h3>
+<ul>
+<li><strong>Falta formación, no máquinas.</strong> En una encuesta a 704 investigadores principales de biología en Estados Unidos, casi el 90&nbsp;% analizaba o iba a analizar pronto grandes conjuntos de datos. Su mayor necesidad sin cubrir era la <strong>formación</strong> para integrarlos y analizarlos <span class="citation" data-cites="barone2017">(Barone et&nbsp;al. 2017)</span>.</li>
+<li><strong>El almacenamiento y el cálculo ganan peso</strong> a medida que secuenciar se abarata <span class="citation" data-cites="muir2016">(Muir et&nbsp;al. 2016)</span>.</li>
+<li><strong>Una herramienta barata atrae a gente de fuera.</strong> El sensor Kinect, creado para videojuegos, automatizó de golpe parte de la investigación sobre el movimiento. Aumentó la producción de ideas y las hizo más diversas, sobre todo entre quienes <strong>no</strong> trabajaban antes en ese campo <span class="citation" data-cites="furman2020">(Furman y Teodoridis 2020)</span>.</li>
+<li><strong>También ocurre con las comunicaciones.</strong> Bitnet, una red anterior a Internet, aumentó la colaboración entre universidades. Las más beneficiadas fueron las de nivel medio, que empezaron a trabajar con las mejores <span class="citation" data-cites="agrawal2006">(Agrawal y Goldfarb 2006)</span>.</li>
+</ul>
+</section>
+<section id="una-regla-práctica" class="level3">
+<h3 class="anchored" data-anchor-id="una-regla-práctica">Una regla práctica</h3>
+<p>Si una institución compra un equipo sin contratar a quien lo maneje, está comprando un complemento sin el otro. Con proporciones fijas, la producción es:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AQ%20=%20%5Cmin%5C%7B%5Ctext%7Bdatos%7D,%5C%20%5Ctext%7Ban%C3%A1lisis%7D%5C%7D%0A"></p>
+<p>y el producto marginal del factor que sobra es <strong>cero</strong>. El dinero rinde donde está el cuello de botella, que cambia cada vez que una herramienta se abarata.</p>
+<p>La inteligencia artificial plantea hoy la misma pregunta. Si abarata parte del análisis, ganará valor lo que la complementa, quizá elegir buenas preguntas o comprobar los resultados en el laboratorio. Es una deducción del modelo, no un resultado probado.</p>
+</section>
+</section>
+<section id="qué-tienen-en-común" class="level2">
+<h2 class="anchored" data-anchor-id="qué-tienen-en-común">4. Qué tienen en común</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Revistas</th>
+<th style="text-align: left;">Convocatorias</th>
+<th style="text-align: left;">Herramientas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Qué falla</td>
+<td style="text-align: left;">Decide uno y paga otro</td>
+<td style="text-align: left;">No hay precio</td>
+<td style="text-align: left;">El precio cae muy deprisa</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Qué ocurre</td>
+<td style="text-align: left;">Precios altos</td>
+<td style="text-align: left;">Colas y papeleo</td>
+<td style="text-align: left;">El cuello de botella se mueve</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quién lo paga</td>
+<td style="text-align: left;">Bibliotecas o autores</td>
+<td style="text-align: left;">Solicitantes, con su tiempo</td>
+<td style="text-align: left;">Quien no se adapta</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Concepto clave</td>
+<td style="text-align: left;">Elasticidad-precio</td>
+<td style="text-align: left;">Exceso de demanda</td>
+<td style="text-align: left;">Elasticidad cruzada</td>
+</tr>
+</tbody>
+</table>
+<section id="qué-sabemos-y-qué-no" class="level3">
+<h3 class="anchored" data-anchor-id="qué-sabemos-y-qué-no">Qué sabemos y qué no</h3>
+<p>Lectura personal de la solidez de los trabajos citados:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Idea</th>
+<th style="text-align: left;">Solidez de la evidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Las revistas comerciales son más caras para lo que se citan</td>
+<td style="text-align: left;"><strong>Alta</strong> para los datos de 2009; falta información reciente porque muchos contratos no se publican</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">La demanda de revistas es inelástica</td>
+<td style="text-align: left;"><strong>Discutida</strong>; razonable para el lector, menos clara para la biblioteca <span class="citation" data-cites="dubois2007">(Dubois et&nbsp;al. 2007)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">El acceso abierto de pago baja la calidad</td>
+<td style="text-align: left;"><strong>Baja</strong>; aquí se apoya en un modelo teórico <span class="citation" data-cites="jeon2010">(Jeon y Rochet 2010)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Preparar solicitudes cuesta mucho tiempo</td>
+<td style="text-align: left;"><strong>Alta</strong> <span class="citation" data-cites="herbert2013">(Herbert et&nbsp;al. 2013)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ese tiempo se pierde</td>
+<td style="text-align: left;"><strong>Discutida</strong> <span class="citation" data-cites="gross2019 ayoubi2019">(Gross y Bergstrom 2019; Ayoubi et&nbsp;al. 2019)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Al abaratarse una herramienta, sube la demanda de lo que la acompaña</td>
+<td style="text-align: left;"><strong>Media</strong>; muy razonable, pero con casos sueltos</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="en-síntesis" class="level2">
+<h2 class="anchored" data-anchor-id="en-síntesis">En síntesis</h2>
+<ul>
+<li>Cuando quien elige no paga, la demanda responde poco al precio y el vendedor puede cobrar más. Los paquetes y la complementariedad entre editores lo agravan.</li>
+<li>El acceso abierto resuelve el problema de leer y crea otro al publicar.</li>
+<li>Donde no hay precio, el coste reaparece como esfuerzo. Aumentar las ayudas atrae a más solicitantes y no garantiza una tasa de éxito mayor.</li>
+<li>Cuando una herramienta se abarata, aumenta la demanda de sus complementos. Conviene invertir en el nuevo cuello de botella, que muchas veces son las personas.</li>
+</ul>
+</section>
+<section id="referencias" class="level2">
+<h2 class="anchored" data-anchor-id="referencias">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-agrawal2006" class="csl-entry">
+Agrawal, Ajay, y Avi Goldfarb. 2006. <em>Restructuring Research: Communication Costs and the Democratization of University Innovation</em>. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w12812">https://doi.org/10.3386/w12812</a>.
+</div>
+<div id="ref-ayoubi2019" class="csl-entry">
+Ayoubi, Charles, Michele Pezzoni, y Fabiana Visentin. 2019. <span>«The important thing is not to win, it is to take part: What if scientists benefit from participating in research grant competitions?»</span> <em>Research Policy</em> 48 (1): 84-97. <a href="https://doi.org/10.1016/j.respol.2018.07.021">https://doi.org/10.1016/j.respol.2018.07.021</a>.
+</div>
+<div id="ref-barone2017" class="csl-entry">
+Barone, Lindsay, Jason Williams, y David Micklos. 2017. <span>«Unmet needs for analyzing biological big data: A survey of 704 NSF principal investigators»</span>. <em>PLOS Computational Biology</em> 13 (10): e1005755. <a href="https://doi.org/10.1371/journal.pcbi.1005755">https://doi.org/10.1371/journal.pcbi.1005755</a>.
+</div>
+<div id="ref-bergstrom2001" class="csl-entry">
+Bergstrom, Theodore C. 2001. <span>«Free Labor for Costly Journals?»</span> <em>Journal of Economic Perspectives</em> 15 (4): 183-98. <a href="https://doi.org/10.1257/jep.15.4.183">https://doi.org/10.1257/jep.15.4.183</a>.
+</div>
+<div id="ref-bergstrom2014" class="csl-entry">
+Bergstrom, Theodore C., Paul N. Courant, R. Preston McAfee, y Michael A. Williams. 2014. <span>«Evaluating big deal journal bundles»</span>. <em>Proceedings of the National Academy of Sciences</em> 111 (26): 9425-30. <a href="https://doi.org/10.1073/pnas.1403006111">https://doi.org/10.1073/pnas.1403006111</a>.
+</div>
+<div id="ref-butler2023" class="csl-entry">
+Butler, Leigh-Ann, Lisa Matthias, Marc-André Simard, Philippe Mongeon, y Stefanie Haustein. 2023. <span>«The oligopoly’s shift to open access: How the big five academic publishers profit from article processing charges»</span>. <em>Quantitative Science Studies</em> 4 (4): 778-99. <a href="https://doi.org/10.1162/qss_a_00272">https://doi.org/10.1162/qss_a_00272</a>.
+</div>
+<div id="ref-dubois2007" class="csl-entry">
+Dubois, Pierre, Adriana Hernandez-Perez, y Marc Ivaldi. 2007. <span>«The Market of Academic Journals: Evidence from Data on French Libraries»</span>. <em>Journal of the European Economic Association</em> 5 (2-3): 390-99. <a href="https://doi.org/10.1162/jeea.2007.5.2-3.390">https://doi.org/10.1162/jeea.2007.5.2-3.390</a>.
+</div>
+<div id="ref-erc2026" class="csl-entry">
+European Research Council. 2026. <em>ERC Starting Grants 2026 Statistics</em>. <a href="https://erc.europa.eu/system/files/2026-09/erc-2026-stg-statistics.pdf">https://erc.europa.eu/system/files/2026-09/erc-2026-stg-statistics.pdf</a>.
+</div>
+<div id="ref-furman2020" class="csl-entry">
+Furman, Jeffrey L., y Florenta Teodoridis. 2020. <span>«Automation, Research Technology, and Researchers’ Trajectories: Evidence from Computer Science and Electrical Engineering»</span>. <em>Organization Science</em> 31 (2): 330-54. <a href="https://doi.org/10.1287/orsc.2019.1308">https://doi.org/10.1287/orsc.2019.1308</a>.
+</div>
+<div id="ref-nature2006" class="csl-entry">
+Giles, Jim, y Meredith Wadman. 2006. <span>«Grants fall victim to NIH success»</span>. <em>Nature</em> 443 (7114): 894-94. <a href="https://doi.org/10.1038/443894a">https://doi.org/10.1038/443894a</a>.
+</div>
+<div id="ref-gross2019" class="csl-entry">
+Gross, Kevin, y Carl T. Bergstrom. 2019. <span>«Contest models highlight inherent inefficiencies of scientific funding competitions»</span>. <em>PLOS Biology</em> 17 (1): e3000065. <a href="https://doi.org/10.1371/journal.pbio.3000065">https://doi.org/10.1371/journal.pbio.3000065</a>.
+</div>
+<div id="ref-herbert2013" class="csl-entry">
+Herbert, Danielle L, Adrian G Barnett, Philip Clarke, y Nicholas Graves. 2013. <span>«On the time spent preparing grant proposals: an observational study of Australian researchers»</span>. <em>BMJ Open</em> 3 (5): e002800. <a href="https://doi.org/10.1136/bmjopen-2013-002800">https://doi.org/10.1136/bmjopen-2013-002800</a>.
+</div>
+<div id="ref-jeon2010" class="csl-entry">
+Jeon, Doh-Shin, y Jean-Charles Rochet. 2010. <span>«The Pricing of Academic Journals: A Two-Sided Market Perspective»</span>. <em>American Economic Journal: Microeconomics</em> 2 (2): 222-55. <a href="https://doi.org/10.1257/mic.2.2.222">https://doi.org/10.1257/mic.2.2.222</a>.
+</div>
+<div id="ref-lariviere2015" class="csl-entry">
+Larivière, Vincent, Stefanie Haustein, y Philippe Mongeon. 2015. <span>«The Oligopoly of Academic Publishers in the Digital Era»</span>. <em>PLOS ONE</em> 10 (6): e0127502. <a href="https://doi.org/10.1371/journal.pone.0127502">https://doi.org/10.1371/journal.pone.0127502</a>.
+</div>
+<div id="ref-muir2016" class="csl-entry">
+Muir, Paul, Shantao Li, Shaoke Lou, et&nbsp;al. 2016. <span>«The real cost of sequencing: scaling computation to keep pace with data generation»</span>. <em>Genome Biology</em> 17 (1). <a href="https://doi.org/10.1186/s13059-016-0917-0">https://doi.org/10.1186/s13059-016-0917-0</a>.
+</div>
+<div id="ref-owid2023" class="csl-entry">
+Our World in Data. 2023. <em>Cost of sequencing a full human genome</em>. Con datos del National Human Genome Research Institute. <a href="https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome">https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome</a>.
+</div>
+<div id="ref-relx2026" class="csl-entry">
+RELX. 2026. <em>2025 Results Presentation</em>. <a href="https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf">https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf</a>.
+</div>
+<div id="ref-stsci2025" class="csl-entry">
+Space Telescope Science Institute. 2025. <em>JWST Cycle 4 TAC Results</em>. STScI Newsletter 42(1). <a href="https://www.stsci.edu/contents/newsletters/2025-volume-42-issue-01/jwst-cycle-4-tac-results">https://www.stsci.edu/contents/newsletters/2025-volume-42-issue-01/jwst-cycle-4-tac-results</a>.
+</div>
+<div id="ref-uw2006" class="csl-entry">
+University of Washington. 2006. <em>Journal subscription costs continue to climb</em>. Con datos de la Association of Research Libraries. <a href="https://washington.edu/news/2006/05/18/journal-subscription-costs-continue-to-climb">https://washington.edu/news/2006/05/18/journal-subscription-costs-continue-to-climb</a>.
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>publicación científica</category>
+  <category>convocatorias</category>
+  <category>oferta y demanda</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/ciencia/politica-cientifica/01-mercados-raros-de-la-ciencia.html</guid>
+  <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 </channel>
 </rss>

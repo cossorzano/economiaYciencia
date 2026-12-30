@@ -1,5 +1,28 @@
 [
   {
+    "listing": "/ciencia/politica-cientifica/index.html",
+    "items": [
+      "/ciencia/politica-cientifica/01-mercados-raros-de-la-ciencia.html"
+    ]
+  },
+  {
+    "listing": "/ciencia/impacto-economico-ciencia/index.html",
+    "items": [
+      "/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos.html",
+      "/ciencia/impacto-economico-ciencia/04-quien-gana-con-un-descubrimiento.html",
+      "/ciencia/impacto-economico-ciencia/02-id-empresarial-ventaja-competitiva.html",
+      "/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html"
+    ]
+  },
+  {
+    "listing": "/economia/macroeconomia/index.html",
+    "items": []
+  },
+  {
+    "listing": "/economia/premios-nobel/index.html",
+    "items": []
+  },
+  {
     "listing": "/economia/microeconomia/index.html",
     "items": [
       "/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html",
@@ -17,25 +40,5 @@
       "/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html",
       "/economia/microeconomia/14-subastas-diseno-mecanismos.html"
     ]
-  },
-  {
-    "listing": "/ciencia/politica-cientifica/index.html",
-    "items": []
-  },
-  {
-    "listing": "/ciencia/impacto-economico-ciencia/index.html",
-    "items": [
-      "/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos.html",
-      "/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html",
-      "/ciencia/impacto-economico-ciencia/02-id-empresarial-ventaja-competitiva.html"
-    ]
-  },
-  {
-    "listing": "/economia/premios-nobel/index.html",
-    "items": []
-  },
-  {
-    "listing": "/economia/macroeconomia/index.html",
-    "items": []
   }
 ]

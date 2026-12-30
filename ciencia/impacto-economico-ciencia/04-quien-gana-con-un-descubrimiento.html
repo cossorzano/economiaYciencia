@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>¿Quién se queda con los beneficios de un descubrimiento? – Apuntes de Economía y Ciencia</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-302464d6b05a1f56a2e7e5a3c603ecd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-8873496c338a333869017affa732e5bf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-302464d6b05a1f56a2e7e5a3c603ecd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Apuntes de Economía y Ciencia</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Inicio</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-economía" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Economía</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-economía">    
+        <li>
+    <a class="dropdown-item" href="../../economia/index.html">
+ <span class="dropdown-text">Visión general</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../economia/microeconomia/index.html">
+ <span class="dropdown-text">Microeconomía</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../economia/macroeconomia/index.html">
+ <span class="dropdown-text">Macroeconomía</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../economia/premios-nobel/index.html">
+ <span class="dropdown-text">Premios Nobel de Economía</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ciencia" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Ciencia</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ciencia">    
+        <li>
+    <a class="dropdown-item" href="../../ciencia/index.html">
+ <span class="dropdown-text">Visión general</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../ciencia/politica-cientifica/index.html">
+ <span class="dropdown-text">Política científica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../ciencia/impacto-economico-ciencia/index.html">
+ <span class="dropdown-text">Impacto económico de la ciencia</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/cossorzano/economiaYciencia"> <i class="bi bi-github" role="img" aria-label="Repositorio en GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo oscuro" aria-label="Alternar modo oscuro"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item">¿Quién se queda con los beneficios de un descubrimiento?</li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Sección">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../ciencia/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ciencia</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Política científica</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../ciencia/politica-cientifica/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Política científica</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Impacto económico de la ciencia</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../ciencia/impacto-economico-ciencia/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Impacto económico de la ciencia</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#un-avance-que-abarata-la-producción" id="toc-un-avance-que-abarata-la-producción" class="nav-link active" data-scroll-target="#un-avance-que-abarata-la-producción">1. Un avance que abarata la producción</a>
+  <ul class="collapse">
+  <li><a href="#el-precio-baja-menos-que-el-coste" id="toc-el-precio-baja-menos-que-el-coste" class="nav-link" data-scroll-target="#el-precio-baja-menos-que-el-coste">El precio baja menos que el coste</a></li>
+  <li><a href="#cuánto-vale-el-avance-y-para-quién" id="toc-cuánto-vale-el-avance-y-para-quién" class="nav-link" data-scroll-target="#cuánto-vale-el-avance-y-para-quién">Cuánto vale el avance y para quién</a></li>
+  <li><a href="#la-cinta-de-correr" id="toc-la-cinta-de-correr" class="nav-link" data-scroll-target="#la-cinta-de-correr">La cinta de correr</a></li>
+  </ul></li>
+  <li><a href="#y-el-inventor" id="toc-y-el-inventor" class="nav-link" data-scroll-target="#y-el-inventor">2. ¿Y el inventor?</a>
+  <ul class="collapse">
+  <li><a href="#un-monopolio-con-fecha-de-caducidad" id="toc-un-monopolio-con-fecha-de-caducidad" class="nav-link" data-scroll-target="#un-monopolio-con-fecha-de-caducidad">Un monopolio con fecha de caducidad</a></li>
+  <li><a href="#qué-se-deduce-de-ahí" id="toc-qué-se-deduce-de-ahí" class="nav-link" data-scroll-target="#qué-se-deduce-de-ahí">Qué se deduce de ahí</a></li>
+  </ul></li>
+  <li><a href="#los-precios-deciden-qué-se-investiga" id="toc-los-precios-deciden-qué-se-investiga" class="nav-link" data-scroll-target="#los-precios-deciden-qué-se-investiga">3. Los precios deciden qué se investiga</a>
+  <ul class="collapse">
+  <li><a href="#cuánto-conviene-investigar-para-ahorrar" id="toc-cuánto-conviene-investigar-para-ahorrar" class="nav-link" data-scroll-target="#cuánto-conviene-investigar-para-ahorrar">Cuánto conviene investigar para ahorrar</a></li>
+  <li><a href="#la-evidencia" id="toc-la-evidencia" class="nav-link" data-scroll-target="#la-evidencia">La evidencia</a></li>
+  <li><a href="#dos-consecuencias" id="toc-dos-consecuencias" class="nav-link" data-scroll-target="#dos-consecuencias">Dos consecuencias</a></li>
+  </ul></li>
+  <li><a href="#cómo-sabemos-que-fue-la-causa" id="toc-cómo-sabemos-que-fue-la-causa" class="nav-link" data-scroll-target="#cómo-sabemos-que-fue-la-causa">4. ¿Cómo sabemos que fue la causa?</a>
+  <ul class="collapse">
+  <li><a href="#el-problema-dos-curvas-que-se-mueven-a-la-vez" id="toc-el-problema-dos-curvas-que-se-mueven-a-la-vez" class="nav-link" data-scroll-target="#el-problema-dos-curvas-que-se-mueven-a-la-vez">El problema: dos curvas que se mueven a la vez</a></li>
+  <li><a href="#la-solución-algo-que-mueva-solo-una-curva" id="toc-la-solución-algo-que-mueva-solo-una-curva" class="nav-link" data-scroll-target="#la-solución-algo-que-mueva-solo-una-curva">La solución: algo que mueva solo una curva</a></li>
+  <li><a href="#de-la-mantequilla-a-los-laboratorios" id="toc-de-la-mantequilla-a-los-laboratorios" class="nav-link" data-scroll-target="#de-la-mantequilla-a-los-laboratorios">De la mantequilla a los laboratorios</a></li>
+  </ul></li>
+  <li><a href="#qué-sabemos-y-qué-no" id="toc-qué-sabemos-y-qué-no" class="nav-link" data-scroll-target="#qué-sabemos-y-qué-no">5. Qué sabemos y qué no</a></li>
+  <li><a href="#en-síntesis" id="toc-en-síntesis" class="nav-link" data-scroll-target="#en-síntesis">En síntesis</a></li>
+  <li><a href="#referencias" id="toc-referencias" class="nav-link" data-scroll-target="#referencias">Referencias</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/cossorzano/economiaYciencia/edit/main/ciencia/impacto-economico-ciencia/04-quien-gana-con-un-descubrimiento.qmd" class="toc-action"><i class="bi bi-github"></i>Editar esta página</a></li><li><a href="https://github.com/cossorzano/economiaYciencia/issues/new" class="toc-action"><i class="bi empty"></i>Informar sobre problema</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">¿Quién se queda con los beneficios de un descubrimiento?</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">innovación</div>
+    <div class="quarto-category">oferta y demanda</div>
+    <div class="quarto-category">elasticidades</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Fecha de publicación</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">30 de diciembre de 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>En pocas palabras: qué puedes sacar de aquí
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Cuando algo se abarata gracias a la ciencia, casi siempre ganas como comprador.</strong> Entre compradores y vendedores, se lleva la mayor parte quien menos puede cambiar lo que hace cuando cambia el precio.</li>
+<li><strong>Innovar te da ventaja mientras los demás no te copien.</strong> Después el precio baja, y quien no se ha adaptado acaba peor que al principio.</li>
+<li><strong>El inventor suele quedarse con una parte pequeña.</strong> En los tratamientos contra el VIH fue en torno al 5&nbsp;% del valor creado <span class="citation" data-cites="philipson2006">(<a href="#ref-philipson2006" role="doc-biblioref">Philipson y Jena 2006</a>)</span>.</li>
+<li><strong>Los precios deciden qué se investiga.</strong> Si sube la gasolina, se inventan más coches eléctricos e híbridos <span class="citation" data-cites="aghion2016">(<a href="#ref-aghion2016" role="doc-biblioref">Aghion et&nbsp;al. 2016</a>)</span>.</li>
+<li><strong>Lo que no tiene mercado se investiga menos.</strong> Una enfermedad que solo afecta a gente pobre es un mal negocio, aunque sea una tragedia. Ahí hace falta otro tipo de financiación.</li>
+<li><strong>Que dos cosas vayan juntas no dice cuál causa la otra.</strong> Los mejores laboratorios reciben más dinero y publican más, pero eso no prueba que publiquen más por el dinero.</li>
+</ul>
+<p>El resto de la entrada explica de dónde salen estas ideas, con ejemplos, gráficos y estudios.</p>
+</div>
+</div>
+<p>La ciencia aplicada acaba moviendo curvas: abarata lo que ya se producía o crea productos que no existían. Aquí usamos las herramientas de <a href="../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html">Oferta, demanda y equilibrio</a> para tres preguntas: quién gana con un avance, cómo influyen los precios en lo que se investiga y cómo sabemos si algo ha sido de verdad la causa.</p>
+<p>Seguimos con el mismo mercado de ejemplo de aquella entrada, con números inventados: demanda <span class="math inline">\(Q_D = 120 - 4p\)</span>, oferta <span class="math inline">\(Q_S = 2p\)</span> y equilibrio en <span class="math inline">\(p^* = 20\)</span>, <span class="math inline">\(Q^* = 40\)</span>. Las afirmaciones empíricas llevan su referencia, con enlace en la lista final.</p>
+<section id="un-avance-que-abarata-la-producción" class="level2">
+<h2 class="anchored" data-anchor-id="un-avance-que-abarata-la-producción">1. Un avance que abarata la producción</h2>
+<section id="el-precio-baja-menos-que-el-coste" class="level3">
+<h3 class="anchored" data-anchor-id="el-precio-baja-menos-que-el-coste">El precio baja menos que el coste</h3>
+<p>Supón que un descubrimiento reduce en <span class="math inline">\(k\)</span> euros el coste de cada unidad. Para los vendedores, cobrar <span class="math inline">\(p\)</span> equivale ahora a cobrar <span class="math inline">\(p + k\)</span> antes. La oferta pasa a ser <span class="math inline">\(S(p+k)\)</span> y el equilibrio cumple:</p>
+<p><span class="math display">\[
+D(p) = S(p + k)
+\]</span></p>
+<p>Derivando respecto a <span class="math inline">\(k\)</span> y evaluando en <span class="math inline">\(k=0\)</span>:</p>
+<p><span id="eq-traslado"><span class="math display">\[
+\frac{dp}{dk} = -\,\frac{S_p}{S_p - D_p}
+= -\,\frac{\varepsilon_S}{\varepsilon_S + \lvert\varepsilon_D\rvert}
+\tag{1}\]</span></span></p>
+<p>Es la fórmula del reparto de un impuesto con el signo cambiado. Una mejora técnica funciona como una subvención que no paga nadie.</p>
+<p><strong>Ejemplo.</strong> Con <span class="math inline">\(\varepsilon_S = 1\)</span> y <span class="math inline">\(\lvert\varepsilon_D\rvert = 2\)</span>, se traslada al precio un tercio. Si <span class="math inline">\(k = 6\)</span>, la oferta es <span class="math inline">\(2(p+6)\)</span>, el precio baja de 20 a 18 y la cantidad sube de 40 a 48.</p>
+<div id="cell-fig-avance" class="cell" data-execution_count="1">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>Q <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">80</span>, <span class="dv">200</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">4.6</span>))</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>q <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">48</span>, <span class="dv">100</span>)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>ax.fill_between(q, <span class="dv">18</span>, np.minimum(<span class="dv">20</span>, <span class="dv">30</span> <span class="op">-</span> q <span class="op">/</span> <span class="dv">4</span>), color<span class="op">=</span><span class="st">"#2980b9"</span>, alpha<span class="op">=</span><span class="fl">0.25</span>)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, <span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, Q <span class="op">/</span> <span class="dv">2</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>ax.plot(Q[Q <span class="op">&gt;=</span> <span class="dv">12</span>], Q[Q <span class="op">&gt;=</span> <span class="dv">12</span>] <span class="op">/</span> <span class="dv">2</span> <span class="op">-</span> <span class="dv">6</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>ax.scatter([<span class="dv">40</span>, <span class="dv">48</span>], [<span class="dv">20</span>, <span class="dv">18</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E"</span>, (<span class="dv">40</span>, <span class="dv">20</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="dv">9</span>))</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E'"</span>, (<span class="dv">48</span>, <span class="dv">18</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="op">-</span><span class="dv">17</span>))</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"D"</span>, (<span class="dv">74</span>, <span class="fl">11.5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">3</span>, <span class="dv">5</span>))</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S"</span>, (<span class="dv">60</span>, <span class="dv">30</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">15</span>, <span class="dv">0</span>))</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S'"</span>, (<span class="dv">68</span>, <span class="dv">28</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">6</span>, <span class="op">-</span><span class="dv">10</span>))</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">""</span>, xy<span class="op">=</span>(<span class="dv">24</span>, <span class="fl">6.2</span>), xytext<span class="op">=</span>(<span class="dv">24</span>, <span class="fl">11.8</span>),</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>            arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">"-&gt;"</span>, color<span class="op">=</span><span class="st">"#666666"</span>))</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"k = 6"</span>, (<span class="dv">24</span>, <span class="dv">6</span>), ha<span class="op">=</span><span class="st">"center"</span>, textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">14</span>, <span class="op">-</span><span class="dv">14</span>), fontsize<span class="op">=</span><span class="dv">9</span>)</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Cantidad (Q)"</span>)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">"Precio (p)"</span>)</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>ax.set_xlim(<span class="dv">0</span>, <span class="dv">80</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>ax.set_ylim(<span class="dv">0</span>, <span class="dv">34</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-avance" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-avance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="04-quien-gana-con-un-descubrimiento_files/figure-html/fig-avance-output-1.png" width="567" height="432" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-avance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Un avance que ahorra 6 euros por unidad desplaza la oferta hacia abajo en 6. El precio baja solo 2. El área azul es lo que ganan los compradores: 88
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="cuánto-vale-el-avance-y-para-quién" class="level3">
+<h3 class="anchored" data-anchor-id="cuánto-vale-el-avance-y-para-quién">Cuánto vale el avance y para quién</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Antes</th>
+<th style="text-align: right;">Después</th>
+<th style="text-align: right;">Ganancia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Excedente de los compradores</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">288</td>
+<td style="text-align: right;">88</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Excedente de los vendedores</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">576</td>
+<td style="text-align: right;">176</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"><strong>600</strong></td>
+<td style="text-align: right;"><strong>864</strong></td>
+<td style="text-align: right;"><strong>264</strong></td>
+</tr>
+</tbody>
+</table>
+<p>La ganancia total tiene dos partes. Se ahorran <span class="math inline">\(k\)</span> euros en las 40 unidades que ya se producían, 240, y se añaden 8 unidades que antes no compensaba producir, <span class="math inline">\(\tfrac12\cdot 6\cdot 8 = 24\)</span>. En general, con curvas lineales:</p>
+<p><span class="math display">\[
+\Delta W = k\,Q^* + \tfrac12\,k\,\Delta Q
+\]</span></p>
+<p><span class="citation" data-cites="griliches1958">Griliches (<a href="#ref-griliches1958" role="doc-biblioref">1958</a>)</span> siguió esta lógica para calcular el rendimiento social de la investigación sobre el <strong>maíz híbrido</strong>, uno de los primeros intentos de medir en dinero lo que vale la ciencia. Comparó el excedente que generaba con lo que había costado investigarlo. El rendimiento resultó muy alto, aunque cómo expresarlo en un porcentaje anual se sigue discutiendo <span class="citation" data-cites="rao2020">(<a href="#ref-rao2020" role="doc-biblioref">Rao et&nbsp;al. 2020</a>)</span>.</p>
+<p>La <a href="#eq-traslado" class="quarto-xref">Ecuación&nbsp;1</a> indica quién gana más:</p>
+<ul>
+<li><strong>Demanda inelástica</strong>, como la de alimentos básicos: gana sobre todo el comprador, porque el precio baja mucho.</li>
+<li><strong>Demanda muy elástica</strong>, como la de un país pequeño que exporta a precio mundial: el precio apenas cambia y gana sobre todo el productor.</li>
+</ul>
+</section>
+<section id="la-cinta-de-correr" class="level3">
+<h3 class="anchored" data-anchor-id="la-cinta-de-correr">La cinta de correr</h3>
+<p>¿Y si la mejora solo la adopta una parte? En nuestro mercado hay 20 empresas iguales, cada una con un beneficio de <span class="math inline">\(p^2/20\)</span>, o <span class="math inline">\((p+6)^2/20\)</span> si adopta el avance:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Situación de la empresa</th>
+<th style="text-align: right;">Precio</th>
+<th style="text-align: right;">Beneficio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Antes del avance</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">20,0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Es la primera en adoptarlo</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">33,8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Lo han adoptado todas</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">28,8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lo han adoptado casi todas, pero ella no</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">16,2</td>
+</tr>
+</tbody>
+</table>
+<p>La primera gana mucho. Cuando la siguen las demás, el precio baja y parte de la ganancia pasa a los compradores. Quien no se adapta acaba <strong>peor que al principio</strong>, sin haber hecho nada mal. Los economistas agrarios lo llaman la <em>cinta de correr tecnológica</em>: hay que moverse para no quedarse atrás.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>¿Pueden salir perdiendo todos los productores?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Sí. Aquí el ahorro es igual en todas las unidades. Si, en cambio, los costes se reducen en una misma <em>proporción</em>, la oferta sigue pasando por el origen y el excedente de los productores es siempre la mitad del ingreso, <span class="math inline">\(\tfrac12 p\,Q\)</span>. Entonces ganan o pierden según cambie el ingreso total.</p>
+<p>Como vimos en <a href="../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html#elasticidad-e-ingresos">elasticidad e ingresos</a>, con demanda inelástica una bajada de precio <strong>reduce</strong> el ingreso. Un avance que mejora las cosechas de todos puede dejar peor a los agricultores en conjunto, aunque la sociedad gane.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="y-el-inventor" class="level2">
+<h2 class="anchored" data-anchor-id="y-el-inventor">2. ¿Y el inventor?</h2>
+<section id="un-monopolio-con-fecha-de-caducidad" class="level3">
+<h3 class="anchored" data-anchor-id="un-monopolio-con-fecha-de-caducidad">Un monopolio con fecha de caducidad</h3>
+<p>Hasta ahora la mejora era gratuita para quien la usara. Supón que su inventor la patenta y cobra por cada unidad una licencia de casi 6 euros, justo lo que ahorra. A las empresas les da igual pagarla o seguir como antes, así que el precio y la cantidad no cambian. El inventor ingresa <span class="math inline">\(6\cdot 40 = 240\)</span> cada año, y los demás, nada.</p>
+<p>Cuando la patente expira o alguien la imita, el avance se difunde. Los 264 euros anuales pasan a compradores y productores. Con una tasa de descuento <span class="math inline">\(r\)</span> y una protección de <span class="math inline">\(T\)</span> años, la parte del inventor es:</p>
+<p><span id="eq-parte"><span class="math display">\[
+\phi(T) = \frac{240\,(1 - e^{-rT})}{240\,(1 - e^{-rT}) + 264\,e^{-rT}}
+\tag{2}\]</span></span></p>
+<div id="cell-fig-parte" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>T <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">25</span>, <span class="dv">200</span>)</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> parte(T, r<span class="op">=</span><span class="fl">0.05</span>):</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>    d <span class="op">=</span> np.exp(<span class="op">-</span>r <span class="op">*</span> T)</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">100</span> <span class="op">*</span> <span class="dv">240</span> <span class="op">*</span> (<span class="dv">1</span> <span class="op">-</span> d) <span class="op">/</span> (<span class="dv">240</span> <span class="op">*</span> (<span class="dv">1</span> <span class="op">-</span> d) <span class="op">+</span> <span class="dv">264</span> <span class="op">*</span> d)</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.7</span>))</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>ax.plot(T, parte(T), color<span class="op">=</span><span class="st">"#257de0"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> t <span class="kw">in</span> (<span class="dv">2</span>, <span class="dv">10</span>, <span class="dv">20</span>):</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>    ax.scatter([t], [parte(t)], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>, s<span class="op">=</span><span class="dv">28</span>)</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>    ax.annotate(<span class="ss">f"</span><span class="sc">{</span>t<span class="sc">}</span><span class="ss"> años: </span><span class="sc">{</span>parte(t)<span class="sc">:.0f}</span><span class="ss"> %"</span>, (t, parte(t)),</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>                textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">9</span>, <span class="op">-</span><span class="dv">10</span>), fontsize<span class="op">=</span><span class="fl">9.5</span>)</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>ax.set_xlim(<span class="dv">0</span>, <span class="dv">25</span>)</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>ax.set_ylim(<span class="dv">0</span>, <span class="dv">80</span>)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Años de protección efectiva (T)"</span>)</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">"</span><span class="sc">% d</span><span class="st">el valor para el inventor"</span>)</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> s <span class="kw">in</span> (<span class="st">"top"</span>, <span class="st">"right"</span>):</span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>    ax.spines[s].set_visible(<span class="va">False</span>)</span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-parte" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-parte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="04-quien-gana-con-un-descubrimiento_files/figure-html/fig-parte-output-1.png" width="562" height="346" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-parte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2: Ejemplo ilustrativo: porcentaje del valor de un avance que se queda el inventor, según los años que tarda en poder usarlo cualquiera. Tasa de descuento del 5 %
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Si lo imitan a los dos años, se queda con el 9&nbsp;%. Con diez años de protección efectiva, con el 37&nbsp;%.</p>
+<p>Las estimaciones reales son más bien bajas:</p>
+<ul>
+<li><span class="citation" data-cites="nordhaus2004">Nordhaus (<a href="#ref-nordhaus2004" role="doc-biblioref">2004</a>)</span> calcula que los innovadores retienen en torno al <strong>2,2&nbsp;%</strong> del beneficio social de sus innovaciones.</li>
+<li><span class="citation" data-cites="philipson2006">Philipson y Jena (<a href="#ref-philipson2006" role="doc-biblioref">2006</a>)</span> estiman que los creadores de los tratamientos contra el VIH desde finales de los años ochenta se quedaron con el <strong>5&nbsp;%</strong> del valor generado, pese a sus precios altos.</li>
+</ul>
+</section>
+<section id="qué-se-deduce-de-ahí" class="level3">
+<h3 class="anchored" data-anchor-id="qué-se-deduce-de-ahí">Qué se deduce de ahí</h3>
+<p>Hay una tensión que ningún sistema elimina:</p>
+<ul>
+<li><strong>Antes de inventar</strong>, conviene que la parte del inventor sea grande, para que merezca la pena investigar.</li>
+<li><strong>Después de inventar</strong>, conviene que sea pequeña, para que el avance lo use todo el mundo.</li>
+</ul>
+<p>Si el producto es nuevo, hay además una pérdida. Supón que la demanda del ejemplo es la de un medicamento que cuesta 6 euros producir. A precio de coste se venderían 96 unidades. El monopolista cobra 18 y vende 48:</p>
+<ul>
+<li>él gana <span class="math inline">\(12\cdot 48 = 576\)</span>;</li>
+<li>los compradores ganan <span class="math inline">\(\tfrac12\cdot 12\cdot 48 = 288\)</span>;</li>
+<li>se pierden <span class="math inline">\(\tfrac12\cdot 12\cdot 48 = 288\)</span>, el valor para quienes habrían pagado más de lo que cuesta, pero menos de 18.</li>
+</ul>
+<p>Por eso, la parte de la investigación que difícilmente se puede patentar y vender necesita otra financiación. Es el argumento de la <a href="../../ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html">primera entrada de la serie</a>, visto desde el reparto.</p>
+</section>
+</section>
+<section id="los-precios-deciden-qué-se-investiga" class="level2">
+<h2 class="anchored" data-anchor-id="los-precios-deciden-qué-se-investiga">3. Los precios deciden qué se investiga</h2>
+<p>Hasta aquí la ciencia movía los precios. También ocurre lo contrario.</p>
+<section id="cuánto-conviene-investigar-para-ahorrar" class="level3">
+<h3 class="anchored" data-anchor-id="cuánto-conviene-investigar-para-ahorrar">Cuánto conviene investigar para ahorrar</h3>
+<p>Una empresa que produce <span class="math inline">\(Q\)</span> unidades puede gastar <span class="math inline">\(R\)</span> en investigar cómo ahorrar <span class="math inline">\(k(R)\)</span> euros en cada una, con <span class="math inline">\(k' &gt; 0\)</span> y <span class="math inline">\(k'' &lt; 0\)</span>. Maximiza <span class="math inline">\(Q\,k(R) - R\)</span>:</p>
+<p><span id="eq-dirigida"><span class="math display">\[
+Q\,k'(R) = 1 \;\Longrightarrow\; \frac{dR}{dQ} = -\frac{k'(R)}{Q\,k''(R)} &gt; 0
+\tag{3}\]</span></span></p>
+<p><strong>Cuanto más grande es el mercado, más compensa investigar</strong>, porque el mismo ahorro se aplica a más unidades. Si <span class="math inline">\(k(R) = A R^{\alpha}\)</span>, con <span class="math inline">\(0&lt;\alpha&lt;1\)</span>, la elasticidad de la investigación respecto al tamaño del mercado es <span class="math inline">\(1/(1-\alpha)\)</span>, mayor que 1.</p>
+<p>Con los factores de producción pasa igual. Si la empresa consume <span class="math inline">\(E\)</span> unidades de energía a un precio <span class="math inline">\(p_E\)</span> y la investigación ahorra una fracción <span class="math inline">\(h(R)\)</span>, la condición es <span class="math inline">\(p_E\,E\,h'(R) = 1\)</span>. <strong>Si la energía se encarece, se investiga más en ahorrarla.</strong> Los economistas lo llaman <em>innovación inducida</em> o <em>cambio técnico dirigido</em>.</p>
+</section>
+<section id="la-evidencia" class="level3">
+<h3 class="anchored" data-anchor-id="la-evidencia">La evidencia</h3>
+<p><strong>Energía y materias primas</strong></p>
+<ul>
+<li><span class="citation" data-cites="popp2002">Popp (<a href="#ref-popp2002" role="doc-biblioref">2002</a>)</span> usa patentes de Estados Unidos entre 1970 y 1994. Los precios de la energía tienen un efecto positivo y fuerte sobre las innovaciones que la ahorran. También importa el conocimiento acumulado: sin base científica, el precio no basta.</li>
+<li><span class="citation" data-cites="aghion2016">Aghion et&nbsp;al. (<a href="#ref-aghion2016" role="doc-biblioref">2016</a>)</span> estudian la industria del automóvil en 80 países. Con combustibles más caros, las empresas patentan relativamente más en coches eléctricos e híbridos. Pesa además la inercia: quien siempre ha innovado en motores de combustión tiende a seguir haciéndolo.</li>
+<li><span class="citation" data-cites="hanlon2015">Hanlon (<a href="#ref-hanlon2015" role="doc-biblioref">2015</a>)</span> aprovecha la guerra civil de Estados Unidos, que dejó a la industria textil británica sin algodón americano. Tuvo que usar algodón indio, de peor calidad, y se inventaron máquinas para aprovecharlo.</li>
+</ul>
+<p><strong>Medicamentos</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 42%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Estudio</th>
+<th style="text-align: left;">Qué cambia</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="citation" data-cites="acemoglu2003">Acemoglu y Linn (<a href="#ref-acemoglu2003" role="doc-biblioref">2003</a>)</span></td>
+<td style="text-align: left;">Mercado potencial, por la demografía</td>
+<td style="text-align: left;">Un 1&nbsp;% más de mercado aumenta entre un 4&nbsp;% y un 6&nbsp;% los medicamentos nuevos</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="citation" data-cites="dubois2015">Dubois et&nbsp;al. (<a href="#ref-dubois2015" role="doc-biblioref">2015</a>)</span></td>
+<td style="text-align: left;">Gasto esperado en cada enfermedad</td>
+<td style="text-align: left;">Un 1&nbsp;% más de mercado aumenta un 0,25&nbsp;% los principios activos nuevos</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="citation" data-cites="finkelstein2004">Finkelstein (<a href="#ref-finkelstein2004" role="doc-biblioref">2004</a>)</span></td>
+<td style="text-align: left;">Políticas que fomentan la vacunación</td>
+<td style="text-align: left;">Los ensayos clínicos de vacunas nuevas se multiplican por 2,5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="citation" data-cites="blumekohout2013b">Blume-Kohout y Sood (<a href="#ref-blumekohout2013b" role="doc-biblioref">2013</a>)</span></td>
+<td style="text-align: left;">Cobertura pública de fármacos para mayores</td>
+<td style="text-align: left;">Aumenta la I+D en los tratamientos que más usan</td>
+</tr>
+</tbody>
+</table>
+<p>Todos coinciden en el signo, pero el tamaño varía muchísimo. Parte de la diferencia está en qué se cuenta: el primero incluye genéricos, que apenas requieren investigación, y el segundo solo principios activos nuevos.</p>
+</section>
+<section id="dos-consecuencias" class="level3">
+<h3 class="anchored" data-anchor-id="dos-consecuencias">Dos consecuencias</h3>
+<p><strong>El mercado escucha a quien puede pagar.</strong> En la <a href="#eq-dirigida" class="quarto-xref">Ecuación&nbsp;3</a>, el tamaño del mercado se mide en dinero, no en necesidad. Una enfermedad frecuente en países pobres puede tener una demanda minúscula en términos económicos. No es que los laboratorios se equivoquen: responden al precio que ven. Para corregirlo hay que financiar directamente la investigación o <strong>crear la demanda</strong>, por ejemplo comprometiéndose a comprar la vacuna si se inventa.</p>
+<p><strong>Una política de precios es también política científica.</strong> Un impuesto a las emisiones reduce el consumo hoy y, además, orienta la investigación hacia alternativas. Al revés, abaratar la energía con subvenciones desincentiva inventar cómo ahorrarla.</p>
+<p>Las dos direcciones forman un círculo:</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">flowchart TB
+    A["Algo escasea o crece un mercado"] --&gt;|sube el valor de resolverlo| B["Más investigación en ello"]
+    C["Conocimiento acumulado"] --&gt;|la hace posible| B
+    B --&gt; D["Avance"]
+    D --&gt;|desplaza oferta o demanda| E["Bajan los precios"]
+    D --&gt; C
+    E --&gt;|cambia lo que interesa resolver| A
+</pre>
+</div>
+<p></p><figcaption> La ciencia mueve los precios y los precios orientan la ciencia</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="cómo-sabemos-que-fue-la-causa" class="level2">
+<h2 class="anchored" data-anchor-id="cómo-sabemos-que-fue-la-causa">4. ¿Cómo sabemos que fue la causa?</h2>
+<p>Todo lo anterior depende de medir bien las curvas. No es fácil.</p>
+<section id="el-problema-dos-curvas-que-se-mueven-a-la-vez" class="level3">
+<h3 class="anchored" data-anchor-id="el-problema-dos-curvas-que-se-mueven-a-la-vez">El problema: dos curvas que se mueven a la vez</h3>
+<p>Observamos precios y cantidades de equilibrio, pero cada punto puede venir de un cambio en la demanda, en la oferta o en ambas. Si la demanda es <span class="math inline">\(Q = 120 - 4p + u\)</span>, donde <span class="math inline">\(u\)</span> recoge todo lo que la desplaza, una regresión de la cantidad sobre el precio no estima <span class="math inline">\(-4\)</span>, sino:</p>
+<p><span class="math display">\[
+\hat\beta \;\to\; -4 + \frac{\operatorname{Cov}(p, u)}{\operatorname{Var}(p)}
+\]</span></p>
+<p>El segundo término es el <strong>sesgo</strong>. Cuando la demanda sube, también sube el precio, así que es positivo, y la demanda parece menos sensible de lo que es.</p>
+</section>
+<section id="la-solución-algo-que-mueva-solo-una-curva" class="level3">
+<h3 class="anchored" data-anchor-id="la-solución-algo-que-mueva-solo-una-curva">La solución: algo que mueva solo una curva</h3>
+<p>Supón que hay buenas y malas cosechas, <span class="math inline">\(z\)</span>. El tiempo cambia la oferta, pero no las ganas de comprar. Si la cantidad varía con el tiempo que ha hecho, solo puede ser a través del precio:</p>
+<p><span id="eq-vi"><span class="math display">\[
+\beta_{VI} = \frac{\operatorname{Cov}(z, Q)}{\operatorname{Cov}(z, p)}
+= \frac{\bar Q_{\text{buena}} - \bar Q_{\text{mala}}}{\bar p_{\text{buena}} - \bar p_{\text{mala}}}
+\tag{4}\]</span></span></p>
+<p>La segunda igualdad vale cuando <span class="math inline">\(z\)</span> solo toma dos valores. A <span class="math inline">\(z\)</span> se le llama <strong>variable instrumental</strong>.</p>
+<div id="cell-fig-vi" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>rng <span class="op">=</span> np.random.default_rng(<span class="dv">3</span>)</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="dv">1000</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>z <span class="op">=</span> np.repeat([<span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>], n <span class="op">//</span> <span class="dv">2</span>)                 <span class="co"># cosecha buena o mala</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>u <span class="op">=</span> rng.normal(<span class="dv">0</span>, <span class="dv">15</span>, n)                       <span class="co"># lo que mueve la demanda</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>s <span class="op">=</span> <span class="dv">12</span> <span class="op">*</span> z <span class="op">+</span> rng.normal(<span class="dv">0</span>, <span class="dv">4</span>, n)               <span class="co"># lo que mueve la oferta</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>p <span class="op">=</span> (<span class="dv">120</span> <span class="op">+</span> u <span class="op">-</span> s) <span class="op">/</span> <span class="dv">6</span>                          <span class="co"># equilibrio de D = 120-4p+u, S = 2p+s</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>Q <span class="op">=</span> <span class="dv">2</span> <span class="op">*</span> p <span class="op">+</span> s</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>b_mco <span class="op">=</span> np.cov(p, Q)[<span class="dv">0</span>, <span class="dv">1</span>] <span class="op">/</span> np.var(p, ddof<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>pm <span class="op">=</span> [p[z <span class="op">==</span> k].mean() <span class="cf">for</span> k <span class="kw">in</span> (<span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>)]</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>Qm <span class="op">=</span> [Q[z <span class="op">==</span> k].mean() <span class="cf">for</span> k <span class="kw">in</span> (<span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>)]</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>b_vi <span class="op">=</span> (Qm[<span class="dv">0</span>] <span class="op">-</span> Qm[<span class="dv">1</span>]) <span class="op">/</span> (pm[<span class="dv">0</span>] <span class="op">-</span> pm[<span class="dv">1</span>])</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>rej <span class="op">=</span> np.array([<span class="dv">11</span>, <span class="dv">29</span>])</span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>fig, (a, b) <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.9</span>), sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>a.scatter(p, Q, s<span class="op">=</span><span class="dv">6</span>, color<span class="op">=</span><span class="st">"#9a9a9a"</span>, linewidth<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>a.plot(rej, Q.mean() <span class="op">+</span> b_mco <span class="op">*</span> (rej <span class="op">-</span> p.mean()), color<span class="op">=</span><span class="st">"#191919"</span>, linewidth<span class="op">=</span><span class="dv">2</span>,</span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>       label<span class="op">=</span><span class="ss">f"Ajuste directo: </span><span class="sc">{</span>b_mco<span class="sc">:.1f}</span><span class="ss">"</span>.replace(<span class="st">"."</span>, <span class="st">","</span>).replace(<span class="st">"-"</span>, <span class="st">"−"</span>))</span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> k, c, t <span class="kw">in</span> ((<span class="dv">1</span>, <span class="st">"#257de0"</span>, <span class="st">"Buena cosecha"</span>), (<span class="op">-</span><span class="dv">1</span>, <span class="st">"#f47230"</span>, <span class="st">"Mala cosecha"</span>)):</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>    b.scatter(p[z <span class="op">==</span> k], Q[z <span class="op">==</span> k], s<span class="op">=</span><span class="dv">6</span>, color<span class="op">=</span>c, linewidth<span class="op">=</span><span class="dv">0</span>, label<span class="op">=</span>t)</span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>b.plot(rej, Qm[<span class="dv">0</span>] <span class="op">+</span> b_vi <span class="op">*</span> (rej <span class="op">-</span> pm[<span class="dv">0</span>]), color<span class="op">=</span><span class="st">"#191919"</span>, linewidth<span class="op">=</span><span class="dv">2</span>,</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>       label<span class="op">=</span><span class="ss">f"Con instrumento: </span><span class="sc">{</span>b_vi<span class="sc">:.1f}</span><span class="ss">"</span>.replace(<span class="st">"."</span>, <span class="st">","</span>).replace(<span class="st">"-"</span>, <span class="st">"−"</span>))</span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>b.scatter(pm, Qm, color<span class="op">=</span><span class="st">"black"</span>, s<span class="op">=</span><span class="dv">60</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax <span class="kw">in</span> (a, b):</span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>    ax.plot(rej, <span class="dv">120</span> <span class="op">-</span> <span class="dv">4</span> <span class="op">*</span> rej, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="fl">1.5</span>, linestyle<span class="op">=</span><span class="st">"--"</span>,</span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>            label<span class="op">=</span><span class="st">"Demanda real: −4"</span>)</span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">"Precio (p)"</span>)</span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(<span class="dv">11</span>, <span class="dv">29</span>)</span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(<span class="dv">5</span>, <span class="dv">95</span>)</span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    ax.legend(fontsize<span class="op">=</span><span class="fl">7.5</span>, frameon<span class="op">=</span><span class="va">False</span>, loc<span class="op">=</span><span class="st">"upper right"</span>)</span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>a.set_ylabel(<span class="st">"Cantidad (Q)"</span>)</span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-vi" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-vi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="04-quien-gana-con-un-descubrimiento_files/figure-html/fig-vi-output-1.png" width="567" height="364" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-vi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: Simulación ilustrativa con 1000 mercados. Izquierda: la recta que mejor se ajusta a los datos no es la demanda. Derecha: la recta que une las medias de las buenas y las malas cosechas sí se le parece
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>(Aquí el precio está en el eje horizontal, porque es la variable que explica.)</p>
+<p>El método no nació en la estadística, sino en este mismo problema. Philip Wright lo propuso en 1928, en el apéndice de un libro sobre los aranceles a los aceites, para estimar la oferta y la demanda de mantequilla y linaza. Se llegó a sospechar que el autor era su hijo Sewall, genetista. <span class="citation" data-cites="stock2003">Stock y Trebbi (<a href="#ref-stock2003" role="doc-biblioref">2003</a>)</span> compararon el estilo de ambos para averiguarlo, y el resultado apunta al padre.</p>
+</section>
+<section id="de-la-mantequilla-a-los-laboratorios" class="level3">
+<h3 class="anchored" data-anchor-id="de-la-mantequilla-a-los-laboratorios">De la mantequilla a los laboratorios</h3>
+<p>Hoy se usa para saber si financiar ciencia <strong>causa</strong> más ciencia. El problema es el mismo. Si <span class="math inline">\(F\)</span> es la financiación de un laboratorio, <span class="math inline">\(y\)</span> sus resultados y <span class="math inline">\(a\)</span> su talento, que no se observa:</p>
+<p><span class="math display">\[
+y = \beta F + a, \qquad
+\hat\beta \;\to\; \beta + \frac{\operatorname{Cov}(F, a)}{\operatorname{Var}(F)}
+\]</span></p>
+<p>Como el dinero va a los mejores, la comparación simple exagera su efecto. Hace falta algo que cambie la financiación sin tener que ver con el talento:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 39%">
+<col style="width: 39%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Estudio</th>
+<th style="text-align: left;">Qué hace de «cosecha»</th>
+<th style="text-align: left;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="citation" data-cites="jacob2011">Jacob y Lefgren (<a href="#ref-jacob2011" role="doc-biblioref">2011</a>)</span></td>
+<td style="text-align: left;">Quedar justo por encima o por debajo del corte de una ayuda</td>
+<td style="text-align: left;">Un 7&nbsp;% más de publicaciones en cinco años</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="citation" data-cites="azoulay2019">Azoulay et&nbsp;al. (<a href="#ref-azoulay2019" role="doc-biblioref">2019</a>)</span></td>
+<td style="text-align: left;">Diferencias casi fortuitas de financiación entre áreas de investigación</td>
+<td style="text-align: left;">2,3 patentes más por cada diez millones de dólares</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="citation" data-cites="moretti2025">Moretti et&nbsp;al. (<a href="#ref-moretti2025" role="doc-biblioref">2025</a>)</span></td>
+<td style="text-align: left;">Cambios en el gasto en defensa, ajenos a cada industria</td>
+<td style="text-align: left;">Un 10&nbsp;% más de I+D pública genera un 5–6&nbsp;% más de privada</td>
+</tr>
+</tbody>
+</table>
+<p>Los tres se explican con más detalle en la <a href="../../ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html#efecto-sobre-la-propia-investigación">primera entrada</a>.</p>
+<p><strong>Ningún instrumento es perfecto.</strong> Siempre hay que preguntarse si influye en el resultado por otra vía. Además, solo mide el efecto en los casos que ese factor hace cambiar. El corte de una convocatoria informa sobre los proyectos dudosos, no sobre los mejores.</p>
+</section>
+</section>
+<section id="qué-sabemos-y-qué-no" class="level2">
+<h2 class="anchored" data-anchor-id="qué-sabemos-y-qué-no">5. Qué sabemos y qué no</h2>
+<p>Lectura personal de la solidez de los trabajos citados:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Idea</th>
+<th style="text-align: left;">Solidez de la evidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Los compradores ganan cuando la ciencia abarata la producción</td>
+<td style="text-align: left;"><strong>Alta</strong>; se deduce de curvas con pendientes normales si hay competencia</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">El innovador retiene una parte pequeña</td>
+<td style="text-align: left;"><strong>Media-alta</strong> en la dirección; las cifras dependen de supuestos fuertes <span class="citation" data-cites="nordhaus2004 philipson2006">(<a href="#ref-nordhaus2004" role="doc-biblioref">Nordhaus 2004</a>; <a href="#ref-philipson2006" role="doc-biblioref">Philipson y Jena 2006</a>)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Los precios orientan la investigación</td>
+<td style="text-align: left;"><strong>Alta</strong>; coinciden épocas, sectores y métodos distintos</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cuánto responde la innovación al tamaño del mercado</td>
+<td style="text-align: left;"><strong>Baja</strong>; las estimaciones van de 0,25 a más de 4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">La financiación pública causa más investigación</td>
+<td style="text-align: left;"><strong>Media-alta</strong>; el tamaño depende mucho del caso</td>
+</tr>
+</tbody>
+</table>
+<p>El modelo tiene además tres límites. Supone competencia, y con poder de mercado el precio puede bajar menos. No cuenta los daños a terceros, y algunas innovaciones los tienen. Y suma euros sin mirar de quién son: quien pierde su empleo por una máquina no se consuela con que el total aumente.</p>
+</section>
+<section id="en-síntesis" class="level2">
+<h2 class="anchored" data-anchor-id="en-síntesis">En síntesis</h2>
+<ul>
+<li>Un avance que abarata la producción actúa como una subvención que no paga nadie. Las elasticidades deciden si gana más el comprador o el vendedor.</li>
+<li>El primero en adoptarlo gana mucho; cuando lo adoptan todos, parte de la ganancia pasa a los compradores, y quien no se adapta pierde.</li>
+<li>El inventor se queda con más cuanto más tarden en imitarlo. En la práctica suele ser una parte pequeña.</li>
+<li>La investigación sigue al dinero: mercados grandes y factores caros atraen más innovación. Lo que no tiene demanda solvente necesita otra financiación.</li>
+<li>Para distinguir causa y coincidencia hace falta algo que mueva una sola curva. La idea nació para la mantequilla y hoy sirve para evaluar la política científica.</li>
+</ul>
+</section>
+<section id="referencias" class="level2">
+<h2 class="anchored" data-anchor-id="referencias">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-acemoglu2003" class="csl-entry" role="listitem">
+Acemoglu, Daron, y Joshua Linn. 2003. <em>Market Size in Innovation: Theory and Evidence From the Pharmaceutical Industry</em>. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w10038">https://doi.org/10.3386/w10038</a>.
+</div>
+<div id="ref-aghion2016" class="csl-entry" role="listitem">
+Aghion, Philippe, Antoine Dechezleprêtre, David Hémous, Ralf Martin, y John Van Reenen. 2016. <span>«Carbon Taxes, Path Dependency, and Directed Technical Change: Evidence from the Auto Industry»</span>. <em>Journal of Political Economy</em> 124 (1): 1-51. <a href="https://doi.org/10.1086/684581">https://doi.org/10.1086/684581</a>.
+</div>
+<div id="ref-azoulay2019" class="csl-entry" role="listitem">
+Azoulay, Pierre, Joshua S Graff Zivin, Danielle Li, y Bhaven N Sampat. 2019. <span>«Public R&amp;D Investments and Private-sector Patenting: Evidence from NIH Funding Rules»</span>. <em>The Review of Economic Studies</em> 86 (1): 117-52. <a href="https://doi.org/10.1093/restud/rdy034">https://doi.org/10.1093/restud/rdy034</a>.
+</div>
+<div id="ref-blumekohout2013b" class="csl-entry" role="listitem">
+Blume-Kohout, Margaret E., y Neeraj Sood. 2013. <span>«Market size and innovation: Effects of Medicare Part D on pharmaceutical research and development»</span>. <em>Journal of Public Economics</em> 97 (enero): 327-36. <a href="https://doi.org/10.1016/j.jpubeco.2012.10.003">https://doi.org/10.1016/j.jpubeco.2012.10.003</a>.
+</div>
+<div id="ref-dubois2015" class="csl-entry" role="listitem">
+Dubois, Pierre, Olivier de Mouzon, Fiona Scott‐Morton, y Paul Seabright. 2015. <span>«Market size and pharmaceutical innovation»</span>. <em>The RAND Journal of Economics</em> 46 (4): 844-71. <a href="https://doi.org/10.1111/1756-2171.12113">https://doi.org/10.1111/1756-2171.12113</a>.
+</div>
+<div id="ref-finkelstein2004" class="csl-entry" role="listitem">
+Finkelstein, A. 2004. <span>«Static and Dynamic Effects of Health Policy: Evidence from the Vaccine Industry»</span>. <em>The Quarterly Journal of Economics</em> 119 (2): 527-64. <a href="https://doi.org/10.1162/0033553041382166">https://doi.org/10.1162/0033553041382166</a>.
+</div>
+<div id="ref-griliches1958" class="csl-entry" role="listitem">
+Griliches, Zvi. 1958. <span>«Research Costs and Social Returns: Hybrid Corn and Related Innovations»</span>. <em>Journal of Political Economy</em> 66 (5): 419-31. <a href="https://doi.org/10.1086/258077">https://doi.org/10.1086/258077</a>.
+</div>
+<div id="ref-hanlon2015" class="csl-entry" role="listitem">
+Hanlon, W. Walker. 2015. <span>«Necessity Is the Mother of Invention: Input Supplies and Directed Technical Change»</span>. <em>Econometrica</em> 83 (1): 67-100. <a href="https://doi.org/10.3982/ecta10811">https://doi.org/10.3982/ecta10811</a>.
+</div>
+<div id="ref-jacob2011" class="csl-entry" role="listitem">
+Jacob, Brian A., y Lars Lefgren. 2011. <span>«The impact of research grant funding on scientific productivity»</span>. <em>Journal of Public Economics</em> 95 (9-10): 1168-77. <a href="https://doi.org/10.1016/j.jpubeco.2011.05.005">https://doi.org/10.1016/j.jpubeco.2011.05.005</a>.
+</div>
+<div id="ref-moretti2025" class="csl-entry" role="listitem">
+Moretti, Enrico, Claudia Steinwender, y John Van Reenen. 2025. <span>«The Intellectual Spoils of War? Defense R&amp;D, Productivity, and International Spillovers»</span>. <em>Review of Economics and Statistics</em> 107 (1): 14-27. <a href="https://doi.org/10.1162/rest_a_01293">https://doi.org/10.1162/rest_a_01293</a>.
+</div>
+<div id="ref-nordhaus2004" class="csl-entry" role="listitem">
+Nordhaus, William. 2004. <em>Schumpeterian Profits in the American Economy: Theory and Measurement</em>. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w10433">https://doi.org/10.3386/w10433</a>.
+</div>
+<div id="ref-philipson2006" class="csl-entry" role="listitem">
+Philipson, Tomas J, y Anupam B Jena. 2006. <span>«Who Benefits from New Medical Technologies? Estimates of Consumer and Producer Surpluses for HIV/AIDS Drugs»</span>. <em>Forum for Health Economics &amp; Policy</em> 9 (2). <a href="https://doi.org/10.2202/1558-9544.1005">https://doi.org/10.2202/1558-9544.1005</a>.
+</div>
+<div id="ref-popp2002" class="csl-entry" role="listitem">
+Popp, David. 2002. <span>«Induced Innovation and Energy Prices»</span>. <em>American Economic Review</em> 92 (1): 160-80. <a href="https://doi.org/10.1257/000282802760015658">https://doi.org/10.1257/000282802760015658</a>.
+</div>
+<div id="ref-rao2020" class="csl-entry" role="listitem">
+Rao, Xudong, Terrance M. Hurley, y Philip G. Pardey. 2020. <span>«Recalibrating the reported returns to agricultural R&amp;D: what if we all heeded Griliches?»</span> <em>Australian Journal of Agricultural and Resource Economics</em> 64 (3): 977-1001. <a href="https://doi.org/10.1111/1467-8489.12388">https://doi.org/10.1111/1467-8489.12388</a>.
+</div>
+<div id="ref-stock2003" class="csl-entry" role="listitem">
+Stock, James H, y Francesco Trebbi. 2003. <span>«Retrospectives: Who Invented Instrumental Variable Regression?»</span> <em>Journal of Economic Perspectives</em> 17 (3): 177-94. <a href="https://doi.org/10.1257/089533003769204416">https://doi.org/10.1257/089533003769204416</a>.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Alternar modo oscuro");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Alternar modo oscuro");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/cossorzano\.github\.io\/economiaYciencia\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Apuntes personales de economía y ciencia · <a href="https://github.com/cossorzano/economiaYciencia">GitHub</a></p>
+<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/cossorzano/economiaYciencia/edit/main/ciencia/impacto-economico-ciencia/04-quien-gana-con-un-descubrimiento.qmd" class="toc-action"><i class="bi bi-github"></i>Editar esta página</a></li><li><a href="https://github.com/cossorzano/economiaYciencia/issues/new" class="toc-action"><i class="bi empty"></i>Informar sobre problema</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
