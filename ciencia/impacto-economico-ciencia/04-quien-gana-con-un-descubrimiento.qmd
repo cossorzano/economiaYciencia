@@ -1,0 +1,445 @@
+---
+title: "¿Quién se queda con los beneficios de un descubrimiento?"
+date: 2026-12-30
+categories: [innovación, oferta y demanda, elasticidades]
+sidebar: ciencia
+jupyter: python3
+bibliography: referencias.bib
+link-citations: true
+---
+
+::: {.callout-tip icon="false"}
+## En pocas palabras: qué puedes sacar de aquí
+
+- **Cuando algo se abarata gracias a la ciencia, casi siempre ganas como comprador.**
+  Entre compradores y vendedores, se lleva la mayor parte quien menos puede cambiar lo que
+  hace cuando cambia el precio.
+- **Innovar te da ventaja mientras los demás no te copien.** Después el precio baja, y
+  quien no se ha adaptado acaba peor que al principio.
+- **El inventor suele quedarse con una parte pequeña.** En los tratamientos contra el
+  VIH fue en torno al 5 % del valor creado [@philipson2006].
+- **Los precios deciden qué se investiga.** Si sube la gasolina, se inventan más coches
+  eléctricos e híbridos [@aghion2016].
+- **Lo que no tiene mercado se investiga menos.** Una enfermedad que solo afecta a gente
+  pobre es un mal negocio, aunque sea una tragedia. Ahí hace falta otro tipo de
+  financiación.
+- **Que dos cosas vayan juntas no dice cuál causa la otra.** Los mejores laboratorios
+  reciben más dinero y publican más, pero eso no prueba que publiquen más por el dinero.
+
+El resto de la entrada explica de dónde salen estas ideas, con ejemplos, gráficos y
+estudios.
+:::
+
+La ciencia aplicada acaba moviendo curvas: abarata lo que ya se producía o crea productos
+que no existían. Aquí usamos las herramientas de
+[Oferta, demanda y equilibrio](../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.qmd)
+para tres preguntas: quién gana con un avance, cómo influyen los precios en lo que se
+investiga y cómo sabemos si algo ha sido de verdad la causa.
+
+Seguimos con el mismo mercado de ejemplo de aquella entrada, con números inventados:
+demanda $Q_D = 120 - 4p$, oferta $Q_S = 2p$ y equilibrio en $p^* = 20$, $Q^* = 40$. Las
+afirmaciones empíricas llevan su referencia, con enlace en la lista final.
+
+## 1. Un avance que abarata la producción
+
+### El precio baja menos que el coste
+
+Supón que un descubrimiento reduce en $k$ euros el coste de cada unidad. Para los
+vendedores, cobrar $p$ equivale ahora a cobrar $p + k$ antes. La oferta pasa a ser
+$S(p+k)$ y el equilibrio cumple:
+
+$$
+D(p) = S(p + k)
+$$
+
+Derivando respecto a $k$ y evaluando en $k=0$:
+
+$$
+\frac{dp}{dk} = -\,\frac{S_p}{S_p - D_p}
+= -\,\frac{\varepsilon_S}{\varepsilon_S + \lvert\varepsilon_D\rvert}
+$$ {#eq-traslado}
+
+Es la fórmula del reparto de un impuesto con el signo cambiado. Una mejora técnica
+funciona como una subvención que no paga nadie.
+
+**Ejemplo.** Con $\varepsilon_S = 1$ y $\lvert\varepsilon_D\rvert = 2$, se traslada al
+precio un tercio. Si $k = 6$, la oferta es $2(p+6)$, el precio baja de 20 a 18 y la
+cantidad sube de 40 a 48.
+
+```{python}
+#| label: fig-avance
+#| fig-cap: "Un avance que ahorra 6 euros por unidad desplaza la oferta hacia abajo en 6. El precio baja solo 2. El área azul es lo que ganan los compradores: 88"
+import numpy as np
+import matplotlib.pyplot as plt
+
+Q = np.linspace(0, 80, 200)
+fig, ax = plt.subplots(figsize=(6, 4.6))
+q = np.linspace(0, 48, 100)
+ax.fill_between(q, 18, np.minimum(20, 30 - q / 4), color="#2980b9", alpha=0.25)
+ax.plot(Q, 30 - Q / 4, color="#2980b9", linewidth=2)
+ax.plot(Q, Q / 2, color="#c0392b", linewidth=2)
+ax.plot(Q[Q >= 12], Q[Q >= 12] / 2 - 6, color="#c0392b", linewidth=2, linestyle="--")
+ax.scatter([40, 48], [20, 18], color="black", zorder=5)
+ax.annotate("E", (40, 20), textcoords="offset points", xytext=(-3, 9))
+ax.annotate("E'", (48, 18), textcoords="offset points", xytext=(-3, -17))
+ax.annotate("D", (74, 11.5), textcoords="offset points", xytext=(3, 5))
+ax.annotate("S", (60, 30), textcoords="offset points", xytext=(-15, 0))
+ax.annotate("S'", (68, 28), textcoords="offset points", xytext=(6, -10))
+ax.annotate("", xy=(24, 6.2), xytext=(24, 11.8),
+            arrowprops=dict(arrowstyle="->", color="#666666"))
+ax.annotate("k = 6", (24, 6), ha="center", textcoords="offset points", xytext=(14, -14), fontsize=9)
+ax.set_xlabel("Cantidad (Q)")
+ax.set_ylabel("Precio (p)")
+ax.set_xlim(0, 80)
+ax.set_ylim(0, 34)
+plt.tight_layout()
+plt.show()
+```
+
+### Cuánto vale el avance y para quién
+
+| | Antes | Después | Ganancia |
+|:---|---:|---:|---:|
+| Excedente de los compradores | 200 | 288 | 88 |
+| Excedente de los vendedores | 400 | 576 | 176 |
+| **Total** | **600** | **864** | **264** |
+
+La ganancia total tiene dos partes. Se ahorran $k$ euros en las 40 unidades que ya se
+producían, 240, y se añaden 8 unidades que antes no compensaba producir,
+$\tfrac12\cdot 6\cdot 8 = 24$. En general, con curvas lineales:
+
+$$
+\Delta W = k\,Q^* + \tfrac12\,k\,\Delta Q
+$$
+
+@griliches1958 siguió esta lógica para calcular el rendimiento social de la investigación
+sobre el **maíz híbrido**, uno de los primeros intentos de medir en dinero lo que vale la
+ciencia. Comparó el excedente que generaba con lo que había costado investigarlo.
+El rendimiento resultó muy alto, aunque cómo expresarlo en un porcentaje anual se sigue
+discutiendo [@rao2020].
+
+La @eq-traslado indica quién gana más:
+
+- **Demanda inelástica**, como la de alimentos básicos: gana sobre todo el comprador, porque
+  el precio baja mucho.
+- **Demanda muy elástica**, como la de un país pequeño que exporta a precio mundial: el
+  precio apenas cambia y gana sobre todo el productor.
+
+### La cinta de correr
+
+¿Y si la mejora solo la adopta una parte? En nuestro mercado hay 20 empresas iguales, cada
+una con un beneficio de $p^2/20$, o $(p+6)^2/20$ si adopta el avance:
+
+| Situación de la empresa | Precio | Beneficio |
+|:------------------------------|---:|---:|
+| Antes del avance | 20 | 20,0 |
+| Es la primera en adoptarlo | 20 | 33,8 |
+| Lo han adoptado todas | 18 | 28,8 |
+| Lo han adoptado casi todas, pero ella no | 18 | 16,2 |
+
+La primera gana mucho. Cuando la siguen las demás, el precio baja y parte de la ganancia pasa
+a los compradores. Quien no se adapta acaba **peor que al principio**, sin haber hecho nada
+mal. Los economistas agrarios lo llaman la *cinta de correr tecnológica*: hay que moverse
+para no quedarse atrás.
+
+::: {.callout-note collapse="true"}
+## ¿Pueden salir perdiendo todos los productores?
+Sí. Aquí el ahorro es igual en todas las unidades. Si, en cambio, los costes se reducen en
+una misma *proporción*, la oferta sigue pasando por el origen y el excedente de los
+productores es siempre la mitad del ingreso, $\tfrac12 p\,Q$. Entonces ganan o pierden según
+cambie el ingreso total.
+
+Como vimos en
+[elasticidad e ingresos](../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.qmd#elasticidad-e-ingresos),
+con demanda inelástica una bajada de precio **reduce** el ingreso. Un avance que mejora las
+cosechas de todos puede dejar peor a los agricultores en conjunto, aunque la sociedad gane.
+:::
+
+## 2. ¿Y el inventor?
+
+### Un monopolio con fecha de caducidad
+
+Hasta ahora la mejora era gratuita para quien la usara. Supón que su inventor la patenta y
+cobra por cada unidad una licencia de casi 6 euros, justo lo que ahorra. A las empresas les
+da igual pagarla o seguir como antes, así que el precio y la cantidad no cambian. El
+inventor ingresa $6\cdot 40 = 240$ cada año, y los demás, nada.
+
+Cuando la patente expira o alguien la imita, el avance se difunde. Los 264 euros anuales
+pasan a compradores y productores. Con una tasa de descuento $r$ y una protección de $T$
+años, la parte del inventor es:
+
+$$
+\phi(T) = \frac{240\,(1 - e^{-rT})}{240\,(1 - e^{-rT}) + 264\,e^{-rT}}
+$$ {#eq-parte}
+
+```{python}
+#| label: fig-parte
+#| fig-cap: "Ejemplo ilustrativo: porcentaje del valor de un avance que se queda el inventor, según los años que tarda en poder usarlo cualquiera. Tasa de descuento del 5 %"
+import numpy as np
+import matplotlib.pyplot as plt
+
+T = np.linspace(0, 25, 200)
+def parte(T, r=0.05):
+    d = np.exp(-r * T)
+    return 100 * 240 * (1 - d) / (240 * (1 - d) + 264 * d)
+
+fig, ax = plt.subplots(figsize=(6, 3.7))
+ax.plot(T, parte(T), color="#257de0", linewidth=2)
+for t in (2, 10, 20):
+    ax.scatter([t], [parte(t)], color="black", zorder=5, s=28)
+    ax.annotate(f"{t} años: {parte(t):.0f} %", (t, parte(t)),
+                textcoords="offset points", xytext=(9, -10), fontsize=9.5)
+ax.set_xlim(0, 25)
+ax.set_ylim(0, 80)
+ax.set_xlabel("Años de protección efectiva (T)")
+ax.set_ylabel("% del valor para el inventor")
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+Si lo imitan a los dos años, se queda con el 9 %. Con diez años de protección efectiva,
+con el 37 %.
+
+Las estimaciones reales son más bien bajas:
+
+- @nordhaus2004 calcula que los innovadores retienen en torno al **2,2 %** del beneficio social
+  de sus innovaciones.
+- @philipson2006 estiman que los creadores de los tratamientos contra el VIH desde finales de
+  los años ochenta se quedaron con el **5 %** del valor generado, pese a sus precios altos.
+
+### Qué se deduce de ahí
+
+Hay una tensión que ningún sistema elimina:
+
+- **Antes de inventar**, conviene que la parte del inventor sea grande, para que merezca la
+  pena investigar.
+- **Después de inventar**, conviene que sea pequeña, para que el avance lo use todo el mundo.
+
+Si el producto es nuevo, hay además una pérdida. Supón que la demanda del ejemplo es la de un
+medicamento que cuesta 6 euros producir. A precio de coste se venderían 96 unidades. El
+monopolista cobra 18 y vende 48:
+
+- él gana $12\cdot 48 = 576$;
+- los compradores ganan $\tfrac12\cdot 12\cdot 48 = 288$;
+- se pierden $\tfrac12\cdot 12\cdot 48 = 288$, el valor para quienes habrían pagado más de
+  lo que cuesta, pero menos de 18.
+
+Por eso, la parte de la investigación que difícilmente se puede patentar y vender necesita
+otra financiación. Es el argumento de la
+[primera entrada de la serie](01-financiar-ciencia-analisis-marginal.qmd), visto desde el
+reparto.
+
+## 3. Los precios deciden qué se investiga
+
+Hasta aquí la ciencia movía los precios. También ocurre lo contrario.
+
+### Cuánto conviene investigar para ahorrar
+
+Una empresa que produce $Q$ unidades puede gastar $R$ en investigar cómo ahorrar $k(R)$ euros
+en cada una, con $k' > 0$ y $k'' < 0$. Maximiza $Q\,k(R) - R$:
+
+$$
+Q\,k'(R) = 1 \;\Longrightarrow\; \frac{dR}{dQ} = -\frac{k'(R)}{Q\,k''(R)} > 0
+$$ {#eq-dirigida}
+
+**Cuanto más grande es el mercado, más compensa investigar**, porque el mismo ahorro se
+aplica a más unidades. Si $k(R) = A R^{\alpha}$, con $0<\alpha<1$, la elasticidad de la
+investigación respecto al tamaño del mercado es $1/(1-\alpha)$, mayor que 1.
+
+Con los factores de producción pasa igual. Si la empresa consume $E$ unidades de energía a un
+precio $p_E$ y la investigación ahorra una fracción $h(R)$, la condición es
+$p_E\,E\,h'(R) = 1$. **Si la energía se encarece, se investiga más en ahorrarla.** Los
+economistas lo llaman *innovación inducida* o *cambio técnico dirigido*.
+
+### La evidencia
+
+**Energía y materias primas**
+
+- @popp2002 usa patentes de Estados Unidos entre 1970 y 1994. Los precios de la energía tienen
+  un efecto positivo y fuerte sobre las innovaciones que la ahorran. También importa el
+  conocimiento acumulado: sin base científica, el precio no basta.
+- @aghion2016 estudian la industria del automóvil en 80 países. Con combustibles más caros, las
+  empresas patentan relativamente más en coches eléctricos e híbridos. Pesa además la inercia:
+  quien siempre ha innovado en motores de combustión tiende a seguir haciéndolo.
+- @hanlon2015 aprovecha la guerra civil de Estados Unidos, que dejó a la industria textil
+  británica sin algodón americano. Tuvo que usar algodón indio, de peor calidad, y se
+  inventaron máquinas para aprovecharlo.
+
+**Medicamentos**
+
+| Estudio | Qué cambia | Resultado |
+|:------------------|:------------------|:---------------------------|
+| @acemoglu2003 | Mercado potencial, por la demografía | Un 1 % más de mercado aumenta entre un 4 % y un 6 % los medicamentos nuevos |
+| @dubois2015 | Gasto esperado en cada enfermedad | Un 1 % más de mercado aumenta un 0,25 % los principios activos nuevos |
+| @finkelstein2004 | Políticas que fomentan la vacunación | Los ensayos clínicos de vacunas nuevas se multiplican por 2,5 |
+| @blumekohout2013b | Cobertura pública de fármacos para mayores | Aumenta la I+D en los tratamientos que más usan |
+
+Todos coinciden en el signo, pero el tamaño varía muchísimo. Parte de la diferencia está en qué
+se cuenta: el primero incluye genéricos, que apenas requieren investigación, y el segundo solo
+principios activos nuevos.
+
+### Dos consecuencias
+
+**El mercado escucha a quien puede pagar.** En la @eq-dirigida, el tamaño del mercado se mide en
+dinero, no en necesidad. Una enfermedad frecuente en países pobres puede tener una demanda
+minúscula en términos económicos. No es que los laboratorios se equivoquen: responden al precio
+que ven. Para corregirlo hay que financiar directamente la investigación o **crear la demanda**,
+por ejemplo comprometiéndose a comprar la vacuna si se inventa.
+
+**Una política de precios es también política científica.** Un impuesto a las emisiones reduce el
+consumo hoy y, además, orienta la investigación hacia alternativas. Al revés, abaratar la energía
+con subvenciones desincentiva inventar cómo ahorrarla.
+
+Las dos direcciones forman un círculo:
+
+```{mermaid}
+%%| fig-cap: "La ciencia mueve los precios y los precios orientan la ciencia"
+flowchart TB
+    A["Algo escasea o crece un mercado"] -->|sube el valor de resolverlo| B["Más investigación en ello"]
+    C["Conocimiento acumulado"] -->|la hace posible| B
+    B --> D["Avance"]
+    D -->|desplaza oferta o demanda| E["Bajan los precios"]
+    D --> C
+    E -->|cambia lo que interesa resolver| A
+```
+
+## 4. ¿Cómo sabemos que fue la causa?
+
+Todo lo anterior depende de medir bien las curvas. No es fácil.
+
+### El problema: dos curvas que se mueven a la vez
+
+Observamos precios y cantidades de equilibrio, pero cada punto puede venir de un cambio en la
+demanda, en la oferta o en ambas. Si la demanda es $Q = 120 - 4p + u$, donde $u$ recoge todo lo
+que la desplaza, una regresión de la cantidad sobre el precio no estima $-4$, sino:
+
+$$
+\hat\beta \;\to\; -4 + \frac{\operatorname{Cov}(p, u)}{\operatorname{Var}(p)}
+$$
+
+El segundo término es el **sesgo**. Cuando la demanda sube, también sube el precio, así que es
+positivo, y la demanda parece menos sensible de lo que es.
+
+### La solución: algo que mueva solo una curva
+
+Supón que hay buenas y malas cosechas, $z$. El tiempo cambia la oferta, pero no las ganas de
+comprar. Si la cantidad varía con el tiempo que ha hecho, solo puede ser a través del precio:
+
+$$
+\beta_{VI} = \frac{\operatorname{Cov}(z, Q)}{\operatorname{Cov}(z, p)}
+= \frac{\bar Q_{\text{buena}} - \bar Q_{\text{mala}}}{\bar p_{\text{buena}} - \bar p_{\text{mala}}}
+$$ {#eq-vi}
+
+La segunda igualdad vale cuando $z$ solo toma dos valores. A $z$ se le llama **variable
+instrumental**.
+
+```{python}
+#| label: fig-vi
+#| fig-cap: "Simulación ilustrativa con 1000 mercados. Izquierda: la recta que mejor se ajusta a los datos no es la demanda. Derecha: la recta que une las medias de las buenas y las malas cosechas sí se le parece"
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(3)
+n = 1000
+z = np.repeat([1, -1], n // 2)                 # cosecha buena o mala
+u = rng.normal(0, 15, n)                       # lo que mueve la demanda
+s = 12 * z + rng.normal(0, 4, n)               # lo que mueve la oferta
+p = (120 + u - s) / 6                          # equilibrio de D = 120-4p+u, S = 2p+s
+Q = 2 * p + s
+
+b_mco = np.cov(p, Q)[0, 1] / np.var(p, ddof=1)
+pm = [p[z == k].mean() for k in (1, -1)]
+Qm = [Q[z == k].mean() for k in (1, -1)]
+b_vi = (Qm[0] - Qm[1]) / (pm[0] - pm[1])
+
+rej = np.array([11, 29])
+fig, (a, b) = plt.subplots(1, 2, figsize=(6, 3.9), sharey=True)
+a.scatter(p, Q, s=6, color="#9a9a9a", linewidth=0)
+a.plot(rej, Q.mean() + b_mco * (rej - p.mean()), color="#191919", linewidth=2,
+       label=f"Ajuste directo: {b_mco:.1f}".replace(".", ",").replace("-", "−"))
+for k, c, t in ((1, "#257de0", "Buena cosecha"), (-1, "#f47230", "Mala cosecha")):
+    b.scatter(p[z == k], Q[z == k], s=6, color=c, linewidth=0, label=t)
+b.plot(rej, Qm[0] + b_vi * (rej - pm[0]), color="#191919", linewidth=2,
+       label=f"Con instrumento: {b_vi:.1f}".replace(".", ",").replace("-", "−"))
+b.scatter(pm, Qm, color="black", s=60, zorder=5)
+for ax in (a, b):
+    ax.plot(rej, 120 - 4 * rej, color="#c0392b", linewidth=1.5, linestyle="--",
+            label="Demanda real: −4")
+    ax.set_xlabel("Precio (p)")
+    ax.set_xlim(11, 29)
+    ax.set_ylim(5, 95)
+    ax.legend(fontsize=7.5, frameon=False, loc="upper right")
+a.set_ylabel("Cantidad (Q)")
+plt.tight_layout()
+plt.show()
+```
+
+(Aquí el precio está en el eje horizontal, porque es la variable que explica.)
+
+El método no nació en la estadística, sino en este mismo problema. Philip Wright lo propuso en
+1928, en el apéndice de un libro sobre los aranceles a los aceites, para estimar la oferta y la
+demanda de mantequilla y linaza. Se llegó a sospechar que el autor era su hijo Sewall, genetista.
+@stock2003 compararon el estilo de ambos para averiguarlo, y el resultado apunta al padre.
+
+### De la mantequilla a los laboratorios
+
+Hoy se usa para saber si financiar ciencia **causa** más ciencia. El problema es el mismo. Si $F$
+es la financiación de un laboratorio, $y$ sus resultados y $a$ su talento, que no se observa:
+
+$$
+y = \beta F + a, \qquad
+\hat\beta \;\to\; \beta + \frac{\operatorname{Cov}(F, a)}{\operatorname{Var}(F)}
+$$
+
+Como el dinero va a los mejores, la comparación simple exagera su efecto. Hace falta algo que
+cambie la financiación sin tener que ver con el talento:
+
+| Estudio | Qué hace de «cosecha» | Resultado |
+|:-----------------|:-------------------------------|:-------------------------------|
+| @jacob2011 | Quedar justo por encima o por debajo del corte de una ayuda | Un 7 % más de publicaciones en cinco años |
+| @azoulay2019 | Diferencias casi fortuitas de financiación entre áreas de investigación | 2,3 patentes más por cada diez millones de dólares |
+| @moretti2025 | Cambios en el gasto en defensa, ajenos a cada industria | Un 10 % más de I+D pública genera un 5–6 % más de privada |
+
+Los tres se explican con más detalle en la
+[primera entrada](01-financiar-ciencia-analisis-marginal.qmd#efecto-sobre-la-propia-investigación).
+
+**Ningún instrumento es perfecto.** Siempre hay que preguntarse si influye en el resultado por
+otra vía. Además, solo mide el efecto en los casos que ese factor hace cambiar. El corte de una
+convocatoria informa sobre los proyectos dudosos, no sobre los mejores.
+
+## 5. Qué sabemos y qué no
+
+Lectura personal de la solidez de los trabajos citados:
+
+| Idea | Solidez de la evidencia |
+|:-----------------------|:-----------------------|
+| Los compradores ganan cuando la ciencia abarata la producción | **Alta**; se deduce de curvas con pendientes normales si hay competencia |
+| El innovador retiene una parte pequeña | **Media-alta** en la dirección; las cifras dependen de supuestos fuertes [@nordhaus2004; @philipson2006] |
+| Los precios orientan la investigación | **Alta**; coinciden épocas, sectores y métodos distintos |
+| Cuánto responde la innovación al tamaño del mercado | **Baja**; las estimaciones van de 0,25 a más de 4 |
+| La financiación pública causa más investigación | **Media-alta**; el tamaño depende mucho del caso |
+
+El modelo tiene además tres límites. Supone competencia, y con poder de mercado el precio
+puede bajar menos. No cuenta los daños a terceros, y algunas innovaciones los tienen. Y suma
+euros sin mirar de quién son: quien pierde su empleo por una máquina no se consuela con que el
+total aumente.
+
+## En síntesis
+
+- Un avance que abarata la producción actúa como una subvención que no paga nadie. Las
+  elasticidades deciden si gana más el comprador o el vendedor.
+- El primero en adoptarlo gana mucho; cuando lo adoptan todos, parte de la ganancia pasa a los
+  compradores, y quien no se adapta pierde.
+- El inventor se queda con más cuanto más tarden en imitarlo. En la práctica suele ser una parte
+  pequeña.
+- La investigación sigue al dinero: mercados grandes y factores caros atraen más innovación. Lo
+  que no tiene demanda solvente necesita otra financiación.
+- Para distinguir causa y coincidencia hace falta algo que mueva una sola curva. La idea nació
+  para la mantequilla y hoy sirve para evaluar la política científica.
+
+## Referencias
+
+::: {#refs}
+:::

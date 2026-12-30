@@ -1,0 +1,405 @@
+---
+title: "Mercados raros de la ciencia: revistas, convocatorias y herramientas"
+date: 2026-12-30
+categories: [publicación científica, convocatorias, oferta y demanda]
+sidebar: ciencia
+jupyter: python3
+bibliography:
+  - referencias.bib
+  - ../impacto-economico-ciencia/referencias.bib
+link-citations: true
+---
+
+::: {.callout-tip icon="false"}
+## En pocas palabras: qué puedes sacar de aquí
+
+- **Si quien elige no paga, los precios suben.** El investigador elige la revista y paga la
+  biblioteca. Pasa lo mismo con los libros de texto o las medicinas con receta.
+- **Que leer sea gratis no significa que publicar lo sea.** El acceso abierto cambia quién
+  paga: a menudo, el autor en lugar del lector.
+- **Si algo valioso se reparte gratis, se paga de otra forma.** Con colas, papeleo o tiempo.
+  Investigadores australianos dedicaron el equivalente a 550 años de trabajo a preparar las
+  solicitudes de una sola convocatoria [@herbert2013].
+- **Repartir más ayudas no siempre hace más fácil conseguirlas**, porque se presenta más
+  gente.
+- **Cuando una herramienta se abarata, lo escaso pasa a ser lo que la acompaña.** Leer ADN es
+  hoy muy barato; lo que falta es quien sepa interpretarlo [@barone2017].
+- **Antes de comprar una máquina, pregúntate quién la va a usar.** El cuello de botella
+  cambia de sitio con el tiempo.
+
+El resto de la entrada explica de dónde salen estas ideas, con modelos, datos y estudios.
+:::
+
+La oferta y la demanda funcionan bien cuando quien decide es quien paga, y cuando el precio
+puede moverse. En la ciencia, muchas veces no ocurre ninguna de las dos cosas. Aquí vemos tres
+casos con las herramientas de
+[Oferta, demanda y equilibrio](../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.qmd):
+un mercado donde paga otro, un reparto sin precios y un precio que se hunde.
+
+Las afirmaciones empíricas llevan su referencia, con enlace en la lista final. Los ejemplos
+marcados como *ilustrativos* usan números inventados.
+
+## 1. Las revistas: cuando elige uno y paga otro
+
+### Un negocio peculiar
+
+Los investigadores escriben los artículos sin cobrar, otros los revisan gratis y las
+bibliotecas de sus universidades pagan por leerlos. @bergstrom2001 lo resumió en el título de un
+artículo: *trabajo gratis para revistas caras*.
+
+El resultado es muy rentable. La división científica de RELX, el grupo propietario de Elsevier,
+obtuvo en 2025 un margen operativo ajustado del **38,1 %** [@relx2026]. Es una división amplia,
+que incluye también bases de datos y otros productos.
+
+### Por qué la demanda responde poco al precio
+
+Hay tres razones:
+
+1. **Decide uno y paga otro.** Al investigador no le cuesta nada pedir una revista cara. Si no ve
+   el precio, su demanda no depende de él.
+2. **No hay sustitutivos.** Si necesitas un artículo concreto, no te sirve otro más barato.
+   La elasticidad cruzada entre revistas es casi cero para el lector.
+3. **El prestigio se retroalimenta.** Los autores quieren publicar donde se lee, y los lectores
+   leer donde se publica lo bueno. Una revista nueva y barata lo tiene difícil.
+
+Con poder de mercado, el margen depende de la elasticidad según el índice de Lerner:
+
+$$
+\frac{p - \text{CMg}}{p} = \frac{1}{\lvert\varepsilon_D\rvert}
+$$
+
+El coste marginal de que un lector más descargue un artículo es casi cero, así que esta fórmula
+lleva al editor a buscar el precio que maximiza el ingreso, donde
+$\lvert\varepsilon_D\rvert = 1$. Todo lector que valore el artículo en menos se queda sin él,
+aunque servírselo no costaría nada.
+
+La evidencia sobre los precios:
+
+- Entre 1986 y 2004, el coste medio de cada publicación periódica en las grandes bibliotecas de
+  investigación de Norteamérica subió un **188 %**, frente a un 73 % de los precios en general
+  [@uw2006].
+- Los cinco mayores editores publicaron en 2013 más de la mitad de los artículos indexados.
+  En ciencias sociales llegaban al 70 % [@lariviere2015].
+- Las revistas comerciales salían mucho más caras que las de sociedades científicas para una
+  misma cantidad de citas [@bergstrom2014]:
+
+```{python}
+#| label: fig-citas
+#| fig-cap: "Lo que pagaban las grandes universidades de investigación de Estados Unidos por cada cita recibida por las revistas contratadas en paquete, en dólares de 2009. Datos: Bergstrom et al. (2014)"
+import matplotlib.pyplot as plt
+
+datos = [("Taylor & Francis", 10.94, 1), ("Sage", 7.24, 1), ("Emerald", 6.94, 1),
+         ("Wiley", 5.19, 1), ("Cambridge Univ. Press", 4.06, 0), ("Springer", 3.08, 1),
+         ("Elsevier", 2.24, 1), ("Oxford Univ. Press", 1.27, 0),
+         ("American Chemical Society", 0.50, 0)][::-1]
+fig, ax = plt.subplots(figsize=(6, 4))
+for tipo, color, nombre in ((1, "#257de0", "Editor comercial"),
+                            (0, "#f47230", "Sin ánimo de lucro")):
+    ii = [i for i, d in enumerate(datos) if d[2] == tipo]
+    ax.barh(ii, [datos[i][1] for i in ii], height=0.62, color=color, label=nombre)
+for i, d in enumerate(datos):
+    ax.text(d[1] + 0.15, i, f"{d[1]:.2f}".replace(".", ","), va="center", fontsize=9,
+            color="#191919")
+ax.set_yticks(range(len(datos)), [d[0] for d in datos])
+ax.tick_params(axis="y", length=0)
+ax.set_xticks([])
+ax.set_xlim(0, 12.5)
+ax.set_xlabel("Dólares por cita")
+for s in ("top", "right", "bottom"):
+    ax.spines[s].set_visible(False)
+ax.spines["left"].set_color("#c2c2c2")
+ax.legend(frameon=False, loc="lower right", fontsize=9)
+plt.tight_layout()
+plt.show()
+```
+
+La @fig-citas tiene una sorpresa: Elsevier, uno de los más criticados, era el más barato de los
+comerciales por cita. Publica revistas muy citadas. Las disciplinas influyen también, porque en
+unas se cita mucho más que en otras.
+
+**No toda la evidencia va en la misma dirección.** @dubois2007 analizaron las bibliotecas
+francesas. En una versión previa de su trabajo encontraban una demanda bastante sensible al
+precio y márgenes moderados. Que un lector no pueda sustituir un artículo no impide que una
+biblioteca cancele una revista.
+
+### El truco del paquete
+
+Las editoriales no suelen vender revista a revista, sino en grandes paquetes. ¿Por qué?
+
+*Ejemplo ilustrativo.* Dos universidades valoran así dos revistas:
+
+| | Revista A | Revista B | Las dos |
+|:---|---:|---:|---:|
+| Universidad 1 | 100 | 20 | 120 |
+| Universidad 2 | 20 | 100 | 120 |
+
+Por separado, lo mejor para el editor es cobrar 100 por cada una. Cada universidad compra solo
+la suya y él ingresa 200. Si vende **solo el paquete** a 120, ambas lo compran e ingresa 240.
+
+El paquete iguala lo que cada cliente está dispuesto a pagar, y así el editor puede cobrarlo casi
+todo. Tiene un lado bueno, porque ahora las dos leen todo. También tiene un coste: las
+universidades se quedan sin excedente, y cancelar una sola revista ya no ahorra nada.
+
+@bergstrom2014 comprobaron que el precio de un mismo paquete variaba drásticamente entre
+instituciones, y que no se hacía público. Es **discriminación de precios**: cobrar a cada
+cliente según lo que puede pagar.
+
+### Varios monopolios a la vez
+
+Una biblioteca necesita a varios editores, no a uno. Si sus catálogos son complementarios
+perfectos y la demanda del conjunto es $Q = a - \sum_i p_i$, cada editor maximiza $p_i\,Q$
+tomando los demás precios como dados. Con $n$ editores iguales:
+
+$$
+a - \sum_j p_j - p_i = 0 \;\Longrightarrow\; p_i = \frac{a}{n+1}, \qquad
+\sum_i p_i = \frac{n}{n+1}\,a
+$$ {#eq-complementos}
+
+Con un solo editor, el conjunto costaría $a/2$. Con cinco, $\tfrac56 a$. **Repartir el mercado
+entre varios monopolios complementarios lo encarece**, porque ninguno tiene en cuenta que al
+subir su precio perjudica a los demás. Aquí tener más empresas no equivale a tener más
+competencia.
+
+### El acceso abierto: ahora paga el autor
+
+En el acceso abierto cualquiera puede leer gratis. Eso resuelve la ineficiencia anterior, porque
+el precio de leer iguala su coste marginal, que es casi cero. Pero editar tiene costes. En muchas
+revistas los cubre el autor con una **tarifa por publicar** (APC).
+
+Se cambia así un problema por otro:
+
+- **La factura no desaparece.** Entre 2015 y 2018, los autores pagaron a los cinco grandes
+  editores unos **1060 millones de dólares** en tarifas [@butler2023].
+- **El incentivo se invierte.** Quien cobra por lector quiere artículos que interesen. Quien cobra
+  por artículo gana más cuantos más acepte. @jeon2010 muestran en un modelo que una revista
+  abierta que no persiga el bienestar social tiende a exigir una calidad inferior a la deseable.
+- **Quien no tiene fondos no puede publicar**, en lugar de no poder leer.
+
+La diferencia es que el autor ve el precio y puede compararlo. Para que eso haga bajar las
+tarifas, tiene que importarle, y muchas veces las paga su proyecto.
+
+## 2. Las convocatorias: repartir sin precios
+
+### Exceso de demanda permanente
+
+El tiempo de un telescopio o una ayuda de investigación se entregan sin cobrar. Con precio cero,
+la demanda supera de largo a la oferta:
+
+```{python}
+#| label: fig-colas
+#| fig-cap: "Cuánto se pide por cada unidad que se concede. En el telescopio se mide en horas; en el resto, en solicitudes. Cálculo propio con datos de STScI (2025), ERC (2026), Herbert et al. (2013) y Nature (2006)"
+import matplotlib.pyplot as plt
+
+d = [("ERC Starting Grants, 2026", 4807 / 421),
+     ("Telescopio James Webb, ciclo 4", 75138 / 8500),
+     ("NHMRC de Australia, 2012", 3727 / 731),
+     ("NIH de Estados Unidos, 2005", 1 / 0.23),
+     ("NIH de Estados Unidos, 1998", 1 / 0.31)][::-1]
+fig, ax = plt.subplots(figsize=(6, 2.9))
+ax.barh([x[0] for x in d], [x[1] for x in d], height=0.6, color="#257de0")
+for i, x in enumerate(d):
+    ax.text(x[1] + 0.15, i, f"{x[1]:.1f}".replace(".", ","), va="center", fontsize=9.5)
+ax.axvline(1, color="#666666", linewidth=1, linestyle="--")
+ax.set_xticks([])
+ax.set_xlim(0, 12.8)
+ax.set_xlabel("Pedido / concedido (línea: habría para todos)")
+ax.tick_params(axis="y", length=0)
+for s in ("top", "right", "bottom"):
+    ax.spines[s].set_visible(False)
+ax.spines["left"].set_color("#c2c2c2")
+plt.tight_layout()
+plt.show()
+```
+
+Para el cuarto ciclo del telescopio James Webb se pidieron 75 138 horas y había 8500
+[@stsci2025]. En las ayudas europeas para investigadores jóvenes de 2026 se presentaron 4807
+propuestas y se financiaron 421, un **8,8 %** [@erc2026].
+
+¿Por qué no subir el precio, como en cualquier mercado? Porque el precio asignaría el telescopio
+a quien más dinero tiene, no a quien tiene la mejor idea. Se renuncia a él a propósito y se
+sustituye por la **evaluación**.
+
+### El precio escondido
+
+Renunciar al precio no elimina el coste. Lo cambia de forma: ahora se paga en horas de trabajo.
+
+Supón que hay $m$ ayudas, que cada una vale $V$ para quien la consigue y que preparar una
+solicitud cuesta $c$. Si $n$ investigadores iguales se presentan, cada uno gana con probabilidad
+$m/n$. Se presentarán más mientras lo que esperan ganar supere lo que cuesta:
+
+$$
+\frac{m}{n}\,V = c \;\Longrightarrow\; n^* = \frac{m\,V}{c}
+$$ {#eq-entrada}
+
+De aquí salen tres resultados que sorprenden:
+
+1. **La probabilidad de éxito no depende del número de ayudas.** Es $m/n^* = c/V$. Si se duplican
+   las ayudas, se duplican las solicitudes.
+2. **Simplificar el papeleo baja la tasa de éxito.** Si $c$ se reduce a la mitad, se presenta el
+   doble de gente.
+3. **El esfuerzo total iguala el valor de lo repartido:** $n^*\,c = m\,V$. En este caso extremo,
+   la comunidad gasta en solicitudes tanto como recibe.
+
+El modelo exagera, porque los investigadores no son iguales ni infinitos, y una solicitud
+ayuda también a pensar. Pero el primer resultado se parece a lo que ocurrió en Estados Unidos. El
+presupuesto de los NIH se duplicó entre 1998 y 2003, y la tasa de éxito acabó **bajando** del 31 %
+al 23 % [@nature2006]. Lo contamos en
+[El mercado de científicos](../impacto-economico-ciencia/03-mercado-de-cientificos.qmd#el-caso-de-los-nih).
+
+### Qué dicen los estudios
+
+- **El coste es grande.** Las 3727 propuestas de una convocatoria australiana consumieron unos 550
+  años de trabajo. Dedicar más tiempo a una solicitud no aumentó sus probabilidades de éxito
+  [@herbert2013].
+- **Puede llegar a anular el beneficio.** @gross2019 lo analizan como un concurso. Cuando hay pocas
+  ayudas, el esfuerzo perdido puede ser comparable al valor científico de lo que se financia.
+- **Pero no todo se pierde.** @ayoubi2019 estudian un programa suizo. Los participantes publicaron
+  más y ampliaron sus colaboraciones, **ganaran o no**.
+
+### ¿Hay alternativas?
+
+| Mecanismo | Qué arregla | Qué estropea |
+|:-------------------|:-----------------------|:-----------------------|
+| Solicitud breve y, si pasa, una completa | Menos horas perdidas | Se presenta más gente; se juzga con poca información |
+| Sorteo entre las propuestas buenas | Quita sentido a pulir los detalles | Renuncia a distinguir entre las mejores |
+| Limitar las solicitudes por persona o centro | Frena la avalancha | Traslada la selección a cada centro |
+| Financiación estable de base | Evita el concurso | Menos presión para renovarse |
+
+@gross2019 encuentran que un sorteo parcial puede ser más eficiente que un concurso puro. La razón
+está en la @eq-entrada: lo que se desperdicia es el esfuerzo por adelantar a los demás, no el de
+pensar un buen proyecto.
+
+## 3. Las herramientas: cuando un precio se hunde
+
+### De cien millones a quinientos dólares
+
+Secuenciar un genoma humano costaba unos 95 millones de dólares en 2001 y unos 500 en 2022
+[@owid2023]:
+
+```{python}
+#| label: fig-genoma
+#| fig-cap: "Coste de secuenciar un genoma humano, en dólares. Escala logarítmica: cada división es diez veces menor que la anterior. Datos: NHGRI, a través de Our World in Data"
+import matplotlib.pyplot as plt
+
+coste = [95263070, 61448420, 40157556, 18519312, 13801124, 10474556, 7147571.5, 342502.06,
+         70333.33, 29091.73, 7743.44, 5901.29, 5096.08, 4008.11, 1245.31, 1175.74, 1015.38,
+         1232.28, 606.32, 511.97, 454.05, 524.62]
+años = range(2001, 2023)
+fig, ax = plt.subplots(figsize=(6, 3.8))
+ax.plot(años, coste, color="#257de0", linewidth=2, marker="o", markersize=4)
+ax.set_yscale("log")
+ax.set_yticks([1e2, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8],
+              ["100", "1000", "10 000", "100 000", "1 millón", "10 millones", "100 millones"])
+ax.minorticks_off()
+ax.grid(axis="y", color="#e6e6e6", linewidth=0.8)
+ax.set_axisbelow(True)
+ax.set_ylabel("Dólares por genoma")
+ax.set_xlim(2000.5, 2022.5)
+ax.set_xticks([2001, 2004, 2007, 2010, 2013, 2016, 2019, 2022])
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+¿Qué ocurre con lo que se usa **junto** a esa herramienta?
+
+### El cuello de botella se desplaza
+
+Supón que cada resultado requiere datos y análisis en proporción fija, con costes $c_D$ y $c_A$. El
+resultado cuesta $C = c_D + c_A$, y la demanda de resultados tiene elasticidad $-\eta$ respecto a
+$C$. Como hace falta una unidad de análisis por resultado, la demanda de análisis es la misma que la
+de resultados. Su elasticidad respecto al precio **de los datos** es:
+
+$$
+\varepsilon_{A,D} = \frac{\partial \ln Q}{\partial \ln c_D}
+= -\eta\,\frac{c_D}{c_D + c_A} < 0
+$$ {#eq-cruzada}
+
+Es negativa: datos y análisis son **complementarios**. Al abaratarse los datos, se demandan más
+analistas.
+
+*Ejemplo ilustrativo.* Al principio un resultado cuesta 80 en datos y 20 en análisis, con
+$\eta = 1{,}5$:
+
+| Coste de los datos | Coste total | Parte del análisis | Demanda de análisis |
+|---:|---:|---:|---:|
+| 80 | 100 | 20 % | 1 |
+| 40 | 60 | 33 % | 2,2 |
+| 0,8 | 20,8 | 96 % | 10,5 |
+
+Cuando los datos son casi gratis, el análisis es prácticamente todo el coste. Y la @eq-cruzada
+muestra algo más: como $c_D/(c_D+c_A)$ tiende a cero, **seguir abaratando los datos deja de
+servir**. El siguiente avance tiene que venir del análisis.
+
+El cálculo supone que el precio del análisis no cambia. Si faltan analistas, su salario subirá, y
+parte del ahorro acabará en él, como en
+[el mercado de científicos](../impacto-economico-ciencia/03-mercado-de-cientificos.qmd).
+
+### Qué dicen los estudios
+
+- **Falta formación, no máquinas.** En una encuesta a 704 investigadores principales de biología en
+  Estados Unidos, casi el 90 % analizaba o iba a analizar pronto grandes conjuntos de datos. Su
+  mayor necesidad sin cubrir era la **formación** para integrarlos y analizarlos
+  [@barone2017].
+- **El almacenamiento y el cálculo ganan peso** a medida que secuenciar se abarata [@muir2016].
+- **Una herramienta barata atrae a gente de fuera.** El sensor Kinect, creado para videojuegos,
+  automatizó de golpe parte de la investigación sobre el movimiento. Aumentó la producción de ideas
+  y las hizo más diversas, sobre todo entre quienes **no** trabajaban antes en ese campo
+  [@furman2020].
+- **También ocurre con las comunicaciones.** Bitnet, una red anterior a Internet, aumentó la
+  colaboración entre universidades. Las más beneficiadas fueron las de nivel medio, que empezaron a
+  trabajar con las mejores [@agrawal2006].
+
+### Una regla práctica
+
+Si una institución compra un equipo sin contratar a quien lo maneje, está comprando un
+complemento sin el otro. Con proporciones fijas, la producción es:
+
+$$
+Q = \min\{\text{datos},\ \text{análisis}\}
+$$
+
+y el producto marginal del factor que sobra es **cero**. El dinero rinde donde está el cuello de
+botella, que cambia cada vez que una herramienta se abarata.
+
+La inteligencia artificial plantea hoy la misma pregunta. Si abarata parte del análisis, ganará
+valor lo que la complementa, quizá elegir buenas preguntas o comprobar los resultados en el
+laboratorio. Es una deducción del modelo, no un resultado probado.
+
+## 4. Qué tienen en común
+
+| | Revistas | Convocatorias | Herramientas |
+|:---|:---|:---|:---|
+| Qué falla | Decide uno y paga otro | No hay precio | El precio cae muy deprisa |
+| Qué ocurre | Precios altos | Colas y papeleo | El cuello de botella se mueve |
+| Quién lo paga | Bibliotecas o autores | Solicitantes, con su tiempo | Quien no se adapta |
+| Concepto clave | Elasticidad-precio | Exceso de demanda | Elasticidad cruzada |
+
+### Qué sabemos y qué no
+
+Lectura personal de la solidez de los trabajos citados:
+
+| Idea | Solidez de la evidencia |
+|:-----------------------|:-----------------------|
+| Las revistas comerciales son más caras para lo que se citan | **Alta** para los datos de 2009; falta información reciente porque muchos contratos no se publican |
+| La demanda de revistas es inelástica | **Discutida**; razonable para el lector, menos clara para la biblioteca [@dubois2007] |
+| El acceso abierto de pago baja la calidad | **Baja**; aquí se apoya en un modelo teórico [@jeon2010] |
+| Preparar solicitudes cuesta mucho tiempo | **Alta** [@herbert2013] |
+| Ese tiempo se pierde | **Discutida** [@gross2019; @ayoubi2019] |
+| Al abaratarse una herramienta, sube la demanda de lo que la acompaña | **Media**; muy razonable, pero con casos sueltos |
+
+## En síntesis
+
+- Cuando quien elige no paga, la demanda responde poco al precio y el vendedor puede cobrar más.
+  Los paquetes y la complementariedad entre editores lo agravan.
+- El acceso abierto resuelve el problema de leer y crea otro al publicar.
+- Donde no hay precio, el coste reaparece como esfuerzo. Aumentar las ayudas atrae a más
+  solicitantes y no garantiza una tasa de éxito mayor.
+- Cuando una herramienta se abarata, aumenta la demanda de sus complementos. Conviene invertir en
+  el nuevo cuello de botella, que muchas veces son las personas.
+
+## Referencias
+
+::: {#refs}
+:::
