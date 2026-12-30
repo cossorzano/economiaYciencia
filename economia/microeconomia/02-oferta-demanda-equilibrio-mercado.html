@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-302464d6b05a1f56a2e7e5a3c603ecd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-8873496c338a333869017affa732e5bf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-302464d6b05a1f56a2e7e5a3c603ecd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-ce9f277e0c3119db339df154b60b7ded.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-b1a595a0ac4692ea109a3a0a88fe4c55.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-ce9f277e0c3119db339df154b60b7ded.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -486,6 +486,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#qué-pasa-fuera-del-equilibrio" id="toc-qué-pasa-fuera-del-equilibrio" class="nav-link" data-scroll-target="#qué-pasa-fuera-del-equilibrio">Qué pasa fuera del equilibrio</a></li>
   <li><a href="#existencia-unicidad-y-estabilidad" id="toc-existencia-unicidad-y-estabilidad" class="nav-link" data-scroll-target="#existencia-unicidad-y-estabilidad">Existencia, unicidad y estabilidad</a></li>
+  <li><a href="#cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña" id="toc-cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña" class="nav-link" data-scroll-target="#cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña">Cuando producir lleva tiempo: el modelo de la telaraña</a></li>
   <li><a href="#qué-tiene-de-especial-el-equilibrio" id="toc-qué-tiene-de-especial-el-equilibrio" class="nav-link" data-scroll-target="#qué-tiene-de-especial-el-equilibrio">Qué tiene de especial el equilibrio</a></li>
   </ul></li>
   <li><a href="#cómo-cambia-el-equilibrio" id="toc-cómo-cambia-el-equilibrio" class="nav-link" data-scroll-target="#cómo-cambia-el-equilibrio">4. Cómo cambia el equilibrio</a>
@@ -618,11 +619,18 @@ dQ_D = \underbrace{\frac{\partial D}{\partial p}\,dp}_{\text{movimiento por la c
 <li>Si cambia <strong>cualquier otro factor</strong>, cambia la <em>demanda</em>: se mueve la curva entera.</li>
 </ul>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 15%">
+<col style="width: 19%">
+<col style="width: 39%">
+</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Factor</th>
 <th style="text-align: left;">Cambio</th>
 <th style="text-align: left;">Efecto sobre la demanda</th>
+<th style="text-align: left;">Ejemplo</th>
 </tr>
 </thead>
 <tbody>
@@ -630,39 +638,47 @@ dQ_D = \underbrace{\frac{\partial D}{\partial p}\,dp}_{\text{movimiento por la c
 <td style="text-align: left;">Renta, bien normal</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Restaurantes, viajes, ropa de marca</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Renta, bien inferior</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">disminuye</td>
+<td style="text-align: left;">Marcas blancas, autobús interurbano, muebles de segunda mano</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Precio de un sustitutivo</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Sube la mantequilla: más margarina. Sube el tren: más autobús</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Precio de un complementario</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">disminuye</td>
+<td style="text-align: left;">Suben las impresoras: menos tinta. Sube la gasolina: menos coches de gran consumo</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Gustos</td>
 <td style="text-align: left;">más favorables</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Bebidas vegetales, ropa que se pone de moda</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Precio futuro esperado</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta hoy</td>
+<td style="text-align: left;">Llenar el depósito antes de una subida anunciada; adelantar la compra de una vivienda</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Número de compradores</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Alquileres en una ciudad que crece; helados en un pueblo de playa en agosto</td>
 </tr>
 </tbody>
 </table>
+<p>Los ejemplos de bienes normales e inferiores son orientativos: un mismo producto puede ser normal para unas personas e inferior para otras, según su renta.</p>
 <p><strong>Ejemplo.</strong> Supón que detrás de los 120 de nuestra demanda hay una renta <span class="math inline">\(m = 1000\)</span> y un sustitutivo con precio <span class="math inline">\(p_z = 20\)</span>:</p>
 <p><span class="math display">\[
 Q_D = 80 - 4p + 0{,}03\,m + 0{,}5\,p_z
@@ -916,26 +932,99 @@ Figura&nbsp;2: Equilibrio de mercado. Por encima de 20 sobra producto; por debaj
 p(t) = p^* + (p_0 - p^*)\,e^{-k\,(Q_S' - Q_D')\,t}
 \]</span></p>
 <p>La distancia al equilibrio se reduce con el tiempo siempre que <span class="math inline">\(Q_S' &gt; Q_D'\)</span>, como ocurre con pendientes normales. El equilibrio es <strong>estable</strong>.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>Cuando producir lleva tiempo: el modelo de la telaraña
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>En la agricultura se decide cuánto sembrar mirando el precio de hoy, pero se vende al de la próxima cosecha. Entonces <span class="math inline">\(Q_D(p_t) = Q_S(p_{t-1})\)</span>. En el ejemplo, <span class="math inline">\(120 - 4p_t = 2p_{t-1}\)</span>, y la desviación respecto al equilibrio sigue la regla</p>
+</section>
+<section id="cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña" class="level3">
+<h3 class="anchored" data-anchor-id="cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña">Cuando producir lleva tiempo: el modelo de la telaraña</h3>
+<p>El ajuste anterior supone que la producción responde al momento. En la agricultura no es así: se decide cuánto sembrar mirando el precio de hoy, pero se vende al de la próxima cosecha. Entonces:</p>
+<p><span class="math display">\[
+Q_D(p_t) = Q_S(p_{t-1})
+\]</span></p>
+<p>En el ejemplo, <span class="math inline">\(120 - 4p_t = 2p_{t-1}\)</span>, y la desviación respecto al equilibrio sigue la regla:</p>
 <p><span class="math display">\[
 p_t - 20 = -\tfrac{1}{2}\,(p_{t-1} - 20)
 \]</span></p>
-<p>Partiendo de 26, el precio pasa por 17, 21,5, 19,25… Oscila, pero converge. En general, el factor es <span class="math inline">\(-Q_S'/|Q_D'|\)</span>. Si la oferta responde al precio más que la demanda, las oscilaciones crecen y el mercado se aleja del equilibrio.</p>
+<p>Partiendo de 26, el precio pasa por 17, 21,5, 19,25… El signo negativo hace que oscile: un precio alto lleva a sembrar mucho, la cosecha siguiente es abundante y el precio se hunde. Como el factor es menor que 1 en valor absoluto, cada oscilación es la mitad que la anterior y el mercado <strong>converge</strong>.</p>
+<p>En general, con curvas lineales, si <span class="math inline">\(p_0\)</span> es el precio inicial:</p>
+<p><span id="eq-telarana"><span class="math display">\[
+p_t = p^* + (p_0 - p^*)\left(-\frac{Q_S'}{\lvert Q_D'\rvert}\right)^{t}
+\tag{3}\]</span></span></p>
+<ul>
+<li>Si <span class="math inline">\(Q_S' &lt; \lvert Q_D'\rvert\)</span>, las oscilaciones se amortiguan.</li>
+<li>Si <span class="math inline">\(Q_S' = \lvert Q_D'\rvert\)</span>, se repiten siempre con la misma amplitud.</li>
+<li>Si <span class="math inline">\(Q_S' &gt; \lvert Q_D'\rvert\)</span>, crecen y el mercado <strong>se aleja</strong> del equilibrio.</li>
+</ul>
+<p>La <a href="#fig-telarana" class="quarto-xref">Figura&nbsp;3</a> compara el ejemplo con otro mercado que tiene la misma demanda y el mismo equilibrio, pero una oferta más sensible al precio, <span class="math inline">\(Q_S = 5p - 60\)</span>. Su factor es <span class="math inline">\(-5/4\)</span>: partiendo de 22, el precio pasa por 17,5, 23,1, 16,1…</p>
+<div id="cell-fig-telarana" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> demanda(p):</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="dv">120</span> <span class="op">-</span> <span class="dv">4</span> <span class="op">*</span> p</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co"># (título, pendiente de la oferta, término independiente, precio inicial)</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>casos <span class="op">=</span> [(<span class="st">"Converge"</span>, <span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">26</span>), (<span class="st">"Diverge"</span>, <span class="dv">5</span>, <span class="op">-</span><span class="dv">60</span>, <span class="dv">22</span>)]</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>T <span class="op">=</span> <span class="dv">6</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">6.2</span>))</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (titulo, s, c, p0), (izq, der) <span class="kw">in</span> <span class="bu">zip</span>(casos, axes):</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    precios <span class="op">=</span> [p0]</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>    recorrido <span class="op">=</span> [(demanda(p0), p0)]</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(T):</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>        cantidad <span class="op">=</span> s <span class="op">*</span> precios[<span class="op">-</span><span class="dv">1</span>] <span class="op">+</span> c            <span class="co"># se siembra con el precio anterior</span></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>        recorrido.append((cantidad, precios[<span class="op">-</span><span class="dv">1</span>]))</span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>        precios.append((<span class="dv">120</span> <span class="op">-</span> cantidad) <span class="op">/</span> <span class="dv">4</span>)      <span class="co"># precio que vacía el mercado</span></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>        recorrido.append((cantidad, precios[<span class="op">-</span><span class="dv">1</span>]))</span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    izq.axhline(<span class="dv">20</span>, color<span class="op">=</span><span class="st">"gray"</span>, linestyle<span class="op">=</span><span class="st">"--"</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>    izq.plot(<span class="bu">range</span>(T <span class="op">+</span> <span class="dv">1</span>), precios, marker<span class="op">=</span><span class="st">"o"</span>, markersize<span class="op">=</span><span class="dv">5</span>, color<span class="op">=</span><span class="st">"#2c3e50"</span>)</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>    izq.scatter([<span class="dv">0</span>], [p0], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>    izq.annotate(<span class="st">"p*"</span>, (T, <span class="dv">20</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">9</span>, <span class="op">-</span><span class="dv">4</span>),</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>                 annotation_clip<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>    izq.set_xticks(<span class="bu">range</span>(T <span class="op">+</span> <span class="dv">1</span>))</span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>    izq.set_xlabel(<span class="st">"Periodo (t)"</span>)</span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>    izq.set_ylabel(<span class="st">"Precio (p)"</span>)</span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>    izq.set_title(<span class="ss">f"</span><span class="sc">{</span>titulo<span class="sc">}</span><span class="ss">: en el tiempo"</span>, fontsize<span class="op">=</span><span class="fl">10.5</span>)</span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>    p <span class="op">=</span> np.linspace(<span class="dv">12</span>, <span class="dv">30</span>, <span class="dv">50</span>)</span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>    der.plot(demanda(p), p, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    der.plot(s <span class="op">*</span> p <span class="op">+</span> c, p, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>    der.annotate(<span class="st">"D"</span>, (demanda(<span class="dv">14</span>), <span class="dv">14</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">6</span>, <span class="dv">3</span>))</span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>    der.annotate(<span class="st">"S"</span>, (s <span class="op">*</span> <span class="dv">28</span> <span class="op">+</span> c, <span class="dv">28</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">6</span>, <span class="op">-</span><span class="dv">5</span>))</span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>    x, y <span class="op">=</span> np.array(recorrido).T</span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>    der.plot(x, y, color<span class="op">=</span><span class="st">"#2c3e50"</span>, linewidth<span class="op">=</span><span class="fl">1.2</span>)</span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">3</span>):                            <span class="co"># sentido del recorrido</span></span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>        medio <span class="op">=</span> ((x[k] <span class="op">+</span> x[k <span class="op">+</span> <span class="dv">1</span>]) <span class="op">/</span> <span class="dv">2</span>, (y[k] <span class="op">+</span> y[k <span class="op">+</span> <span class="dv">1</span>]) <span class="op">/</span> <span class="dv">2</span>)</span>
+<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>        der.annotate(<span class="st">""</span>, xy<span class="op">=</span>medio, xytext<span class="op">=</span>(x[k], y[k]),</span>
+<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a>                     arrowprops<span class="op">=</span><span class="bu">dict</span>(arrowstyle<span class="op">=</span><span class="st">"-&gt;"</span>, color<span class="op">=</span><span class="st">"#2c3e50"</span>,</span>
+<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a>                                     shrinkA<span class="op">=</span><span class="dv">0</span>, shrinkB<span class="op">=</span><span class="dv">0</span>))</span>
+<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a>    der.scatter([x[<span class="dv">0</span>]], [y[<span class="dv">0</span>]], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>    der.set_xlim(<span class="dv">0</span>, <span class="dv">80</span>)</span>
+<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a>    der.set_xlabel(<span class="st">"Cantidad (Q)"</span>)</span>
+<span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a>    der.set_title(<span class="ss">f"</span><span class="sc">{</span>titulo<span class="sc">}</span><span class="ss">: en el plano (Q, p)"</span>, fontsize<span class="op">=</span><span class="fl">10.5</span>)</span>
+<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax <span class="kw">in</span> axes.flat:</span>
+<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(<span class="dv">12</span>, <span class="dv">30</span>)</span>
+<span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a>    ax.set_yticks([<span class="dv">15</span>, <span class="dv">20</span>, <span class="dv">25</span>, <span class="dv">30</span>])</span>
+<span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-telarana" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-telarana-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="02-oferta-demanda-equilibrio-mercado_files/figure-html/fig-telarana-output-1.png" width="567" height="585" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-telarana-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: Modelo de la telaraña. A la izquierda, el precio en cada periodo; a la derecha, el recorrido en el plano precio-cantidad, que empieza en el punto negro. Arriba, el mercado del ejemplo converge; abajo, con una oferta más sensible al precio, diverge
+</figcaption>
+</figure>
 </div>
 </div>
 </div>
+<p>El recorrido de la derecha se lee en dos pasos. En horizontal, hasta la oferta: los agricultores deciden cuánto producir con el último precio. En vertical, hasta la demanda: esa cosecha se vende al precio que los compradores aceptan pagar. Al repetirlos se dibuja la telaraña.</p>
+<p>El modelo supone que los productores esperan siempre que se repita el último precio, aunque se equivoquen cada año. Si aprenden de sus errores o pueden almacenar la cosecha, las oscilaciones se reducen.</p>
 </section>
 <section id="qué-tiene-de-especial-el-equilibrio" class="level3">
 <h3 class="anchored" data-anchor-id="qué-tiene-de-especial-el-equilibrio">Qué tiene de especial el equilibrio</h3>
@@ -991,47 +1080,47 @@ W'(Q^*) = p_D(Q^*) - p_S(Q^*) = 0
 </tbody>
 </table>
 <p>Si solo se mueve la demanda, precio y cantidad van <strong>en el mismo sentido</strong>. Si solo se mueve la oferta, van <strong>en sentidos opuestos</strong>. Si se mueven las dos, uno de los efectos queda indeterminado: cuando ambas aumentan, la cantidad sube seguro, pero el precio depende de cuál se mueva más.</p>
-<div id="cell-fig-estatica" class="cell" data-execution_count="3">
+<div id="cell-fig-estatica" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>Q <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">120</span>, <span class="dv">200</span>)</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.6</span>), sharey<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> axes[<span class="dv">0</span>]</span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, <span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, <span class="fl">37.5</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, Q <span class="op">/</span> <span class="dv">2</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>ax.scatter([<span class="dv">40</span>, <span class="dv">50</span>], [<span class="dv">20</span>, <span class="dv">25</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>, s<span class="op">=</span><span class="dv">25</span>)</span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E"</span>, (<span class="dv">40</span>, <span class="dv">20</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">4</span>, <span class="op">-</span><span class="dv">14</span>))</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E'"</span>, (<span class="dv">50</span>, <span class="dv">25</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="dv">7</span>))</span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"D"</span>, (<span class="dv">100</span>, <span class="dv">5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">4</span>, <span class="op">-</span><span class="dv">13</span>))</span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"D'"</span>, (<span class="dv">100</span>, <span class="fl">12.5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">5</span>))</span>
-<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S"</span>, (<span class="dv">70</span>, <span class="dv">35</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">5</span>, <span class="op">-</span><span class="dv">6</span>))</span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Aumenta la demanda"</span>, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">"Precio (p)"</span>)</span>
-<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> axes[<span class="dv">1</span>]</span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, <span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
-<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, Q <span class="op">/</span> <span class="dv">2</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>ax.scatter([<span class="dv">40</span>, <span class="dv">60</span>], [<span class="dv">20</span>, <span class="dv">15</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>, s<span class="op">=</span><span class="dv">25</span>)</span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E"</span>, (<span class="dv">40</span>, <span class="dv">20</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="dv">7</span>))</span>
-<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E'"</span>, (<span class="dv">60</span>, <span class="dv">15</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="dv">7</span>))</span>
-<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"D"</span>, (<span class="dv">100</span>, <span class="dv">5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">4</span>, <span class="op">-</span><span class="dv">13</span>))</span>
-<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S"</span>, (<span class="dv">70</span>, <span class="dv">35</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">5</span>, <span class="op">-</span><span class="dv">6</span>))</span>
-<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S'"</span>, (<span class="dv">105</span>, <span class="fl">26.25</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">2</span>, <span class="op">-</span><span class="dv">14</span>))</span>
-<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Aumenta la oferta"</span>, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
-<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax <span class="kw">in</span> axes:</span>
-<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">"Cantidad (Q)"</span>)</span>
-<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(<span class="dv">0</span>, <span class="dv">120</span>)</span>
-<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>    ax.set_xticks([<span class="dv">0</span>, <span class="dv">25</span>, <span class="dv">50</span>, <span class="dv">75</span>, <span class="dv">100</span>])</span>
-<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(<span class="dv">0</span>, <span class="dv">38</span>)</span>
-<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
-<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>Q <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">120</span>, <span class="dv">200</span>)</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>fig, axes <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.6</span>), sharey<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> axes[<span class="dv">0</span>]</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, <span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, <span class="fl">37.5</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, Q <span class="op">/</span> <span class="dv">2</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>ax.scatter([<span class="dv">40</span>, <span class="dv">50</span>], [<span class="dv">20</span>, <span class="dv">25</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>, s<span class="op">=</span><span class="dv">25</span>)</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E"</span>, (<span class="dv">40</span>, <span class="dv">20</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">4</span>, <span class="op">-</span><span class="dv">14</span>))</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E'"</span>, (<span class="dv">50</span>, <span class="dv">25</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="dv">7</span>))</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"D"</span>, (<span class="dv">100</span>, <span class="dv">5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">4</span>, <span class="op">-</span><span class="dv">13</span>))</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"D'"</span>, (<span class="dv">100</span>, <span class="fl">12.5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">5</span>))</span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S"</span>, (<span class="dv">70</span>, <span class="dv">35</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">5</span>, <span class="op">-</span><span class="dv">6</span>))</span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Aumenta la demanda"</span>, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>ax.set_ylabel(<span class="st">"Precio (p)"</span>)</span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>ax <span class="op">=</span> axes[<span class="dv">1</span>]</span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, <span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, Q <span class="op">/</span> <span class="dv">2</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>ax.plot(Q, Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#c0392b"</span>, linewidth<span class="op">=</span><span class="dv">2</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>ax.scatter([<span class="dv">40</span>, <span class="dv">60</span>], [<span class="dv">20</span>, <span class="dv">15</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>, s<span class="op">=</span><span class="dv">25</span>)</span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E"</span>, (<span class="dv">40</span>, <span class="dv">20</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="dv">7</span>))</span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"E'"</span>, (<span class="dv">60</span>, <span class="dv">15</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">3</span>, <span class="dv">7</span>))</span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"D"</span>, (<span class="dv">100</span>, <span class="dv">5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="op">-</span><span class="dv">4</span>, <span class="op">-</span><span class="dv">13</span>))</span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S"</span>, (<span class="dv">70</span>, <span class="dv">35</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">5</span>, <span class="op">-</span><span class="dv">6</span>))</span>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a>ax.annotate(<span class="st">"S'"</span>, (<span class="dv">105</span>, <span class="fl">26.25</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">2</span>, <span class="op">-</span><span class="dv">14</span>))</span>
+<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Aumenta la oferta"</span>, fontsize<span class="op">=</span><span class="dv">11</span>)</span>
+<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ax <span class="kw">in</span> axes:</span>
+<span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>    ax.set_xlabel(<span class="st">"Cantidad (Q)"</span>)</span>
+<span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(<span class="dv">0</span>, <span class="dv">120</span>)</span>
+<span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a>    ax.set_xticks([<span class="dv">0</span>, <span class="dv">25</span>, <span class="dv">50</span>, <span class="dv">75</span>, <span class="dv">100</span>])</span>
+<span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(<span class="dv">0</span>, <span class="dv">38</span>)</span>
+<span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-display">
 <div id="fig-estatica" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1040,7 +1129,7 @@ W'(Q^*) = p_D(Q^*) - p_S(Q^*) = 0
 <img src="02-oferta-demanda-equilibrio-mercado_files/figure-html/fig-estatica-output-1.png" width="567" height="336" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-estatica-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad. Derecha: un aumento de la oferta baja el precio y sube la cantidad
+Figura&nbsp;4: Izquierda: un aumento de la demanda sube el precio y la cantidad. Derecha: un aumento de la oferta baja el precio y sube la cantidad
 </figcaption>
 </figure>
 </div>
@@ -1057,7 +1146,7 @@ D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
 <p><span id="eq-estatica"><span class="math display">\[
 \frac{dp^*}{da} = \frac{D_a}{S_p - D_p}, \qquad
 \frac{dQ^*}{da} = S_p\,\frac{dp^*}{da}
-\tag{3}\]</span></span></p>
+\tag{4}\]</span></span></p>
 <p>Como <span class="math inline">\(S_p - D_p &gt; 0\)</span>, el precio se mueve en el sentido en que se desplaza la demanda. Cuanto más responden al precio compradores y vendedores, menos tiene que cambiar.</p>
 <p>Si <span class="math inline">\(b\)</span> desplaza la oferta, el mismo cálculo da <span class="math inline">\(dp^*/db = -S_b/(S_p - D_p)\)</span>, con el signo contrario.</p>
 <p><strong>Ejemplo con la demanda.</strong> La renta sube de 1000 a 1200. Como <span class="math inline">\(D_m = 0{,}03\)</span>,</p>
@@ -1068,7 +1157,7 @@ D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
 <p>El nuevo equilibrio es <span class="math inline">\(p^* = 21\)</span> y <span class="math inline">\(Q^* = 42\)</span>. La demanda se desplazó 6 unidades, pero la cantidad solo creció 2: el alza del precio frenó las otras 4.</p>
 <p><strong>Ejemplo con la oferta.</strong> Una mejora reduce el coste <span class="math inline">\(w\)</span> de 10 a 5. La oferta pasa a ser <span class="math inline">\(4p\)</span> y el equilibrio, <span class="math inline">\(p^* = 15\)</span> y <span class="math inline">\(Q^* = 60\)</span>. Aquí la derivada en el punto inicial habría predicho una bajada de solo 3,3 euros, no de 5. La oferta no es lineal en <span class="math inline">\(w\)</span>, y <strong>una derivada solo es fiable para cambios pequeños</strong>.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1077,7 +1166,7 @@ D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Los precios y las cantidades que observamos son equilibrios, puntos donde se cruzan dos curvas que se mueven a la vez. Si los unimos con una línea, no obtenemos ni la demanda ni la oferta. Para trazar la demanda hace falta algo que mueva <strong>solo la oferta</strong>, como una helada que arruina una cosecha. Es el <strong>problema de identificación</strong>, y ese factor que mueve una sola curva se llama <em>variable instrumental</em>.</p>
 </div>
@@ -1152,7 +1241,7 @@ D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
 \]</span></p>
 <p>Va de 0, cuando el precio es cero, a <span class="math inline">\(-\infty\)</span>, cuando se acerca a 30. Vale <span class="math inline">\(-1\)</span> en el punto medio, <span class="math inline">\(p = 15\)</span>. Para que la elasticidad sea constante, la demanda debe tener la forma <span class="math inline">\(Q = A\,p^{-\eta}\)</span>. En ese caso <span class="math inline">\(\ln Q = \ln A - \eta \ln p\)</span>, y <span class="math inline">\(-\eta\)</span> es la pendiente de una recta en logaritmos. De ahí que sea habitual estimar elasticidades con regresiones en logaritmos.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1161,7 +1250,7 @@ D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Si el precio sube de 20 a 22, la cantidad baja de 40 a 32. Tomando como base el punto de partida, la elasticidad es <span class="math inline">\(-20\,\%/10\,\% = -2\)</span>. Haciendo el camino inverso sale <span class="math inline">\({25\,\%/(-9{,}1\,\%)} = -2{,}75\)</span>. Para que no dependa del sentido, se usan los valores medios:</p>
 <p><span class="math display">\[
@@ -1177,44 +1266,44 @@ D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
 <p>¿Conviene subir el precio? El ingreso es <span class="math inline">\(I(p) = p\,Q_D(p)\)</span>. Por la regla del producto:</p>
 <p><span id="eq-ingreso"><span class="math display">\[
 \frac{dI}{dp} = Q_D + p\,\frac{dQ_D}{dp} = Q_D\,(1 + \varepsilon_D)
-\tag{4}\]</span></span></p>
+\tag{5}\]</span></span></p>
 <ul>
 <li><strong>Demanda inelástica</strong> (<span class="math inline">\(\lvert\varepsilon_D\rvert &lt; 1\)</span>): subir el precio <strong>aumenta</strong> el ingreso.</li>
 <li><strong>Demanda elástica</strong> (<span class="math inline">\(\lvert\varepsilon_D\rvert &gt; 1\)</span>): subir el precio lo <strong>reduce</strong>.</li>
 <li>El ingreso es máximo donde <span class="math inline">\(\lvert\varepsilon_D\rvert = 1\)</span>.</li>
 </ul>
 <p>En el ejemplo, el ingreso es <span class="math inline">\(120p - 4p^2\)</span>. Con <span class="math inline">\(p = 20\)</span> vale 800 y su derivada es <span class="math inline">\(40\,(1-2) = -40\)</span>: subir el precio lo reduciría. El máximo, 900, está en <span class="math inline">\(p = 15\)</span>.</p>
-<div id="cell-fig-ingreso" class="cell" data-execution_count="4">
+<div id="cell-fig-ingreso" class="cell" data-execution_count="5">
 <details class="code-fold">
 <summary>Código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>Q <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">120</span>, <span class="dv">200</span>)</span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>fig, (a1, a2) <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">1</span>, figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="dv">6</span>), sharex<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>a1.plot(Q, <span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>a1.scatter([<span class="dv">60</span>], [<span class="dv">15</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>a1.annotate(<span class="st">"|ε| = 1"</span>, (<span class="dv">60</span>, <span class="dv">15</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">8</span>, <span class="dv">6</span>))</span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>a1.annotate(<span class="st">"elástica: |ε| &gt; 1"</span>, (<span class="dv">24</span>, <span class="dv">24</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">8</span>, <span class="dv">6</span>))</span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>a1.annotate(<span class="st">"inelástica: |ε| &lt; 1"</span>, (<span class="dv">86</span>, <span class="fl">8.5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">4</span>, <span class="dv">6</span>))</span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>a1.set_ylabel(<span class="st">"Precio (p)"</span>)</span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>a1.set_ylim(<span class="dv">0</span>, <span class="dv">34</span>)</span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>a1.set_title(<span class="st">"Elasticidad a lo largo de una demanda lineal"</span>)</span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>a2.plot(Q, (<span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>) <span class="op">*</span> Q, color<span class="op">=</span><span class="st">"#2c3e50"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
-<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>a2.scatter([<span class="dv">60</span>], [<span class="dv">900</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
-<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>a2.annotate(<span class="st">"ingreso máximo: 900"</span>, (<span class="dv">60</span>, <span class="dv">900</span>), ha<span class="op">=</span><span class="st">"center"</span>,</span>
-<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>            textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">9</span>))</span>
-<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>a2.set_ylabel(<span class="st">"Ingreso total"</span>)</span>
-<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>a2.set_xlabel(<span class="st">"Cantidad (Q)"</span>)</span>
-<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>a2.set_ylim(<span class="dv">0</span>, <span class="dv">1080</span>)</span>
-<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>a2.set_xlim(<span class="dv">0</span>, <span class="dv">120</span>)</span>
-<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> a <span class="kw">in</span> (a1, a2):</span>
-<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>    a.axvline(<span class="dv">60</span>, color<span class="op">=</span><span class="st">"gray"</span>, linestyle<span class="op">=</span><span class="st">"--"</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
-<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
-<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>Q <span class="op">=</span> np.linspace(<span class="dv">0</span>, <span class="dv">120</span>, <span class="dv">200</span>)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>fig, (a1, a2) <span class="op">=</span> plt.subplots(<span class="dv">2</span>, <span class="dv">1</span>, figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="dv">6</span>), sharex<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>a1.plot(Q, <span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>, color<span class="op">=</span><span class="st">"#2980b9"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>a1.scatter([<span class="dv">60</span>], [<span class="dv">15</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>a1.annotate(<span class="st">"|ε| = 1"</span>, (<span class="dv">60</span>, <span class="dv">15</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">8</span>, <span class="dv">6</span>))</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>a1.annotate(<span class="st">"elástica: |ε| &gt; 1"</span>, (<span class="dv">24</span>, <span class="dv">24</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">8</span>, <span class="dv">6</span>))</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>a1.annotate(<span class="st">"inelástica: |ε| &lt; 1"</span>, (<span class="dv">86</span>, <span class="fl">8.5</span>), textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">4</span>, <span class="dv">6</span>))</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>a1.set_ylabel(<span class="st">"Precio (p)"</span>)</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>a1.set_ylim(<span class="dv">0</span>, <span class="dv">34</span>)</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>a1.set_title(<span class="st">"Elasticidad a lo largo de una demanda lineal"</span>)</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>a2.plot(Q, (<span class="dv">30</span> <span class="op">-</span> Q <span class="op">/</span> <span class="dv">4</span>) <span class="op">*</span> Q, color<span class="op">=</span><span class="st">"#2c3e50"</span>, linewidth<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>a2.scatter([<span class="dv">60</span>], [<span class="dv">900</span>], color<span class="op">=</span><span class="st">"black"</span>, zorder<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>a2.annotate(<span class="st">"ingreso máximo: 900"</span>, (<span class="dv">60</span>, <span class="dv">900</span>), ha<span class="op">=</span><span class="st">"center"</span>,</span>
+<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>            textcoords<span class="op">=</span><span class="st">"offset points"</span>, xytext<span class="op">=</span>(<span class="dv">0</span>, <span class="dv">9</span>))</span>
+<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>a2.set_ylabel(<span class="st">"Ingreso total"</span>)</span>
+<span id="cb5-21"><a href="#cb5-21" aria-hidden="true" tabindex="-1"></a>a2.set_xlabel(<span class="st">"Cantidad (Q)"</span>)</span>
+<span id="cb5-22"><a href="#cb5-22" aria-hidden="true" tabindex="-1"></a>a2.set_ylim(<span class="dv">0</span>, <span class="dv">1080</span>)</span>
+<span id="cb5-23"><a href="#cb5-23" aria-hidden="true" tabindex="-1"></a>a2.set_xlim(<span class="dv">0</span>, <span class="dv">120</span>)</span>
+<span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-25"><a href="#cb5-25" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> a <span class="kw">in</span> (a1, a2):</span>
+<span id="cb5-26"><a href="#cb5-26" aria-hidden="true" tabindex="-1"></a>    a.axvline(<span class="dv">60</span>, color<span class="op">=</span><span class="st">"gray"</span>, linestyle<span class="op">=</span><span class="st">"--"</span>, linewidth<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb5-27"><a href="#cb5-27" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb5-28"><a href="#cb5-28" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-display">
 <div id="fig-ingreso" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1223,13 +1312,13 @@ D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
 <img src="02-oferta-demanda-equilibrio-mercado_files/figure-html/fig-ingreso-output-1.png" width="569" height="566" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ingreso-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El máximo coincide con la elasticidad unitaria
+Figura&nbsp;5: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El máximo coincide con la elasticidad unitaria
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Maximizar el ingreso no es maximizar el beneficio, porque producir cuesta. Aun así, la <a href="#eq-ingreso" class="quarto-xref">Ecuación&nbsp;4</a> explica una paradoja: una mala cosecha puede <strong>aumentar</strong> los ingresos del conjunto de los agricultores. Si la demanda es inelástica, el precio sube más de lo que baja la cantidad.</p>
+<p>Maximizar el ingreso no es maximizar el beneficio, porque producir cuesta. Aun así, la <a href="#eq-ingreso" class="quarto-xref">Ecuación&nbsp;5</a> explica una paradoja: una mala cosecha puede <strong>aumentar</strong> los ingresos del conjunto de los agricultores. Si la demanda es inelástica, el precio sube más de lo que baja la cantidad.</p>
 </section>
 <section id="elasticidad-precio-de-la-oferta" class="level3">
 <h3 class="anchored" data-anchor-id="elasticidad-precio-de-la-oferta">Elasticidad-precio de la oferta</h3>
@@ -1307,7 +1396,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
 \]</span></p>
 <p>Es un bien normal, de primera necesidad, y el otro es un sustitutivo.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1316,7 +1405,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Si todos los precios y la renta se duplican, el consumidor puede comprar exactamente lo mismo que antes, así que su demanda no cambia: es homogénea de grado cero. Por el teorema de Euler:</p>
 <p><span class="math display">\[
@@ -1332,7 +1421,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
 <h2 class="anchored" data-anchor-id="qué-más-se-deduce-de-las-elasticidades">6. Qué más se deduce de las elasticidades</h2>
 <section id="predecir-cambios-sin-conocer-las-curvas" class="level3">
 <h3 class="anchored" data-anchor-id="predecir-cambios-sin-conocer-las-curvas">Predecir cambios sin conocer las curvas</h3>
-<p>La <a href="#eq-estatica" class="quarto-xref">Ecuación&nbsp;3</a> se puede escribir en porcentajes. Si la demanda se desplaza un <span class="math inline">\({\delta\,\%}\)</span> a cada precio:</p>
+<p>La <a href="#eq-estatica" class="quarto-xref">Ecuación&nbsp;4</a> se puede escribir en porcentajes. Si la demanda se desplaza un <span class="math inline">\({\delta\,\%}\)</span> a cada precio:</p>
 <p><span class="math display">\[
 \%\Delta p^* \approx \frac{\delta}{\varepsilon_S + \lvert\varepsilon_D\rvert}, \qquad
 \%\Delta Q^* \approx \frac{\varepsilon_S\,\delta}{\varepsilon_S + \lvert\varepsilon_D\rvert}

@@ -1,9 +1,5 @@
 [
   {
-    "listing": "/ciencia/politica-cientifica/index.html",
-    "items": []
-  },
-  {
     "listing": "/economia/microeconomia/index.html",
     "items": [
       "/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html",
@@ -23,18 +19,22 @@
     ]
   },
   {
+    "listing": "/ciencia/politica-cientifica/index.html",
+    "items": []
+  },
+  {
+    "listing": "/ciencia/impacto-economico-ciencia/index.html",
+    "items": [
+      "/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html",
+      "/ciencia/impacto-economico-ciencia/02-id-empresarial-ventaja-competitiva.html"
+    ]
+  },
+  {
     "listing": "/economia/premios-nobel/index.html",
     "items": []
   },
   {
     "listing": "/economia/macroeconomia/index.html",
     "items": []
-  },
-  {
-    "listing": "/ciencia/impacto-economico-ciencia/index.html",
-    "items": [
-      "/ciencia/impacto-economico-ciencia/02-id-empresarial-ventaja-competitiva.html",
-      "/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html"
-    ]
   }
 ]

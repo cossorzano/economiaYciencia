@@ -10,7 +10,7 @@
 <atom:link href="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Wed, 30 Dec 2026 06:12:28 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:28:18 GMT</lastBuildDate>
 <item>
   <title>Fundamentos y conceptos básicos</title>
   <link>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</link>
@@ -902,7 +902,7 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/01-fundamentos-y-conceptos-basicos.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Oferta, demanda y equilibrio de mercado</title>
@@ -984,11 +984,18 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
 <li>Si cambia <strong>cualquier otro factor</strong>, cambia la <em>demanda</em>: se mueve la curva entera.</li>
 </ul>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 15%">
+<col style="width: 19%">
+<col style="width: 39%">
+</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Factor</th>
 <th style="text-align: left;">Cambio</th>
 <th style="text-align: left;">Efecto sobre la demanda</th>
+<th style="text-align: left;">Ejemplo</th>
 </tr>
 </thead>
 <tbody>
@@ -996,39 +1003,47 @@ Figura&nbsp;3: El coste marginal corta al coste variable medio y al coste medio 
 <td style="text-align: left;">Renta, bien normal</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Restaurantes, viajes, ropa de marca</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Renta, bien inferior</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">disminuye</td>
+<td style="text-align: left;">Marcas blancas, autobús interurbano, muebles de segunda mano</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Precio de un sustitutivo</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Sube la mantequilla: más margarina. Sube el tren: más autobús</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Precio de un complementario</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">disminuye</td>
+<td style="text-align: left;">Suben las impresoras: menos tinta. Sube la gasolina: menos coches de gran consumo</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Gustos</td>
 <td style="text-align: left;">más favorables</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Bebidas vegetales, ropa que se pone de moda</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Precio futuro esperado</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta hoy</td>
+<td style="text-align: left;">Llenar el depósito antes de una subida anunciada; adelantar la compra de una vivienda</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Número de compradores</td>
 <td style="text-align: left;">sube</td>
 <td style="text-align: left;">aumenta</td>
+<td style="text-align: left;">Alquileres en una ciudad que crece; helados en un pueblo de playa en agosto</td>
 </tr>
 </tbody>
 </table>
+<p>Los ejemplos de bienes normales e inferiores son orientativos: un mismo producto puede ser normal para unas personas e inferior para otras, según su renta.</p>
 <p><strong>Ejemplo.</strong> Supón que detrás de los 120 de nuestra demanda hay una renta <img src="https://latex.codecogs.com/png.latex?m%20=%201000"> y un sustitutivo con precio <img src="https://latex.codecogs.com/png.latex?p_z%20=%2020">:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0AQ_D%20=%2080%20-%204p%20+%200%7B,%7D03%5C,m%20+%200%7B,%7D5%5C,p_z%0A"></p>
 <p>Si la renta sube a 1200, la demanda pasa a ser <img src="https://latex.codecogs.com/png.latex?126%20-%204p">: 6 unidades más a cada precio.</p>
@@ -1714,24 +1729,471 @@ Figura&nbsp;2: Equilibrio de mercado. Por encima de 20 sobra producto; por debaj
 <p>Con curvas lineales, la solución es:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0Ap(t)%20=%20p%5E*%20+%20(p_0%20-%20p%5E*)%5C,e%5E%7B-k%5C,(Q_S'%20-%20Q_D')%5C,t%7D%0A"></p>
 <p>La distancia al equilibrio se reduce con el tiempo siempre que <img src="https://latex.codecogs.com/png.latex?Q_S'%20%3E%20Q_D'">, como ocurre con pendientes normales. El equilibrio es <strong>estable</strong>.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>Cuando producir lleva tiempo: el modelo de la telaraña
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>En la agricultura se decide cuánto sembrar mirando el precio de hoy, pero se vende al de la próxima cosecha. Entonces <img src="https://latex.codecogs.com/png.latex?Q_D(p_t)%20=%20Q_S(p_%7Bt-1%7D)">. En el ejemplo, <img src="https://latex.codecogs.com/png.latex?120%20-%204p_t%20=%202p_%7Bt-1%7D">, y la desviación respecto al equilibrio sigue la regla</p>
+</section>
+<section id="cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña" class="level3">
+<h3 class="anchored" data-anchor-id="cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña">Cuando producir lleva tiempo: el modelo de la telaraña</h3>
+<p>El ajuste anterior supone que la producción responde al momento. En la agricultura no es así: se decide cuánto sembrar mirando el precio de hoy, pero se vende al de la próxima cosecha. Entonces:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AQ_D(p_t)%20=%20Q_S(p_%7Bt-1%7D)%0A"></p>
+<p>En el ejemplo, <img src="https://latex.codecogs.com/png.latex?120%20-%204p_t%20=%202p_%7Bt-1%7D">, y la desviación respecto al equilibrio sigue la regla:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0Ap_t%20-%2020%20=%20-%5Ctfrac%7B1%7D%7B2%7D%5C,(p_%7Bt-1%7D%20-%2020)%0A"></p>
-<p>Partiendo de 26, el precio pasa por 17, 21,5, 19,25… Oscila, pero converge. En general, el factor es <img src="https://latex.codecogs.com/png.latex?-Q_S'/%7CQ_D'%7C">. Si la oferta responde al precio más que la demanda, las oscilaciones crecen y el mercado se aleja del equilibrio.</p>
+<p>Partiendo de 26, el precio pasa por 17, 21,5, 19,25… El signo negativo hace que oscile: un precio alto lleva a sembrar mucho, la cosecha siguiente es abundante y el precio se hunde. Como el factor es menor que 1 en valor absoluto, cada oscilación es la mitad que la anterior y el mercado <strong>converge</strong>.</p>
+<p>En general, con curvas lineales, si <img src="https://latex.codecogs.com/png.latex?p_0"> es el precio inicial:</p>
+<p><span id="eq-telarana"><img src="https://latex.codecogs.com/png.latex?%0Ap_t%20=%20p%5E*%20+%20(p_0%20-%20p%5E*)%5Cleft(-%5Cfrac%7BQ_S'%7D%7B%5Clvert%20Q_D'%5Crvert%7D%5Cright)%5E%7Bt%7D%0A%5Ctag%7B3%7D"></span></p>
+<ul>
+<li>Si <img src="https://latex.codecogs.com/png.latex?Q_S'%20%3C%20%5Clvert%20Q_D'%5Crvert">, las oscilaciones se amortiguan.</li>
+<li>Si <img src="https://latex.codecogs.com/png.latex?Q_S'%20=%20%5Clvert%20Q_D'%5Crvert">, se repiten siempre con la misma amplitud.</li>
+<li>Si <img src="https://latex.codecogs.com/png.latex?Q_S'%20%3E%20%5Clvert%20Q_D'%5Crvert">, crecen y el mercado <strong>se aleja</strong> del equilibrio.</li>
+</ul>
+<p>La Figura&nbsp;3 compara el ejemplo con otro mercado que tiene la misma demanda y el mismo equilibrio, pero una oferta más sensible al precio, <img src="https://latex.codecogs.com/png.latex?Q_S%20=%205p%20-%2060">. Su factor es <img src="https://latex.codecogs.com/png.latex?-5/4">: partiendo de 22, el precio pasa por 17,5, 23,1, 16,1…</p>
+<div id="cell-fig-telarana" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> np</span>
+<span id="cb3-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb3-3"></span>
+<span id="cb3-4"><span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">def</span> demanda(p):</span>
+<span id="cb3-5">    <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">return</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">120</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> p</span>
+<span id="cb3-6"></span>
+<span id="cb3-7"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># (título, pendiente de la oferta, término independiente, precio inicial)</span></span>
+<span id="cb3-8">casos <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Converge"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">26</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Diverge"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">60</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">22</span>)]</span>
+<span id="cb3-9">T <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span></span>
+<span id="cb3-10"></span>
+<span id="cb3-11">fig, axes <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6.2</span>))</span>
+<span id="cb3-12"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> (titulo, s, c, p0), (izq, der) <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">zip</span>(casos, axes):</span>
+<span id="cb3-13">    precios <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [p0]</span>
+<span id="cb3-14">    recorrido <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [(demanda(p0), p0)]</span>
+<span id="cb3-15">    <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> _ <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(T):</span>
+<span id="cb3-16">        cantidad <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> s <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> precios[<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> c            <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># se siembra con el precio anterior</span></span>
+<span id="cb3-17">        recorrido.append((cantidad, precios[<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]))</span>
+<span id="cb3-18">        precios.append((<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">120</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> cantidad) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>)      <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># precio que vacía el mercado</span></span>
+<span id="cb3-19">        recorrido.append((cantidad, precios[<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]))</span>
+<span id="cb3-20"></span>
+<span id="cb3-21">    izq.axhline(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"gray"</span>, linestyle<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"--"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>)</span>
+<span id="cb3-22">    izq.plot(<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(T <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), precios, marker<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"o"</span>, markersize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2c3e50"</span>)</span>
+<span id="cb3-23">    izq.scatter([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>], [p0], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"black"</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>)</span>
+<span id="cb3-24">    izq.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"p*"</span>, (T, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>),</span>
+<span id="cb3-25">                 annotation_clip<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb3-26">    izq.set_xticks(<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(T <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>))</span>
+<span id="cb3-27">    izq.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Periodo (t)"</span>)</span>
+<span id="cb3-28">    izq.set_ylabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Precio (p)"</span>)</span>
+<span id="cb3-29">    izq.set_title(<span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>titulo<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">: en el tiempo"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10.5</span>)</span>
+<span id="cb3-30"></span>
+<span id="cb3-31">    p <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.linspace(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">12</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">30</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">50</span>)</span>
+<span id="cb3-32">    der.plot(demanda(p), p, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2980b9"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb3-33">    der.plot(s <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> p <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> c, p, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c0392b"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb3-34">    der.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"D"</span>, (demanda(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">14</span>), <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">14</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>))</span>
+<span id="cb3-35">    der.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"S"</span>, (s <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">28</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> c, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">28</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>))</span>
+<span id="cb3-36">    x, y <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.array(recorrido).T</span>
+<span id="cb3-37">    der.plot(x, y, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2c3e50"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.2</span>)</span>
+<span id="cb3-38">    <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> k <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>):                            <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># sentido del recorrido</span></span>
+<span id="cb3-39">        medio <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> ((x[k] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> x[k <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, (y[k] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> y[k <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb3-40">        der.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">""</span>, xy<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>medio, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(x[k], y[k]),</span>
+<span id="cb3-41">                     arrowprops<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">dict</span>(arrowstyle<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"-&gt;"</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2c3e50"</span>,</span>
+<span id="cb3-42">                                     shrinkA<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, shrinkB<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>))</span>
+<span id="cb3-43">    der.scatter([x[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>]], [y[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>]], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"black"</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>)</span>
+<span id="cb3-44">    der.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">80</span>)</span>
+<span id="cb3-45">    der.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Cantidad (Q)"</span>)</span>
+<span id="cb3-46">    der.set_title(<span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>titulo<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">: en el plano (Q, p)"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10.5</span>)</span>
+<span id="cb3-47"></span>
+<span id="cb3-48"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> ax <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> axes.flat:</span>
+<span id="cb3-49">    ax.set_ylim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">12</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">30</span>)</span>
+<span id="cb3-50">    ax.set_yticks([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">15</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">25</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">30</span>])</span>
+<span id="cb3-51">plt.tight_layout()</span>
+<span id="cb3-52">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-telarana" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-telarana-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado_files/figure-html/fig-telarana-output-1.png" width="567" height="585" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-telarana-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: Modelo de la telaraña. A la izquierda, el precio en cada periodo; a la derecha, el recorrido en el plano precio-cantidad, que empieza en el punto negro. Arriba, el mercado del ejemplo converge; abajo, con una oferta más sensible al precio, diverge
+</figcaption>
+</figure>
 </div>
 </div>
 </div>
+<p>El recorrido de la derecha se lee en dos pasos. En horizontal, hasta la oferta: los agricultores deciden cuánto producir con el último precio. En vertical, hasta la demanda: esa cosecha se vende al precio que los compradores aceptan pagar. Al repetirlos se dibuja la telaraña.</p>
+<p>El modelo supone que los productores esperan siempre que se repita el último precio, aunque se equivoquen cada año. Si aprenden de sus errores o pueden almacenar la cosecha, las oscilaciones se reducen.</p>
 </section>
 <section id="qué-tiene-de-especial-el-equilibrio" class="level3">
 <h3 class="anchored" data-anchor-id="qué-tiene-de-especial-el-equilibrio">Qué tiene de especial el equilibrio</h3>
@@ -1781,21 +2243,21 @@ Figura&nbsp;2: Equilibrio de mercado. Por encima de 20 sobra producto; por debaj
 </tbody>
 </table>
 <p>Si solo se mueve la demanda, precio y cantidad van <strong>en el mismo sentido</strong>. Si solo se mueve la oferta, van <strong>en sentidos opuestos</strong>. Si se mueven las dos, uno de los efectos queda indeterminado: cuando ambas aumentan, la cantidad sube seguro, pero el precio depende de cuál se mueva más.</p>
-<div id="cell-fig-estatica" class="cell" data-execution_count="3">
+<div id="cell-fig-estatica" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><span class="im" style="color: #00769E;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">as</span> np</span>
-<span id="cb3-2"><span class="im" style="color: #00769E;
+<span id="cb4-2"><span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">as</span> plt</span>
-<span id="cb3-3"></span>
-<span id="cb3-4">Q <span class="op" style="color: #5E5E5E;
+<span id="cb4-3"></span>
+<span id="cb4-4">Q <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> np.linspace(<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1804,7 +2266,7 @@ background-color: null;
 font-style: inherit;">120</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">200</span>)</span>
-<span id="cb3-5">fig, axes <span class="op" style="color: #5E5E5E;
+<span id="cb4-5">fig, axes <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> plt.subplots(<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1821,13 +2283,13 @@ background-color: null;
 font-style: inherit;">=</span><span class="va" style="color: #111111;
 background-color: null;
 font-style: inherit;">True</span>)</span>
-<span id="cb3-6"></span>
-<span id="cb3-7">ax <span class="op" style="color: #5E5E5E;
+<span id="cb4-6"></span>
+<span id="cb4-7">ax <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> axes[<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">0</span>]</span>
-<span id="cb3-8">ax.plot(Q, <span class="dv" style="color: #AD0000;
+<span id="cb4-8">ax.plot(Q, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">30</span> <span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -1844,7 +2306,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">2</span>)</span>
-<span id="cb3-9">ax.plot(Q, <span class="fl" style="color: #AD0000;
+<span id="cb4-9">ax.plot(Q, <span class="fl" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">37.5</span> <span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -1865,7 +2327,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"--"</span>)</span>
-<span id="cb3-10">ax.plot(Q, Q <span class="op" style="color: #5E5E5E;
+<span id="cb4-10">ax.plot(Q, Q <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1878,7 +2340,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">2</span>)</span>
-<span id="cb3-11">ax.scatter([<span class="dv" style="color: #AD0000;
+<span id="cb4-11">ax.scatter([<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">40</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1899,7 +2361,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">25</span>)</span>
-<span id="cb3-12">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-12">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"E"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1920,7 +2382,7 @@ background-color: null;
 font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">14</span>))</span>
-<span id="cb3-13">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-13">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"E'"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1939,7 +2401,7 @@ background-color: null;
 font-style: inherit;">3</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">7</span>))</span>
-<span id="cb3-14">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-14">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"D"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1960,7 +2422,7 @@ background-color: null;
 font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">13</span>))</span>
-<span id="cb3-15">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-15">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"D'"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1977,7 +2439,7 @@ background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">5</span>))</span>
-<span id="cb3-16">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-16">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"S"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -1996,23 +2458,23 @@ background-color: null;
 font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">6</span>))</span>
-<span id="cb3-17">ax.set_title(<span class="st" style="color: #20794D;
+<span id="cb4-17">ax.set_title(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Aumenta la demanda"</span>, fontsize<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">11</span>)</span>
-<span id="cb3-18">ax.set_ylabel(<span class="st" style="color: #20794D;
+<span id="cb4-18">ax.set_ylabel(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Precio (p)"</span>)</span>
-<span id="cb3-19"></span>
-<span id="cb3-20">ax <span class="op" style="color: #5E5E5E;
+<span id="cb4-19"></span>
+<span id="cb4-20">ax <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> axes[<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">1</span>]</span>
-<span id="cb3-21">ax.plot(Q, <span class="dv" style="color: #AD0000;
+<span id="cb4-21">ax.plot(Q, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">30</span> <span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -2029,7 +2491,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">2</span>)</span>
-<span id="cb3-22">ax.plot(Q, Q <span class="op" style="color: #5E5E5E;
+<span id="cb4-22">ax.plot(Q, Q <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2042,7 +2504,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">2</span>)</span>
-<span id="cb3-23">ax.plot(Q, Q <span class="op" style="color: #5E5E5E;
+<span id="cb4-23">ax.plot(Q, Q <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2059,7 +2521,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"--"</span>)</span>
-<span id="cb3-24">ax.scatter([<span class="dv" style="color: #AD0000;
+<span id="cb4-24">ax.scatter([<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">40</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2080,7 +2542,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">25</span>)</span>
-<span id="cb3-25">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-25">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"E"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2099,7 +2561,7 @@ background-color: null;
 font-style: inherit;">3</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">7</span>))</span>
-<span id="cb3-26">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-26">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"E'"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2118,7 +2580,7 @@ background-color: null;
 font-style: inherit;">3</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">7</span>))</span>
-<span id="cb3-27">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-27">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"D"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2139,7 +2601,7 @@ background-color: null;
 font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">13</span>))</span>
-<span id="cb3-28">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-28">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"S"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2158,7 +2620,7 @@ background-color: null;
 font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">6</span>))</span>
-<span id="cb3-29">ax.annotate(<span class="st" style="color: #20794D;
+<span id="cb4-29">ax.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"S'"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2177,30 +2639,30 @@ background-color: null;
 font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">14</span>))</span>
-<span id="cb3-30">ax.set_title(<span class="st" style="color: #20794D;
+<span id="cb4-30">ax.set_title(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Aumenta la oferta"</span>, fontsize<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">11</span>)</span>
-<span id="cb3-31"></span>
-<span id="cb3-32"><span class="cf" style="color: #003B4F;
+<span id="cb4-31"></span>
+<span id="cb4-32"><span class="cf" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
 font-style: inherit;">for</span> ax <span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
 font-style: inherit;">in</span> axes:</span>
-<span id="cb3-33">    ax.set_xlabel(<span class="st" style="color: #20794D;
+<span id="cb4-33">    ax.set_xlabel(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Cantidad (Q)"</span>)</span>
-<span id="cb3-34">    ax.set_xlim(<span class="dv" style="color: #AD0000;
+<span id="cb4-34">    ax.set_xlim(<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">120</span>)</span>
-<span id="cb3-35">    ax.set_xticks([<span class="dv" style="color: #AD0000;
+<span id="cb4-35">    ax.set_xticks([<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2211,13 +2673,13 @@ background-color: null;
 font-style: inherit;">75</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">100</span>])</span>
-<span id="cb3-36">    ax.set_ylim(<span class="dv" style="color: #AD0000;
+<span id="cb4-36">    ax.set_ylim(<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">38</span>)</span>
-<span id="cb3-37">plt.tight_layout()</span>
-<span id="cb3-38">plt.show()</span></code></pre></div></div>
+<span id="cb4-37">plt.tight_layout()</span>
+<span id="cb4-38">plt.show()</span></code></pre></div></div>
 </details>
 <div class="cell-output cell-output-display">
 <div id="fig-estatica" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2226,7 +2688,7 @@ font-style: inherit;">38</span>)</span>
 <img src="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado_files/figure-html/fig-estatica-output-1.png" width="567" height="336" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-estatica-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad. Derecha: un aumento de la oferta baja el precio y sube la cantidad
+Figura&nbsp;4: Izquierda: un aumento de la demanda sube el precio y la cantidad. Derecha: un aumento de la oferta baja el precio y sube la cantidad
 </figcaption>
 </figure>
 </div>
@@ -2238,7 +2700,7 @@ Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad.
 <p>Sea <img src="https://latex.codecogs.com/png.latex?a"> un factor que desplaza la demanda, como la renta. El equilibrio cumple <img src="https://latex.codecogs.com/png.latex?D(p%5E*,%20a)%20=%20S(p%5E*)"> para todo valor de <img src="https://latex.codecogs.com/png.latex?a">. Derivando respecto a <img src="https://latex.codecogs.com/png.latex?a">:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0AD_p%5C,%5Cfrac%7Bdp%5E*%7D%7Bda%7D%20+%20D_a%20=%20S_p%5C,%5Cfrac%7Bdp%5E*%7D%7Bda%7D%0A"></p>
 <p>donde los subíndices indican derivadas parciales. Despejando:</p>
-<p><span id="eq-estatica"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bdp%5E*%7D%7Bda%7D%20=%20%5Cfrac%7BD_a%7D%7BS_p%20-%20D_p%7D,%20%5Cqquad%0A%5Cfrac%7BdQ%5E*%7D%7Bda%7D%20=%20S_p%5C,%5Cfrac%7Bdp%5E*%7D%7Bda%7D%0A%5Ctag%7B3%7D"></span></p>
+<p><span id="eq-estatica"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bdp%5E*%7D%7Bda%7D%20=%20%5Cfrac%7BD_a%7D%7BS_p%20-%20D_p%7D,%20%5Cqquad%0A%5Cfrac%7BdQ%5E*%7D%7Bda%7D%20=%20S_p%5C,%5Cfrac%7Bdp%5E*%7D%7Bda%7D%0A%5Ctag%7B4%7D"></span></p>
 <p>Como <img src="https://latex.codecogs.com/png.latex?S_p%20-%20D_p%20%3E%200">, el precio se mueve en el sentido en que se desplaza la demanda. Cuanto más responden al precio compradores y vendedores, menos tiene que cambiar.</p>
 <p>Si <img src="https://latex.codecogs.com/png.latex?b"> desplaza la oferta, el mismo cálculo da <img src="https://latex.codecogs.com/png.latex?dp%5E*/db%20=%20-S_b/(S_p%20-%20D_p)">, con el signo contrario.</p>
 <p><strong>Ejemplo con la demanda.</strong> La renta sube de 1000 a 1200. Como <img src="https://latex.codecogs.com/png.latex?D_m%20=%200%7B,%7D03">,</p>
@@ -2246,7 +2708,7 @@ Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad.
 <p>El nuevo equilibrio es <img src="https://latex.codecogs.com/png.latex?p%5E*%20=%2021"> y <img src="https://latex.codecogs.com/png.latex?Q%5E*%20=%2042">. La demanda se desplazó 6 unidades, pero la cantidad solo creció 2: el alza del precio frenó las otras 4.</p>
 <p><strong>Ejemplo con la oferta.</strong> Una mejora reduce el coste <img src="https://latex.codecogs.com/png.latex?w"> de 10 a 5. La oferta pasa a ser <img src="https://latex.codecogs.com/png.latex?4p"> y el equilibrio, <img src="https://latex.codecogs.com/png.latex?p%5E*%20=%2015"> y <img src="https://latex.codecogs.com/png.latex?Q%5E*%20=%2060">. Aquí la derivada en el punto inicial habría predicho una bajada de solo 3,3 euros, no de 5. La oferta no es lineal en <img src="https://latex.codecogs.com/png.latex?w">, y <strong>una derivada solo es fiable para cambios pequeños</strong>.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2255,7 +2717,7 @@ Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Los precios y las cantidades que observamos son equilibrios, puntos donde se cruzan dos curvas que se mueven a la vez. Si los unimos con una línea, no obtenemos ni la demanda ni la oferta. Para trazar la demanda hace falta algo que mueva <strong>solo la oferta</strong>, como una helada que arruina una cosecha. Es el <strong>problema de identificación</strong>, y ese factor que mueve una sola curva se llama <em>variable instrumental</em>.</p>
 </div>
@@ -2323,7 +2785,7 @@ Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad.
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cvarepsilon_D(p)%20=%20-%5Cfrac%7B4p%7D%7B120-4p%7D%20=%20-%5Cfrac%7Bp%7D%7B30-p%7D%0A"></p>
 <p>Va de 0, cuando el precio es cero, a <img src="https://latex.codecogs.com/png.latex?-%5Cinfty">, cuando se acerca a 30. Vale <img src="https://latex.codecogs.com/png.latex?-1"> en el punto medio, <img src="https://latex.codecogs.com/png.latex?p%20=%2015">. Para que la elasticidad sea constante, la demanda debe tener la forma <img src="https://latex.codecogs.com/png.latex?Q%20=%20A%5C,p%5E%7B-%5Ceta%7D">. En ese caso <img src="https://latex.codecogs.com/png.latex?%5Cln%20Q%20=%20%5Cln%20A%20-%20%5Ceta%20%5Cln%20p">, y <img src="https://latex.codecogs.com/png.latex?-%5Ceta"> es la pendiente de una recta en logaritmos. De ahí que sea habitual estimar elasticidades con regresiones en logaritmos.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2332,7 +2794,7 @@ Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Si el precio sube de 20 a 22, la cantidad baja de 40 a 32. Tomando como base el punto de partida, la elasticidad es <img src="https://latex.codecogs.com/png.latex?-20%5C,%5C%25/10%5C,%5C%25%20=%20-2">. Haciendo el camino inverso sale <img src="https://latex.codecogs.com/png.latex?%7B25%5C,%5C%25/(-9%7B,%7D1%5C,%5C%25)%7D%20=%20-2%7B,%7D75">. Para que no dependa del sentido, se usan los valores medios:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cvarepsilon_%7B%5Ctext%7Barco%7D%7D%20=%20%5Cfrac%7B%5CDelta%20Q/%5Cbar%7BQ%7D%7D%7B%5CDelta%20p/%5Cbar%7Bp%7D%7D%0A=%20%5Cfrac%7B-8/36%7D%7B2/21%7D%20%5Capprox%20-2%7B,%7D33%0A"></p>
@@ -2343,28 +2805,28 @@ Figura&nbsp;3: Izquierda: un aumento de la demanda sube el precio y la cantidad.
 <section id="elasticidad-e-ingresos" class="level3">
 <h3 class="anchored" data-anchor-id="elasticidad-e-ingresos">Elasticidad e ingresos</h3>
 <p>¿Conviene subir el precio? El ingreso es <img src="https://latex.codecogs.com/png.latex?I(p)%20=%20p%5C,Q_D(p)">. Por la regla del producto:</p>
-<p><span id="eq-ingreso"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7BdI%7D%7Bdp%7D%20=%20Q_D%20+%20p%5C,%5Cfrac%7BdQ_D%7D%7Bdp%7D%20=%20Q_D%5C,(1%20+%20%5Cvarepsilon_D)%0A%5Ctag%7B4%7D"></span></p>
+<p><span id="eq-ingreso"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7BdI%7D%7Bdp%7D%20=%20Q_D%20+%20p%5C,%5Cfrac%7BdQ_D%7D%7Bdp%7D%20=%20Q_D%5C,(1%20+%20%5Cvarepsilon_D)%0A%5Ctag%7B5%7D"></span></p>
 <ul>
 <li><strong>Demanda inelástica</strong> (<img src="https://latex.codecogs.com/png.latex?%5Clvert%5Cvarepsilon_D%5Crvert%20%3C%201">): subir el precio <strong>aumenta</strong> el ingreso.</li>
 <li><strong>Demanda elástica</strong> (<img src="https://latex.codecogs.com/png.latex?%5Clvert%5Cvarepsilon_D%5Crvert%20%3E%201">): subir el precio lo <strong>reduce</strong>.</li>
 <li>El ingreso es máximo donde <img src="https://latex.codecogs.com/png.latex?%5Clvert%5Cvarepsilon_D%5Crvert%20=%201">.</li>
 </ul>
 <p>En el ejemplo, el ingreso es <img src="https://latex.codecogs.com/png.latex?120p%20-%204p%5E2">. Con <img src="https://latex.codecogs.com/png.latex?p%20=%2020"> vale 800 y su derivada es <img src="https://latex.codecogs.com/png.latex?40%5C,(1-2)%20=%20-40">: subir el precio lo reduciría. El máximo, 900, está en <img src="https://latex.codecogs.com/png.latex?p%20=%2015">.</p>
-<div id="cell-fig-ingreso" class="cell" data-execution_count="4">
+<div id="cell-fig-ingreso" class="cell" data-execution_count="5">
 <details class="code-fold">
 <summary>Código</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><span class="im" style="color: #00769E;
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">as</span> np</span>
-<span id="cb4-2"><span class="im" style="color: #00769E;
+<span id="cb5-2"><span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
 background-color: null;
 font-style: inherit;">as</span> plt</span>
-<span id="cb4-3"></span>
-<span id="cb4-4">Q <span class="op" style="color: #5E5E5E;
+<span id="cb5-3"></span>
+<span id="cb5-4">Q <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> np.linspace(<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2373,7 +2835,7 @@ background-color: null;
 font-style: inherit;">120</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">200</span>)</span>
-<span id="cb4-5">fig, (a1, a2) <span class="op" style="color: #5E5E5E;
+<span id="cb5-5">fig, (a1, a2) <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> plt.subplots(<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2390,8 +2852,8 @@ background-color: null;
 font-style: inherit;">=</span><span class="va" style="color: #111111;
 background-color: null;
 font-style: inherit;">True</span>)</span>
-<span id="cb4-6"></span>
-<span id="cb4-7">a1.plot(Q, <span class="dv" style="color: #AD0000;
+<span id="cb5-6"></span>
+<span id="cb5-7">a1.plot(Q, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">30</span> <span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -2408,7 +2870,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">2</span>)</span>
-<span id="cb4-8">a1.scatter([<span class="dv" style="color: #AD0000;
+<span id="cb5-8">a1.scatter([<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">60</span>], [<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2421,7 +2883,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">5</span>)</span>
-<span id="cb4-9">a1.annotate(<span class="st" style="color: #20794D;
+<span id="cb5-9">a1.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"|ε| = 1"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2438,7 +2900,7 @@ background-color: null;
 font-style: inherit;">8</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">6</span>))</span>
-<span id="cb4-10">a1.annotate(<span class="st" style="color: #20794D;
+<span id="cb5-10">a1.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"elástica: |ε| &gt; 1"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2455,7 +2917,7 @@ background-color: null;
 font-style: inherit;">8</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">6</span>))</span>
-<span id="cb4-11">a1.annotate(<span class="st" style="color: #20794D;
+<span id="cb5-11">a1.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"inelástica: |ε| &lt; 1"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2472,19 +2934,19 @@ background-color: null;
 font-style: inherit;">4</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">6</span>))</span>
-<span id="cb4-12">a1.set_ylabel(<span class="st" style="color: #20794D;
+<span id="cb5-12">a1.set_ylabel(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Precio (p)"</span>)</span>
-<span id="cb4-13">a1.set_ylim(<span class="dv" style="color: #AD0000;
+<span id="cb5-13">a1.set_ylim(<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">34</span>)</span>
-<span id="cb4-14">a1.set_title(<span class="st" style="color: #20794D;
+<span id="cb5-14">a1.set_title(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Elasticidad a lo largo de una demanda lineal"</span>)</span>
-<span id="cb4-15"></span>
-<span id="cb4-16">a2.plot(Q, (<span class="dv" style="color: #AD0000;
+<span id="cb5-15"></span>
+<span id="cb5-16">a2.plot(Q, (<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">30</span> <span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -2503,7 +2965,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">2</span>)</span>
-<span id="cb4-17">a2.scatter([<span class="dv" style="color: #AD0000;
+<span id="cb5-17">a2.scatter([<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">60</span>], [<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2516,7 +2978,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">5</span>)</span>
-<span id="cb4-18">a2.annotate(<span class="st" style="color: #20794D;
+<span id="cb5-18">a2.annotate(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"ingreso máximo: 900"</span>, (<span class="dv" style="color: #AD0000;
 background-color: null;
@@ -2527,7 +2989,7 @@ background-color: null;
 font-style: inherit;">=</span><span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"center"</span>,</span>
-<span id="cb4-19">            textcoords<span class="op" style="color: #5E5E5E;
+<span id="cb5-19">            textcoords<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span><span class="st" style="color: #20794D;
 background-color: null;
@@ -2538,31 +3000,31 @@ background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">9</span>))</span>
-<span id="cb4-20">a2.set_ylabel(<span class="st" style="color: #20794D;
+<span id="cb5-20">a2.set_ylabel(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Ingreso total"</span>)</span>
-<span id="cb4-21">a2.set_xlabel(<span class="st" style="color: #20794D;
+<span id="cb5-21">a2.set_xlabel(<span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"Cantidad (Q)"</span>)</span>
-<span id="cb4-22">a2.set_ylim(<span class="dv" style="color: #AD0000;
+<span id="cb5-22">a2.set_ylim(<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">1080</span>)</span>
-<span id="cb4-23">a2.set_xlim(<span class="dv" style="color: #AD0000;
+<span id="cb5-23">a2.set_xlim(<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">120</span>)</span>
-<span id="cb4-24"></span>
-<span id="cb4-25"><span class="cf" style="color: #003B4F;
+<span id="cb5-24"></span>
+<span id="cb5-25"><span class="cf" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
 font-style: inherit;">for</span> a <span class="kw" style="color: #003B4F;
 background-color: null;
 font-weight: bold;
 font-style: inherit;">in</span> (a1, a2):</span>
-<span id="cb4-26">    a.axvline(<span class="dv" style="color: #AD0000;
+<span id="cb5-26">    a.axvline(<span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">60</span>, color<span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -2577,8 +3039,8 @@ background-color: null;
 font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">1</span>)</span>
-<span id="cb4-27">plt.tight_layout()</span>
-<span id="cb4-28">plt.show()</span></code></pre></div></div>
+<span id="cb5-27">plt.tight_layout()</span>
+<span id="cb5-28">plt.show()</span></code></pre></div></div>
 </details>
 <div class="cell-output cell-output-display">
 <div id="fig-ingreso" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2587,13 +3049,13 @@ font-style: inherit;">1</span>)</span>
 <img src="https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado_files/figure-html/fig-ingreso-output-1.png" width="569" height="566" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ingreso-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El máximo coincide con la elasticidad unitaria
+Figura&nbsp;5: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El máximo coincide con la elasticidad unitaria
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Maximizar el ingreso no es maximizar el beneficio, porque producir cuesta. Aun así, la Ecuación&nbsp;4 explica una paradoja: una mala cosecha puede <strong>aumentar</strong> los ingresos del conjunto de los agricultores. Si la demanda es inelástica, el precio sube más de lo que baja la cantidad.</p>
+<p>Maximizar el ingreso no es maximizar el beneficio, porque producir cuesta. Aun así, la Ecuación&nbsp;5 explica una paradoja: una mala cosecha puede <strong>aumentar</strong> los ingresos del conjunto de los agricultores. Si la demanda es inelástica, el precio sube más de lo que baja la cantidad.</p>
 </section>
 <section id="elasticidad-precio-de-la-oferta" class="level3">
 <h3 class="anchored" data-anchor-id="elasticidad-precio-de-la-oferta">Elasticidad-precio de la oferta</h3>
@@ -2656,7 +3118,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cvarepsilon_m%20=%200%7B,%7D03%5Ccdot%5Cfrac%7B1000%7D%7B40%7D%20=%200%7B,%7D75,%20%5Cqquad%0A%5Cvarepsilon_z%20=%200%7B,%7D5%5Ccdot%5Cfrac%7B20%7D%7B40%7D%20=%200%7B,%7D25%0A"></p>
 <p>Es un bien normal, de primera necesidad, y el otro es un sustitutivo.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2665,7 +3127,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Si todos los precios y la renta se duplican, el consumidor puede comprar exactamente lo mismo que antes, así que su demanda no cambia: es homogénea de grado cero. Por el teorema de Euler:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5Cvarepsilon_D%20+%20%5Csum_%7Bj%7D%20%5Cvarepsilon_%7Bz_j%7D%20+%20%5Cvarepsilon_m%20=%200%0A"></p>
@@ -2679,7 +3141,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
 <h2 class="anchored" data-anchor-id="qué-más-se-deduce-de-las-elasticidades">6. Qué más se deduce de las elasticidades</h2>
 <section id="predecir-cambios-sin-conocer-las-curvas" class="level3">
 <h3 class="anchored" data-anchor-id="predecir-cambios-sin-conocer-las-curvas">Predecir cambios sin conocer las curvas</h3>
-<p>La Ecuación&nbsp;3 se puede escribir en porcentajes. Si la demanda se desplaza un <img src="https://latex.codecogs.com/png.latex?%7B%5Cdelta%5C,%5C%25%7D"> a cada precio:</p>
+<p>La Ecuación&nbsp;4 se puede escribir en porcentajes. Si la demanda se desplaza un <img src="https://latex.codecogs.com/png.latex?%7B%5Cdelta%5C,%5C%25%7D"> a cada precio:</p>
 <p><img src="https://latex.codecogs.com/png.latex?%0A%5C%25%5CDelta%20p%5E*%20%5Capprox%20%5Cfrac%7B%5Cdelta%7D%7B%5Cvarepsilon_S%20+%20%5Clvert%5Cvarepsilon_D%5Crvert%7D,%20%5Cqquad%0A%5C%25%5CDelta%20Q%5E*%20%5Capprox%20%5Cfrac%7B%5Cvarepsilon_S%5C,%5Cdelta%7D%7B%5Cvarepsilon_S%20+%20%5Clvert%5Cvarepsilon_D%5Crvert%7D%0A"></p>
 <p><strong>Ejemplo.</strong> Si la renta sube un 20&nbsp;%, la demanda se desplaza un <img src="https://latex.codecogs.com/png.latex?0%7B,%7D75%5Ccdot%2020%20=%20%7B15%5C,%5C%25%7D">. El precio sube un <img src="https://latex.codecogs.com/png.latex?15/(1+2)%20=%205%5C,%5C%25">, de 20 a 21, y la cantidad otro 5&nbsp;%, de 40 a 42. Es lo que obtuvimos antes, ahora con solo tres elasticidades.</p>
 <p>La fórmula explica también por qué algunos precios son tan volátiles. Si la oferta y la demanda son muy inelásticas, como suele ocurrir a corto plazo con la energía o los alimentos básicos, el denominador es pequeño y cualquier perturbación mueve mucho el precio.</p>
@@ -2709,7 +3171,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Teoría del consumidor</title>
@@ -2732,7 +3194,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/03-teoria-del-consumidor.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de la producción y los costes</title>
@@ -2760,7 +3222,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/04-teoria-produccion-costes.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Estructuras de mercado</title>
@@ -2783,7 +3245,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/05-estructuras-de-mercado.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Teoría de juegos (introducción a la interacción estratégica)</title>
@@ -2805,7 +3267,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/06-teoria-de-juegos.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Mercado de factores</title>
@@ -2826,7 +3288,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/07-mercado-de-factores.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Eficiencia, bienestar y fallos de mercado</title>
@@ -2849,7 +3311,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/08-eficiencia-bienestar-fallos-mercado.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Intervención del Estado</title>
@@ -2871,7 +3333,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/09-intervencion-del-estado.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Elección bajo incertidumbre</title>
@@ -2894,7 +3356,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/10-eleccion-bajo-incertidumbre.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Equilibrio general y eficiencia</title>
@@ -2918,7 +3380,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/11-equilibrio-general-eficiencia.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Economía del comportamiento</title>
@@ -2941,7 +3403,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/12-economia-del-comportamiento.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Comercio internacional: ventaja comparativa</title>
@@ -2964,7 +3426,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/13-comercio-internacional-ventaja-comparativa.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 <item>
   <title>Subastas y diseño de mecanismos</title>
@@ -2987,7 +3449,7 @@ Figura&nbsp;4: Arriba, la demanda y su elasticidad; abajo, el ingreso total. El 
  ]]></description>
   <category>microeconomía</category>
   <guid>https://cossorzano.github.io/economiaYciencia/economia/microeconomia/14-subastas-diseno-mecanismos.html</guid>
-  <pubDate>Wed, 30 Dec 2026 06:12:28 GMT</pubDate>
+  <pubDate>Wed, 30 Dec 2026 06:28:18 GMT</pubDate>
 </item>
 </channel>
 </rss>
