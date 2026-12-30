@@ -117,15 +117,18 @@ $$
   movemos por la misma curva.
 - Si cambia **cualquier otro factor**, cambia la *demanda*: se mueve la curva entera.
 
-| Factor | Cambio | Efecto sobre la demanda |
-|:---|:---|:---|
-| Renta, bien normal | sube | aumenta |
-| Renta, bien inferior | sube | disminuye |
-| Precio de un sustitutivo | sube | aumenta |
-| Precio de un complementario | sube | disminuye |
-| Gustos | más favorables | aumenta |
-| Precio futuro esperado | sube | aumenta hoy |
-| Número de compradores | sube | aumenta |
+| Factor | Cambio | Efecto sobre la demanda | Ejemplo |
+|:-----------|:------|:--------|:-----------------|
+| Renta, bien normal | sube | aumenta | Restaurantes, viajes, ropa de marca |
+| Renta, bien inferior | sube | disminuye | Marcas blancas, autobús interurbano, muebles de segunda mano |
+| Precio de un sustitutivo | sube | aumenta | Sube la mantequilla: más margarina. Sube el tren: más autobús |
+| Precio de un complementario | sube | disminuye | Suben las impresoras: menos tinta. Sube la gasolina: menos coches de gran consumo |
+| Gustos | más favorables | aumenta | Bebidas vegetales, ropa que se pone de moda |
+| Precio futuro esperado | sube | aumenta hoy | Llenar el depósito antes de una subida anunciada; adelantar la compra de una vivienda |
+| Número de compradores | sube | aumenta | Alquileres en una ciudad que crece; helados en un pueblo de playa en agosto |
+
+Los ejemplos de bienes normales e inferiores son orientativos: un mismo producto puede
+ser normal para unas personas e inferior para otras, según su renta.
 
 **Ejemplo.** Supón que detrás de los 120 de nuestra demanda hay una renta $m = 1000$
 y un sustitutivo con precio $p_z = 20$:
@@ -326,20 +329,107 @@ $$
 La distancia al equilibrio se reduce con el tiempo siempre que $Q_S' > Q_D'$, como
 ocurre con pendientes normales. El equilibrio es **estable**.
 
-::: {.callout-note collapse="true"}
-## Cuando producir lleva tiempo: el modelo de la telaraña
-En la agricultura se decide cuánto sembrar mirando el precio de hoy, pero se vende al
-de la próxima cosecha. Entonces $Q_D(p_t) = Q_S(p_{t-1})$. En el ejemplo,
-$120 - 4p_t = 2p_{t-1}$, y la desviación respecto al equilibrio sigue la regla
+### Cuando producir lleva tiempo: el modelo de la telaraña
+
+El ajuste anterior supone que la producción responde al momento. En la agricultura no
+es así: se decide cuánto sembrar mirando el precio de hoy, pero se vende al de la
+próxima cosecha. Entonces:
+
+$$
+Q_D(p_t) = Q_S(p_{t-1})
+$$
+
+En el ejemplo, $120 - 4p_t = 2p_{t-1}$, y la desviación respecto al equilibrio sigue
+la regla:
 
 $$
 p_t - 20 = -\tfrac{1}{2}\,(p_{t-1} - 20)
 $$
 
-Partiendo de 26, el precio pasa por 17, 21,5, 19,25… Oscila, pero converge. En
-general, el factor es $-Q_S'/|Q_D'|$. Si la oferta responde al precio más que la
-demanda, las oscilaciones crecen y el mercado se aleja del equilibrio.
-:::
+Partiendo de 26, el precio pasa por 17, 21,5, 19,25… El signo negativo hace que
+oscile: un precio alto lleva a sembrar mucho, la cosecha siguiente es abundante y el
+precio se hunde. Como el factor es menor que 1 en valor absoluto, cada oscilación es
+la mitad que la anterior y el mercado **converge**.
+
+En general, con curvas lineales, si $p_0$ es el precio inicial:
+
+$$
+p_t = p^* + (p_0 - p^*)\left(-\frac{Q_S'}{\lvert Q_D'\rvert}\right)^{t}
+$$ {#eq-telarana}
+
+- Si $Q_S' < \lvert Q_D'\rvert$, las oscilaciones se amortiguan.
+- Si $Q_S' = \lvert Q_D'\rvert$, se repiten siempre con la misma amplitud.
+- Si $Q_S' > \lvert Q_D'\rvert$, crecen y el mercado **se aleja** del equilibrio.
+
+La @fig-telarana compara el ejemplo con otro mercado que tiene la misma demanda y el
+mismo equilibrio, pero una oferta más sensible al precio, $Q_S = 5p - 60$. Su factor es
+$-5/4$: partiendo de 22, el precio pasa por 17,5, 23,1, 16,1…
+
+```{python}
+#| label: fig-telarana
+#| fig-cap: "Modelo de la telaraña. A la izquierda, el precio en cada periodo; a la derecha, el recorrido en el plano precio-cantidad, que empieza en el punto negro. Arriba, el mercado del ejemplo converge; abajo, con una oferta más sensible al precio, diverge"
+import numpy as np
+import matplotlib.pyplot as plt
+
+def demanda(p):
+    return 120 - 4 * p
+
+# (título, pendiente de la oferta, término independiente, precio inicial)
+casos = [("Converge", 2, 0, 26), ("Diverge", 5, -60, 22)]
+T = 6
+
+fig, axes = plt.subplots(2, 2, figsize=(6, 6.2))
+for (titulo, s, c, p0), (izq, der) in zip(casos, axes):
+    precios = [p0]
+    recorrido = [(demanda(p0), p0)]
+    for _ in range(T):
+        cantidad = s * precios[-1] + c            # se siembra con el precio anterior
+        recorrido.append((cantidad, precios[-1]))
+        precios.append((120 - cantidad) / 4)      # precio que vacía el mercado
+        recorrido.append((cantidad, precios[-1]))
+
+    izq.axhline(20, color="gray", linestyle="--", linewidth=1)
+    izq.plot(range(T + 1), precios, marker="o", markersize=5, color="#2c3e50")
+    izq.scatter([0], [p0], color="black", zorder=5)
+    izq.annotate("p*", (T, 20), textcoords="offset points", xytext=(9, -4),
+                 annotation_clip=False)
+    izq.set_xticks(range(T + 1))
+    izq.set_xlabel("Periodo (t)")
+    izq.set_ylabel("Precio (p)")
+    izq.set_title(f"{titulo}: en el tiempo", fontsize=10.5)
+
+    p = np.linspace(12, 30, 50)
+    der.plot(demanda(p), p, color="#2980b9", linewidth=2)
+    der.plot(s * p + c, p, color="#c0392b", linewidth=2)
+    der.annotate("D", (demanda(14), 14), textcoords="offset points", xytext=(6, 3))
+    der.annotate("S", (s * 28 + c, 28), textcoords="offset points", xytext=(6, -5))
+    x, y = np.array(recorrido).T
+    der.plot(x, y, color="#2c3e50", linewidth=1.2)
+    for k in range(3):                            # sentido del recorrido
+        medio = ((x[k] + x[k + 1]) / 2, (y[k] + y[k + 1]) / 2)
+        der.annotate("", xy=medio, xytext=(x[k], y[k]),
+                     arrowprops=dict(arrowstyle="->", color="#2c3e50",
+                                     shrinkA=0, shrinkB=0))
+    der.scatter([x[0]], [y[0]], color="black", zorder=5)
+    der.set_xlim(0, 80)
+    der.set_xlabel("Cantidad (Q)")
+    der.set_title(f"{titulo}: en el plano (Q, p)", fontsize=10.5)
+
+for ax in axes.flat:
+    ax.set_ylim(12, 30)
+    ax.set_yticks([15, 20, 25, 30])
+plt.tight_layout()
+plt.show()
+```
+
+El recorrido de la derecha se lee en dos pasos. En horizontal, hasta la oferta: los
+agricultores deciden cuánto producir con el último precio. En vertical, hasta la
+demanda: esa cosecha se vende al precio que los compradores aceptan pagar. Al
+repetirlos se dibuja la telaraña.
+
+El modelo supone que los productores esperan siempre que se repita el último precio,
+aunque se equivoquen cada año. Si aprenden de sus errores o pueden almacenar la
+cosecha, las oscilaciones se reducen.
 
 ### Qué tiene de especial el equilibrio
 
