@@ -3,12 +3,746 @@ title: "Oferta, demanda y equilibrio de mercado"
 order: 2
 categories: [microeconomía]
 sidebar: economia
+jupyter: python3
 ---
 
-- **La demanda:** ley de la demanda, determinantes (renta, gustos, precios de bienes relacionados, expectativas) y desplazamientos frente a movimientos a lo largo de la curva.
-- **La oferta:** ley de la oferta, determinantes (costes de producción, tecnología, expectativas, número de vendedores).
-- **Equilibrio de mercado:** determinación del precio y cantidad de equilibrio; situaciones de exceso de oferta (excedente) y exceso de demanda (escasez).
-- **Elasticidades:**
-  - Elasticidad-precio de la demanda y de la oferta.
-  - Elasticidad-renta (bienes normales, inferiores y de lujo).
-  - Elasticidad cruzada (bienes sustitutivos y complementarios).
+::: {.callout-tip icon="false"}
+## En pocas palabras: qué puedes sacar de aquí
+
+- **Los precios avisan de lo que falta y de lo que sobra.** Si algo escasea, su
+  precio tiende a subir: unos compran menos y otros producen más. Si sobra, baja.
+- **Para saber por qué ha subido un precio, mira cuánto se vende.** Si se vende más
+  que antes, lo que ha crecido es sobre todo el interés de los compradores. Si se
+  vende menos, lo que ha fallado es sobre todo la producción.
+- **Subir el precio no siempre da más dinero.** Si tus clientes tienen alternativas,
+  perderás tantas ventas que ingresarás menos. Si no las tienen, ingresarás más.
+- **Un impuesto no lo paga necesariamente quien lo entrega a Hacienda.** Lo soporta
+  sobre todo quien menos puede esquivarlo, sea comprador o vendedor.
+- **Con tiempo, casi todo se puede cambiar.** Si sube la gasolina, mañana conducirás
+  casi lo mismo; en unos años quizá tengas otro coche o vivas más cerca del trabajo.
+- **Cuando ganas más, no compras más de todo.** Gastas más en viajes o restaurantes,
+  pero quizá menos en marcas baratas.
+- **Lo que pasa en un mercado se nota en otros.** Si sube el café, se vende más té y
+  quizá menos azúcar.
+
+El resto de la entrada explica de dónde salen estas ideas, con ejemplos, gráficos y
+algo de matemáticas.
+:::
+
+En los [fundamentos](01-fundamentos-y-conceptos-basicos.qmd) vimos cómo decide una
+persona o una empresa: sigue mientras el beneficio marginal supere al coste marginal.
+Aquí juntamos a muchas. De la primera mitad de esa regla sale la demanda, de la
+segunda sale la oferta, y el precio las hace compatibles.
+
+Suponemos un **mercado competitivo**: hay muchos compradores y vendedores, el
+producto es homogéneo y nadie puede influir por sí solo en el precio. Cuando esto
+falla, hacen falta los modelos de
+[Estructuras de mercado](05-estructuras-de-mercado.qmd).
+
+Usaremos el mismo mercado de ejemplo en toda la entrada, con números inventados.
+
+## 1. La demanda
+
+La **función de demanda** indica qué cantidad quieren y pueden comprar los
+consumidores a cada precio, con todo lo demás constante (*ceteris paribus*).
+
+### De dónde sale la curva de demanda
+
+Un consumidor obtiene un beneficio $B(q)$, medido en euros, al consumir $q$
+unidades de un bien que cuesta $p$. Elige $q$ para maximizar $B(q) - p\,q$. Si
+compra algo, la condición de primer orden es:
+
+$$
+B'(q) = p
+$$ {#eq-demanda}
+
+Compra hasta que la última unidad vale para él justo lo que cuesta. Por tanto, **la
+curva de demanda es su curva de beneficio marginal**, y su altura mide la
+**disposición a pagar** por cada unidad.
+
+¿Por qué es decreciente? Derivando la @eq-demanda respecto a $p$, con $q$ como
+función de $p$:
+
+$$
+B''(q)\,\frac{dq}{dp} = 1 \;\Longrightarrow\; \frac{dq}{dp} = \frac{1}{B''(q)} < 0
+$$
+
+El signo sale de la condición de segundo orden, $B'' < 0$: cada unidad adicional
+aporta menos que la anterior. Es la **ley de la demanda**: si el precio sube, la
+cantidad demandada baja.
+
+::: {.callout-note collapse="true"}
+## ¿Se cumple siempre la ley de la demanda?
+En este modelo sí, porque el valor de cada unidad no depende de la renta. En general,
+un precio más alto también empobrece al consumidor (**efecto renta**). Si el bien es
+inferior y ese efecto es muy fuerte, la cantidad demandada podría aumentar con el
+precio: es el **bien Giffen**, una rareza que se estudia en
+[Teoría del consumidor](03-teoria-del-consumidor.qmd).
+:::
+
+### De la demanda individual a la de mercado
+
+La demanda de mercado suma, **para cada precio**, las cantidades de todos los
+consumidores:
+
+$$
+Q_D(p) = \sum_{i=1}^{N} q_i(p)
+$$
+
+Se suman cantidades, no precios. En el gráfico habitual, con $p$ en el eje vertical,
+es una suma horizontal.
+
+**Ejemplo.** Hay 40 consumidores iguales con $B(q) = 30q - 5q^2$. Cada uno compra
+hasta que $30 - 10q = p$, es decir, $q = (30-p)/10$. En total:
+
+$$
+Q_D(p) = 40\cdot\frac{30-p}{10} = 120 - 4p \qquad (p \le 30)
+$$
+
+Despejando el precio se obtiene la **demanda inversa**, $p = 30 - Q/4$: lo que está
+dispuesto a pagar quien compra la unidad $Q$.
+
+### Moverse por la curva o desplazarla
+
+La demanda depende de más cosas que el precio. De forma general,
+$Q_D = D(p, m, p_z, \dots)$, donde $m$ es la renta y $p_z$ el precio de otro bien.
+Al diferenciar:
+
+$$
+dQ_D = \underbrace{\frac{\partial D}{\partial p}\,dp}_{\text{movimiento por la curva}}
++ \underbrace{\frac{\partial D}{\partial m}\,dm + \frac{\partial D}{\partial p_z}\,dp_z + \dots}_{\text{desplazamiento de la curva}}
+$$
+
+- Si cambia **el precio del propio bien**, cambia la *cantidad demandada*: nos
+  movemos por la misma curva.
+- Si cambia **cualquier otro factor**, cambia la *demanda*: se mueve la curva entera.
+
+| Factor | Cambio | Efecto sobre la demanda |
+|:---|:---|:---|
+| Renta, bien normal | sube | aumenta |
+| Renta, bien inferior | sube | disminuye |
+| Precio de un sustitutivo | sube | aumenta |
+| Precio de un complementario | sube | disminuye |
+| Gustos | más favorables | aumenta |
+| Precio futuro esperado | sube | aumenta hoy |
+| Número de compradores | sube | aumenta |
+
+**Ejemplo.** Supón que detrás de los 120 de nuestra demanda hay una renta $m = 1000$
+y un sustitutivo con precio $p_z = 20$:
+
+$$
+Q_D = 80 - 4p + 0{,}03\,m + 0{,}5\,p_z
+$$
+
+Si la renta sube a 1200, la demanda pasa a ser $126 - 4p$: 6 unidades más a cada
+precio.
+
+```{python}
+#| label: fig-demanda
+#| fig-cap: "De A a B cambia el precio y nos movemos por la curva; de A a C cambia la renta y se desplaza la curva (desplazamiento exagerado para que se aprecie)"
+import numpy as np
+import matplotlib.pyplot as plt
+
+Q = np.linspace(0, 150, 200)
+
+fig, ax = plt.subplots(figsize=(6, 4.6))
+ax.plot(Q, 30 - Q / 4, color="#2980b9", linewidth=2)
+ax.plot(Q, 37.5 - Q / 4, color="#2980b9", linewidth=2, linestyle="--")
+ax.annotate("D", (108, 3), textcoords="offset points", xytext=(6, 4))
+ax.annotate("D' (más renta)", (104, 11.5), textcoords="offset points", xytext=(6, 4))
+
+ax.annotate("", xy=(78, 10.5), xytext=(42, 19.5),
+            arrowprops=dict(arrowstyle="->", color="#7f8c8d", shrinkA=6, shrinkB=6,
+                            connectionstyle="arc3,rad=0.25"))
+ax.annotate("", xy=(68, 20), xytext=(42, 20),
+            arrowprops=dict(arrowstyle="->", color="#7f8c8d"))
+ax.scatter([40, 80, 70], [20, 10, 20], color="black", zorder=5)
+ax.annotate("A", (40, 20), textcoords="offset points", xytext=(-4, 8))
+ax.annotate("B", (80, 10), textcoords="offset points", xytext=(6, 6))
+ax.annotate("C", (70, 20), textcoords="offset points", xytext=(6, 6))
+
+ax.set_xlabel("Cantidad (Q)")
+ax.set_ylabel("Precio (p)")
+ax.set_xlim(0, 150)
+ax.set_ylim(0, 40)
+ax.set_title("Movimiento y desplazamiento de la demanda")
+plt.tight_layout()
+plt.show()
+```
+
+## 2. La oferta
+
+La **función de oferta** indica qué cantidad quieren vender las empresas a cada
+precio, con todo lo demás constante.
+
+### De dónde sale la curva de oferta
+
+Una empresa precio-aceptante maximiza $p\,q - C(q)$. Si produce, cumple:
+
+$$
+p = C'(q) = \text{CMg}(q)
+$$
+
+Produce hasta que la última unidad cuesta lo que se cobra por ella. Es decir, **la
+curva de oferta es la curva de coste marginal**. Derivando respecto a $p$:
+
+$$
+\frac{dq}{dp} = \frac{1}{C''(q)} > 0
+$$
+
+La condición de segundo orden exige $C'' > 0$, un coste marginal creciente. De ahí
+la **ley de la oferta**: a mayor precio, mayor cantidad ofrecida.
+
+A corto plazo hay un límite. Si el precio no cubre el coste variable medio, a la
+empresa le conviene parar: producir aumentaría las pérdidas. Su oferta es
+el tramo del CMg **por encima del mínimo del CVMe**. En el
+[ejemplo de costes de la entrada anterior](01-fundamentos-y-conceptos-basicos.qmd#el-coste-marginal-corta-al-coste-medio-en-su-mínimo),
+ese mínimo es 6: por debajo de ese precio la empresa no produce. Entre 6 y 15 produce
+con pérdidas, pero pierde menos que si cerrara.
+
+### La oferta de mercado
+
+Igual que en la demanda, se suman las cantidades de todas las empresas a cada
+precio.
+
+**Ejemplo.** Hay $n = 20$ empresas con coste $C(q) = \tfrac{w}{2}q^2$, donde $w$
+recoge el precio de los factores. El coste marginal es $wq$, así que cada una ofrece
+$q = p/w$. Con $w = 10$:
+
+$$
+Q_S(p) = \frac{n\,p}{w} = 2p
+$$
+
+### Qué desplaza la oferta
+
+También aquí el precio del bien nos mueve por la curva y lo demás la desplaza:
+
+| Factor | Cambio | Efecto sobre la oferta |
+|:---|:---|:---|
+| Precio de los factores | sube | disminuye |
+| Tecnología | mejora | aumenta |
+| Número de vendedores | sube | aumenta |
+| Precio futuro esperado, si se puede almacenar | sube | disminuye hoy |
+| Impuesto por unidad a la producción | sube | disminuye |
+
+En el ejemplo se ve con derivadas: $\partial Q_S/\partial n = p/w > 0$ y
+$\partial Q_S/\partial w = -np/w^2 < 0$.
+
+## 3. El equilibrio de mercado
+
+El **equilibrio** es el precio $p^*$ al que la cantidad demandada coincide con la
+ofrecida:
+
+$$
+Q_D(p^*) = Q_S(p^*) = Q^*
+$$ {#eq-equilibrio}
+
+A ese precio, todos los que quieren comprar o vender pueden hacerlo, y nadie tiene
+motivos para cambiar.
+
+**Ejemplo.** $120 - 4p = 2p$ da $p^* = 20$ y $Q^* = 40$. Cada consumidor compra una
+unidad y cada empresa produce dos.
+
+```{python}
+#| label: fig-equilibrio
+#| fig-cap: "Equilibrio de mercado. Por encima de 20 sobra producto; por debajo, falta"
+import numpy as np
+import matplotlib.pyplot as plt
+
+Q = np.linspace(0, 120, 200)
+
+fig, ax = plt.subplots(figsize=(6, 5))
+ax.plot(Q, 30 - Q / 4, color="#2980b9", linewidth=2, label="Demanda")
+ax.plot(Q, Q / 2, color="#c0392b", linewidth=2, label="Oferta")
+
+for p, texto in [(25, "exceso de oferta: 30"), (10, "exceso de demanda: 60")]:
+    a, b = sorted([120 - 4 * p, 2 * p])
+    ax.plot([a, b], [p, p], color="#7f8c8d", linewidth=1.5, linestyle="--")
+    ax.scatter([a, b], [p, p], color="#7f8c8d", zorder=5, s=25)
+    arriba = p > 20
+    ax.annotate(texto, (33 if arriba else 50, p), ha="center", fontsize=9,
+                textcoords="offset points", xytext=(0, 7 if arriba else -15))
+
+ax.scatter([40], [20], color="black", zorder=6)
+ax.annotate("E (40, 20)", (40, 20), textcoords="offset points", xytext=(12, -3))
+ax.set_xlabel("Cantidad (Q)")
+ax.set_ylabel("Precio (p)")
+ax.set_xlim(0, 120)
+ax.set_ylim(0, 35)
+ax.set_title("Oferta, demanda y equilibrio")
+ax.legend(loc="upper right")
+plt.tight_layout()
+plt.show()
+```
+
+### Qué pasa fuera del equilibrio
+
+| $p$ | $Q_D$ | $Q_S$ | $Q_D - Q_S$ | Situación | Presión sobre $p$ |
+|---:|---:|---:|---:|:---|:---|
+| 10 | 80 | 20 | 60 | Exceso de demanda | al alza |
+| 15 | 60 | 30 | 30 | Exceso de demanda | al alza |
+| 20 | 40 | 40 | 0 | Equilibrio | ninguna |
+| 25 | 20 | 50 | $-30$ | Exceso de oferta | a la baja |
+
+- **Exceso de demanda** (escasez): hay compradores sin servir que pagarían más. El
+  precio sube.
+- **Exceso de oferta** (excedente): hay vendedores con producto sin colocar que
+  aceptarían menos. El precio baja.
+
+Fuera del equilibrio se intercambia la menor de las dos cantidades, porque nadie está
+obligado a comprar ni a vender.
+
+::: {.callout-note}
+## Esta escasez no es la de la entrada anterior
+Allí la escasez era universal: los recursos nunca bastan para todos los deseos. Aquí
+es una situación concreta, en la que a un precio dado se quiere comprar más de lo que
+se vende. Desaparece si el precio puede subir. Si una norma lo impide, persiste: lo
+vemos en [Intervención del Estado](09-intervencion-del-estado.qmd).
+:::
+
+### Existencia, unicidad y estabilidad
+
+Definamos el **exceso de demanda** $Z(p) = Q_D(p) - Q_S(p)$. El equilibrio cumple
+$Z(p^*) = 0$.
+
+- **Existe** si $Z$ es continua, positiva a precios muy bajos y negativa a precios
+  muy altos (teorema de Bolzano).
+- **Es único** si, además, $Z'(p) = Q_D'(p) - Q_S'(p) < 0$ para todo $p$. Basta con
+  que se cumplan las leyes de la oferta y de la demanda.
+
+¿Se llega a él? Supón que el precio sube cuando falta producto y baja cuando sobra,
+a una velocidad $k > 0$:
+
+$$
+\frac{dp}{dt} = k\,Z(p)
+$$
+
+Con curvas lineales, la solución es:
+
+$$
+p(t) = p^* + (p_0 - p^*)\,e^{-k\,(Q_S' - Q_D')\,t}
+$$
+
+La distancia al equilibrio se reduce con el tiempo siempre que $Q_S' > Q_D'$, como
+ocurre con pendientes normales. El equilibrio es **estable**.
+
+::: {.callout-note collapse="true"}
+## Cuando producir lleva tiempo: el modelo de la telaraña
+En la agricultura se decide cuánto sembrar mirando el precio de hoy, pero se vende al
+de la próxima cosecha. Entonces $Q_D(p_t) = Q_S(p_{t-1})$. En el ejemplo,
+$120 - 4p_t = 2p_{t-1}$, y la desviación respecto al equilibrio sigue la regla
+
+$$
+p_t - 20 = -\tfrac{1}{2}\,(p_{t-1} - 20)
+$$
+
+Partiendo de 26, el precio pasa por 17, 21,5, 19,25… Oscila, pero converge. En
+general, el factor es $-Q_S'/|Q_D'|$. Si la oferta responde al precio más que la
+demanda, las oscilaciones crecen y el mercado se aleja del equilibrio.
+:::
+
+### Qué tiene de especial el equilibrio
+
+La altura de la demanda es el beneficio marginal de los compradores, y la de la
+oferta, el coste marginal de los vendedores. En el equilibrio ambas valen $p^*$:
+
+$$
+\text{BMg} = p^* = \text{CMg}
+$$
+
+Es la condición de óptimo de la entrada anterior, ahora para todo el mercado y sin
+que nadie la calcule. El equilibrio competitivo maximiza el **excedente total**, la
+diferencia entre lo que el producto vale para quien lo compra y lo que cuesta
+producirlo:
+
+$$
+W(Q) = \int_0^{Q} \bigl[p_D(x) - p_S(x)\bigr]\,dx
+$$
+
+$$
+W'(Q^*) = p_D(Q^*) - p_S(Q^*) = 0
+$$
+
+donde $p_D$ y $p_S$ son la demanda y la oferta inversas.
+
+En el ejemplo, los compradores ganan $\tfrac12\cdot 10\cdot 40 = 200$ y los vendedores
+$\tfrac12\cdot 20\cdot 40 = 400$, 600 en total.
+
+Esto no significa que el resultado sea justo. Tampoco vale si hay contaminación u
+otros efectos sobre terceros, información desigual o poder de mercado. Lo tratamos en
+[Eficiencia, bienestar y fallos de mercado](08-eficiencia-bienestar-fallos-mercado.qmd).
+
+## 4. Cómo cambia el equilibrio
+
+### Los cuatro casos básicos
+
+| Cambio | Precio | Cantidad |
+|:---|:---:|:---:|
+| Aumenta la demanda | ↑ | ↑ |
+| Disminuye la demanda | ↓ | ↓ |
+| Aumenta la oferta | ↓ | ↑ |
+| Disminuye la oferta | ↑ | ↓ |
+
+Si solo se mueve la demanda, precio y cantidad van **en el mismo sentido**. Si solo
+se mueve la oferta, van **en sentidos opuestos**. Si se mueven las dos, uno de los
+efectos queda indeterminado: cuando ambas aumentan, la cantidad sube seguro, pero el
+precio depende de cuál se mueva más.
+
+```{python}
+#| label: fig-estatica
+#| fig-cap: "Izquierda: un aumento de la demanda sube el precio y la cantidad. Derecha: un aumento de la oferta baja el precio y sube la cantidad"
+import numpy as np
+import matplotlib.pyplot as plt
+
+Q = np.linspace(0, 120, 200)
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.6), sharey=True)
+
+ax = axes[0]
+ax.plot(Q, 30 - Q / 4, color="#2980b9", linewidth=2)
+ax.plot(Q, 37.5 - Q / 4, color="#2980b9", linewidth=2, linestyle="--")
+ax.plot(Q, Q / 2, color="#c0392b", linewidth=2)
+ax.scatter([40, 50], [20, 25], color="black", zorder=5, s=25)
+ax.annotate("E", (40, 20), textcoords="offset points", xytext=(-4, -14))
+ax.annotate("E'", (50, 25), textcoords="offset points", xytext=(-3, 7))
+ax.annotate("D", (100, 5), textcoords="offset points", xytext=(-4, -13))
+ax.annotate("D'", (100, 12.5), textcoords="offset points", xytext=(0, 5))
+ax.annotate("S", (70, 35), textcoords="offset points", xytext=(5, -6))
+ax.set_title("Aumenta la demanda", fontsize=11)
+ax.set_ylabel("Precio (p)")
+
+ax = axes[1]
+ax.plot(Q, 30 - Q / 4, color="#2980b9", linewidth=2)
+ax.plot(Q, Q / 2, color="#c0392b", linewidth=2)
+ax.plot(Q, Q / 4, color="#c0392b", linewidth=2, linestyle="--")
+ax.scatter([40, 60], [20, 15], color="black", zorder=5, s=25)
+ax.annotate("E", (40, 20), textcoords="offset points", xytext=(-3, 7))
+ax.annotate("E'", (60, 15), textcoords="offset points", xytext=(-3, 7))
+ax.annotate("D", (100, 5), textcoords="offset points", xytext=(-4, -13))
+ax.annotate("S", (70, 35), textcoords="offset points", xytext=(5, -6))
+ax.annotate("S'", (105, 26.25), textcoords="offset points", xytext=(2, -14))
+ax.set_title("Aumenta la oferta", fontsize=11)
+
+for ax in axes:
+    ax.set_xlabel("Cantidad (Q)")
+    ax.set_xlim(0, 120)
+    ax.set_xticks([0, 25, 50, 75, 100])
+    ax.set_ylim(0, 38)
+plt.tight_layout()
+plt.show()
+```
+
+### Cuánto cambia: estática comparativa
+
+Sea $a$ un factor que desplaza la demanda, como la renta. El equilibrio cumple
+$D(p^*, a) = S(p^*)$ para todo valor de $a$. Derivando respecto a $a$:
+
+$$
+D_p\,\frac{dp^*}{da} + D_a = S_p\,\frac{dp^*}{da}
+$$
+
+donde los subíndices indican derivadas parciales. Despejando:
+
+$$
+\frac{dp^*}{da} = \frac{D_a}{S_p - D_p}, \qquad
+\frac{dQ^*}{da} = S_p\,\frac{dp^*}{da}
+$$ {#eq-estatica}
+
+Como $S_p - D_p > 0$, el precio se mueve en el sentido en que se desplaza la demanda. Cuanto más responden al precio
+compradores y vendedores, menos tiene que cambiar.
+
+Si $b$ desplaza la oferta, el mismo cálculo da $dp^*/db = -S_b/(S_p - D_p)$, con el
+signo contrario.
+
+**Ejemplo con la demanda.** La renta sube de 1000 a 1200. Como $D_m = 0{,}03$,
+
+$$
+\frac{dp^*}{dm} = \frac{0{,}03}{2-(-4)} = 0{,}005
+\;\Longrightarrow\; \Delta p^* = 0{,}005 \cdot 200 = 1
+$$
+
+El nuevo equilibrio es $p^* = 21$ y $Q^* = 42$. La demanda se desplazó 6 unidades,
+pero la cantidad solo creció 2: el alza del precio frenó las otras 4.
+
+**Ejemplo con la oferta.** Una mejora reduce el coste $w$ de 10 a 5. La oferta pasa a
+ser $4p$ y el equilibrio, $p^* = 15$ y $Q^* = 60$. Aquí la derivada en el punto
+inicial habría predicho una bajada de solo 3,3 euros, no de 5. La oferta no es lineal
+en $w$, y **una derivada solo es fiable para cambios pequeños**.
+
+::: {.callout-note collapse="true"}
+## Por qué no se puede leer la demanda en los datos sin más
+Los precios y las cantidades que observamos son equilibrios, puntos donde se cruzan
+dos curvas que se mueven a la vez. Si los unimos con una línea, no obtenemos ni la
+demanda ni la oferta. Para trazar la demanda hace falta algo que mueva **solo la
+oferta**, como una helada que arruina una cosecha. Es el **problema de
+identificación**, y ese factor que mueve una sola curva se llama *variable
+instrumental*.
+:::
+
+## 5. Elasticidades
+
+La pendiente de una curva depende de las unidades: no es igual en kilos que en
+toneladas. La **elasticidad** evita el problema porque compara porcentajes. La de una
+variable $y$ respecto a otra $x$ es:
+
+$$
+\varepsilon_{y,x} = \frac{dy/y}{dx/x} = \frac{dy}{dx}\,\frac{x}{y}
+= \frac{d\ln y}{d\ln x}
+$$
+
+Indica, aproximadamente, en qué porcentaje cambia $y$ cuando $x$ aumenta un 1 %.
+
+### Elasticidad-precio de la demanda
+
+$$
+\varepsilon_D = \frac{dQ_D}{dp}\,\frac{p}{Q_D} \le 0
+$$
+
+| Valor | Demanda | Si $p$ sube un 1 %, la cantidad… |
+|:---|:---|:---|
+| $\lvert\varepsilon_D\rvert = 0$ | Perfectamente inelástica | no cambia |
+| $0 < \lvert\varepsilon_D\rvert < 1$ | Inelástica | baja menos de un 1 % |
+| $\lvert\varepsilon_D\rvert = 1$ | Unitaria | baja un 1 % |
+| $\lvert\varepsilon_D\rvert > 1$ | Elástica | baja más de un 1 % |
+| $\lvert\varepsilon_D\rvert \to \infty$ | Perfectamente elástica | cae a cero |
+
+La demanda es más elástica cuando:
+
+- hay **buenos sustitutivos**. Por eso la de una marca lo es más que la del producto
+  en general;
+- el bien pesa mucho en el **presupuesto**;
+- los compradores tienen **tiempo** para adaptarse. Los bienes duraderos pueden ser
+  una excepción, porque a corto plazo es fácil aplazar la compra.
+
+**Ejemplo.** En el equilibrio, $\varepsilon_D = -4\cdot\frac{20}{40} = -2$: si el
+precio sube un 1 %, la cantidad cae un 2 %.
+
+**Pendiente y elasticidad no son lo mismo.** Nuestra demanda es una recta, con
+pendiente constante, pero su elasticidad cambia a lo largo de ella:
+
+$$
+\varepsilon_D(p) = -\frac{4p}{120-4p} = -\frac{p}{30-p}
+$$
+
+Va de 0, cuando el precio es cero, a $-\infty$, cuando se acerca a 30. Vale $-1$ en el
+punto medio, $p = 15$. Para que la elasticidad sea constante, la demanda debe tener la
+forma $Q = A\,p^{-\eta}$. En ese caso $\ln Q = \ln A - \eta \ln p$, y $-\eta$ es la
+pendiente de una recta en logaritmos. De ahí que sea habitual estimar elasticidades
+con regresiones en logaritmos.
+
+::: {.callout-note collapse="true"}
+## Cuando solo tienes dos puntos: la elasticidad-arco
+Si el precio sube de 20 a 22, la cantidad baja de 40 a 32. Tomando como base el punto
+de partida, la elasticidad es $-20\,\%/10\,\% = -2$. Haciendo el camino inverso sale
+${25\,\%/(-9{,}1\,\%)} = -2{,}75$. Para que no dependa del sentido, se usan los valores
+medios:
+
+$$
+\varepsilon_{\text{arco}} = \frac{\Delta Q/\bar{Q}}{\Delta p/\bar{p}}
+= \frac{-8/36}{2/21} \approx -2{,}33
+$$
+:::
+
+### Elasticidad e ingresos
+
+¿Conviene subir el precio? El ingreso es $I(p) = p\,Q_D(p)$. Por la regla del
+producto:
+
+$$
+\frac{dI}{dp} = Q_D + p\,\frac{dQ_D}{dp} = Q_D\,(1 + \varepsilon_D)
+$$ {#eq-ingreso}
+
+- **Demanda inelástica** ($\lvert\varepsilon_D\rvert < 1$): subir el precio
+  **aumenta** el ingreso.
+- **Demanda elástica** ($\lvert\varepsilon_D\rvert > 1$): subir el precio lo
+  **reduce**.
+- El ingreso es máximo donde $\lvert\varepsilon_D\rvert = 1$.
+
+En el ejemplo, el ingreso es $120p - 4p^2$. Con $p = 20$ vale 800 y su derivada es
+$40\,(1-2) = -40$: subir el precio lo reduciría. El máximo, 900, está en $p = 15$.
+
+```{python}
+#| label: fig-ingreso
+#| fig-cap: "Arriba, la demanda y su elasticidad; abajo, el ingreso total. El máximo coincide con la elasticidad unitaria"
+import numpy as np
+import matplotlib.pyplot as plt
+
+Q = np.linspace(0, 120, 200)
+fig, (a1, a2) = plt.subplots(2, 1, figsize=(6, 6), sharex=True)
+
+a1.plot(Q, 30 - Q / 4, color="#2980b9", linewidth=2)
+a1.scatter([60], [15], color="black", zorder=5)
+a1.annotate("|ε| = 1", (60, 15), textcoords="offset points", xytext=(8, 6))
+a1.annotate("elástica: |ε| > 1", (24, 24), textcoords="offset points", xytext=(8, 6))
+a1.annotate("inelástica: |ε| < 1", (86, 8.5), textcoords="offset points", xytext=(4, 6))
+a1.set_ylabel("Precio (p)")
+a1.set_ylim(0, 34)
+a1.set_title("Elasticidad a lo largo de una demanda lineal")
+
+a2.plot(Q, (30 - Q / 4) * Q, color="#2c3e50", linewidth=2)
+a2.scatter([60], [900], color="black", zorder=5)
+a2.annotate("ingreso máximo: 900", (60, 900), ha="center",
+            textcoords="offset points", xytext=(0, 9))
+a2.set_ylabel("Ingreso total")
+a2.set_xlabel("Cantidad (Q)")
+a2.set_ylim(0, 1080)
+a2.set_xlim(0, 120)
+
+for a in (a1, a2):
+    a.axvline(60, color="gray", linestyle="--", linewidth=1)
+plt.tight_layout()
+plt.show()
+```
+
+Maximizar el ingreso no es maximizar el beneficio, porque producir cuesta. Aun así,
+la @eq-ingreso explica una paradoja: una mala cosecha puede **aumentar** los ingresos
+del conjunto de los agricultores. Si la demanda es inelástica, el precio sube más de
+lo que baja la cantidad.
+
+### Elasticidad-precio de la oferta
+
+$$
+\varepsilon_S = \frac{dQ_S}{dp}\,\frac{p}{Q_S} \ge 0
+$$
+
+Como la oferta de una empresa cumple $p = C'(q)$ y $dq/dp = 1/C''(q)$, su elasticidad
+es:
+
+$$
+\varepsilon_S = \frac{C'(q)}{q\,C''(q)}
+$$
+
+Es la inversa de la elasticidad del coste marginal. Si producir más apenas lo
+encarece, la oferta es muy elástica. Si la empresa está al límite de su capacidad, es
+casi inelástica.
+
+El **tiempo** es aquí decisivo. A muy corto plazo la cantidad está casi dada, como el
+pescado que ha llegado hoy a la lonja. A corto plazo se puede producir más con las
+mismas instalaciones. A largo plazo se amplían y entran empresas nuevas.
+
+**Ejemplo.** Con $Q_S = 2p$, $\varepsilon_S = 2\cdot\frac{p}{2p} = 1$ a cualquier
+precio. Ocurre en toda oferta lineal que pasa por el origen, sea cual sea su pendiente.
+
+### Elasticidad-renta
+
+$$
+\varepsilon_m = \frac{\partial Q_D}{\partial m}\,\frac{m}{Q_D}
+$$
+
+| Valor | Tipo de bien | Al subir la renta un 1 %, la cantidad… |
+|:---|:---|:---|
+| $\varepsilon_m < 0$ | Inferior | baja |
+| $0 < \varepsilon_m \le 1$ | Normal, de primera necesidad | sube, como mucho un 1 % |
+| $\varepsilon_m > 1$ | Normal, de lujo | sube más de un 1 % |
+
+«De lujo» describe cómo responde el gasto, no si el bien es caro. Un mismo bien puede
+cambiar de categoría según el nivel de renta.
+
+**No todos los bienes pueden ser de lujo.** Si toda la renta se gasta,
+$\sum_i p_i Q_i = m$. Derivando respecto a $m$ y llamando $s_i = p_iQ_i/m$ a la parte
+del presupuesto dedicada a cada bien:
+
+$$
+\sum_i p_i\,\frac{\partial Q_i}{\partial m} = 1
+\;\Longrightarrow\;
+\sum_i s_i\,\varepsilon_{m,i} = 1
+$$
+
+La media ponderada de las elasticidades-renta es 1. Es la **agregación de Engel**: si
+unos bienes están por encima, otros tienen que estar por debajo.
+
+### Elasticidad cruzada
+
+$$
+\varepsilon_{z} = \frac{\partial Q_D}{\partial p_z}\,\frac{p_z}{Q_D}
+$$
+
+- $\varepsilon_z > 0$: **sustitutivos**, como el café y el té. Si uno se encarece, se
+  compra más del otro.
+- $\varepsilon_z < 0$: **complementarios**, como las impresoras y la tinta. Si uno se
+  encarece, se compra menos de los dos.
+- $\varepsilon_z \approx 0$: bienes poco relacionados.
+
+También sirve para delimitar mercados. Si dos productos tienen una elasticidad cruzada
+alta, compiten entre sí aunque parezcan distintos.
+
+**Ejemplo.** En el equilibrio inicial, con $m = 1000$ y $p_z = 20$:
+
+$$
+\varepsilon_m = 0{,}03\cdot\frac{1000}{40} = 0{,}75, \qquad
+\varepsilon_z = 0{,}5\cdot\frac{20}{40} = 0{,}25
+$$
+
+Es un bien normal, de primera necesidad, y el otro es un sustitutivo.
+
+::: {.callout-note collapse="true"}
+## Las elasticidades de un bien suman cero
+Si todos los precios y la renta se duplican, el consumidor puede comprar exactamente
+lo mismo que antes, así que su demanda no cambia: es homogénea de grado cero. Por el
+teorema de Euler:
+
+$$
+\varepsilon_D + \sum_{j} \varepsilon_{z_j} + \varepsilon_m = 0
+$$
+
+donde la suma recorre todos los demás bienes. En el ejemplo,
+$-2 + 0{,}25 + 0{,}75 = -1$. El $+1$ que falta corresponde a los demás precios de la
+economía, que hemos mantenido constantes. Una demanda muy sensible a su precio lo es
+porque hay muchas alternativas en las que gastar el dinero.
+:::
+
+## 6. Qué más se deduce de las elasticidades
+
+### Predecir cambios sin conocer las curvas
+
+La @eq-estatica se puede escribir en porcentajes. Si la demanda se desplaza un
+${\delta\,\%}$ a cada precio:
+
+$$
+\%\Delta p^* \approx \frac{\delta}{\varepsilon_S + \lvert\varepsilon_D\rvert}, \qquad
+\%\Delta Q^* \approx \frac{\varepsilon_S\,\delta}{\varepsilon_S + \lvert\varepsilon_D\rvert}
+$$
+
+**Ejemplo.** Si la renta sube un 20 %, la demanda se desplaza un
+$0{,}75\cdot 20 = {15\,\%}$. El precio sube un $15/(1+2) = 5\,\%$, de 20 a 21, y la
+cantidad otro 5 %, de 40 a 42. Es lo que obtuvimos antes, ahora con solo tres
+elasticidades.
+
+La fórmula explica también por qué algunos precios son tan volátiles. Si la oferta y
+la demanda son muy inelásticas, como suele ocurrir a corto plazo con la energía o los
+alimentos básicos, el denominador es pequeño y cualquier perturbación mueve mucho el
+precio.
+
+### Quién paga un impuesto
+
+Si los vendedores pagan un impuesto $t$ por unidad, reciben $p - t$. El equilibrio es
+$D(p) = S(p - t)$. Derivando respecto a $t$ y evaluando en $t = 0$:
+
+$$
+\frac{dp}{dt} = \frac{S_p}{S_p - D_p}
+= \frac{\varepsilon_S}{\varepsilon_S + \lvert\varepsilon_D\rvert}
+$$
+
+Es la parte del impuesto que se traslada al comprador. El resto lo soporta el
+vendedor. **Paga más quien tiene la curva menos elástica**, y da igual a quién
+obligue la ley a ingresarlo.
+
+**Ejemplo.** Aquí la fracción es $1/(1+2) = 1/3$. Con $t = 6$, el comprador paga 22 en
+lugar de 20 y el vendedor recibe 16. La cantidad baja de 40 a 32. Los intercambios que
+dejan de hacerse suponen una pérdida de $\tfrac12\cdot 6\cdot 8 = 24$ que nadie
+recupera, ni siquiera Hacienda. El desarrollo completo está en
+[Intervención del Estado](09-intervencion-del-estado.qmd).
+
+## En síntesis
+
+- La demanda es la curva de beneficio marginal de los compradores y la oferta, la de
+  coste marginal de los vendedores. Sus pendientes salen de las condiciones de
+  segundo orden.
+- El precio del propio bien nos mueve por la curva. Los demás factores la desplazan.
+- En el equilibrio, $Q_D = Q_S$. Con pendientes normales es único y estable, y en
+  competencia, sin fallos de mercado, maximiza el excedente total.
+- Si se mueve la demanda, precio y cantidad van en el mismo sentido; si se mueve la
+  oferta, en sentidos opuestos.
+- La elasticidad mide respuestas en porcentajes. Decide si subir el precio aumenta el
+  ingreso, cuánto cambia el equilibrio y quién soporta un impuesto.
+- La elasticidad-renta distingue bienes inferiores, necesarios y de lujo; la cruzada,
+  sustitutivos y complementarios.
