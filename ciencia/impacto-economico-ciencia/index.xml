@@ -10,7 +10,2265 @@
 <atom:link href="https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>El mercado de científicos: oferta, demanda y telarañas</title>
+  <link>https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>En pocas palabras: qué puedes sacar de aquí
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Más dinero para la ciencia no es automáticamente más ciencia.</strong> Si no hay más científicos a los que contratar, una parte del dinero solo sube los sueldos <span class="citation" data-cites="goolsbee1998">(Goolsbee 1998)</span>.</li>
+<li><strong>Un científico tarda años en formarse.</strong> Quien empieza hoy un doctorado porque hay trabajo puede acabarlo cuando ya no lo haya. Ocurrió en la biomedicina de Estados Unidos <span class="citation" data-cites="blumekohout2013">(Blume-Kohout y Clack 2013)</span>.</li>
+<li><strong>Los acelerones y frenazos hacen daño.</strong> Un presupuesto que crece poco a poco y de forma previsible permite que la gente se forme a tiempo.</li>
+<li><strong>Hay dos palancas: pagar proyectos o formar personas.</strong> Las dos aumentan la investigación, pero una sube los salarios y la otra los baja.</li>
+<li><strong>Muchos científicos cobran menos a cambio de investigar lo que les gusta</strong> <span class="citation" data-cites="stern1999">(Stern 1999)</span>. Esa vocación abarata la ciencia, pero tiene un límite: si la empresa paga mucho más, se van.</li>
+<li><strong>La universidad no puede contratar a todos los doctores que forma.</strong> No es un fracaso si hay empresas que los necesiten. En España, las empresas emplean a cuatro de cada diez investigadores; en Corea del Sur, a ocho <span class="citation" data-cites="eurostatpersonal">(Eurostat 2026c)</span>.</li>
+</ul>
+<p>El resto de la entrada explica de dónde salen estas ideas, con modelos, datos y estudios.</p>
+</div>
+</div>
+<p>La ciencia la hacen personas, y esas personas se contratan en un mercado. Aquí aplicamos a ese mercado las herramientas de <a href="../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html">Oferta, demanda y equilibrio</a>: elasticidades, desplazamientos y el modelo de la telaraña. La pregunta de fondo es la de la <a href="../../ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html">primera entrada de esta serie</a>: cuánta ciencia compra un euro más.</p>
+<p>Las afirmaciones empíricas llevan su referencia, con enlace en la lista final. Los ejemplos y simulaciones marcados como <em>ilustrativos</em> usan números inventados.</p>
+<section id="quién-demanda-y-quién-ofrece" class="level2">
+<h2 class="anchored" data-anchor-id="quién-demanda-y-quién-ofrece">1. Quién demanda y quién ofrece</h2>
+<section id="la-demanda-laboratorios-y-empresas" class="level3">
+<h3 class="anchored" data-anchor-id="la-demanda-laboratorios-y-empresas">La demanda: laboratorios y empresas</h3>
+<p>Contratar a un investigador más compensa mientras lo que aporta supere lo que cuesta. Si <img src="https://latex.codecogs.com/png.latex?F(L)"> es la producción científica con <img src="https://latex.codecogs.com/png.latex?L"> investigadores, <img src="https://latex.codecogs.com/png.latex?v"> el valor que el empleador da a cada unidad y <img src="https://latex.codecogs.com/png.latex?w"> el salario, el óptimo cumple:</p>
+<p><span id="eq-demanda-cientificos"><img src="https://latex.codecogs.com/png.latex?%0Av%5C,F'(L)%20=%20w%0A%5Ctag%7B1%7D"></span></p>
+<p>Como los rendimientos son decrecientes (<img src="https://latex.codecogs.com/png.latex?F''%20%3C%200">), un salario mayor reduce la contratación. La demanda se desplaza cuando cambia <img src="https://latex.codecogs.com/png.latex?v">: más presupuesto público, una tecnología prometedora o un mercado más grande para el producto.</p>
+<p>¿Quién contrata? Depende mucho del país:</p>
+<div id="cell-fig-sectores-inv" class="cell" data-execution_count="1">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb1-2"></span>
+<span id="cb1-3"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># total, empresas, Administración, enseñanza superior (EJC, 2023)</span></span>
+<span id="cb1-4">datos <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> {</span>
+<span id="cb1-5">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Corea del Sur"</span>: (<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">490255.9</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">401579.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">29299.1</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">49657.2</span>),</span>
+<span id="cb1-6">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Estados Unidos"</span>: (<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1733124.3</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1323977</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">98067</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">198745</span>),</span>
+<span id="cb1-7">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Japón"</span>: (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">699232</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">523548</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">30015</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">137593</span>),</span>
+<span id="cb1-8">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Alemania"</span>: (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">500166</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">312852</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">53508</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">121503</span>),</span>
+<span id="cb1-9">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Francia"</span>: (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">356378</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">222409</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">31868</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">96248</span>),</span>
+<span id="cb1-10">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"China"</span>: (<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3001302.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1776988.3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">484550.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">739763.7</span>),</span>
+<span id="cb1-11">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"UE-27"</span>: (<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2155631.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1227250.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">219196.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">680038.4</span>),</span>
+<span id="cb1-12">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Portugal"</span>: (<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">62410.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">28340.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1821.7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">31073.1</span>),</span>
+<span id="cb1-13">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Italia"</span>: (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">170062</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">73185</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">27672</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">64202</span>),</span>
+<span id="cb1-14">    <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"España"</span>: (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">175044</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">71234</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">25338</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">77974</span>),</span>
+<span id="cb1-15">}</span>
+<span id="cb1-16">paises <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">sorted</span>(datos, key<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">lambda</span> k: datos[k][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> datos[k][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>])</span>
+<span id="cb1-17">emp <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> datos[k][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> datos[k][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> k <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> paises]</span>
+<span id="cb1-18">pub <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> (datos[k][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> datos[k][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>]) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> datos[k][<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> k <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> paises]</span>
+<span id="cb1-19">otr <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">max</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> a <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> b) <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> a, b <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">zip</span>(emp, pub)]</span>
+<span id="cb1-20"></span>
+<span id="cb1-21">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4.6</span>))</span>
+<span id="cb1-22">opc <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">dict</span>(height<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.62</span>, edgecolor<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"white"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.5</span>)</span>
+<span id="cb1-23">ax.barh(paises, emp, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#257de0"</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Empresas"</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span>opc)</span>
+<span id="cb1-24">ax.barh(paises, pub, left<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>emp, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#f47230"</span>,</span>
+<span id="cb1-25">        label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Universidades y centros públicos"</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span>opc)</span>
+<span id="cb1-26">ax.barh(paises, otr, left<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>[a <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> b <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> a, b <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">zip</span>(emp, pub)], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#d9d9d9"</span>,</span>
+<span id="cb1-27">        label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Otros"</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span>opc)</span>
+<span id="cb1-28"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> i, (a, b) <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">enumerate</span>(<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">zip</span>(emp, pub)):</span>
+<span id="cb1-29">    ax.text(a <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, i, <span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>a<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:.0f}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>, ha<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"center"</span>, va<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"center"</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"white"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>)</span>
+<span id="cb1-30">    ax.text(a <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> b <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, i, <span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>b<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:.0f}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>, ha<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"center"</span>, va<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"center"</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#191919"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>)</span>
+<span id="cb1-31">ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span>)</span>
+<span id="cb1-32">ax.set_xticks([])</span>
+<span id="cb1-33">ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">% d</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">e los investigadores"</span>)</span>
+<span id="cb1-34">ax.tick_params(axis<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"y"</span>, length<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>)</span>
+<span id="cb1-35"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> s <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"top"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"right"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"bottom"</span>):</span>
+<span id="cb1-36">    ax.spines[s].set_visible(<span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb1-37">ax.spines[<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"left"</span>].set_color(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c2c2c2"</span>)</span>
+<span id="cb1-38">ax.legend(loc<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"lower center"</span>, bbox_to_anchor<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.4</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), ncol<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, frameon<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>,</span>
+<span id="cb1-39">          fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8.5</span>, columnspacing<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.2</span>, handlelength<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.4</span>)</span>
+<span id="cb1-40">plt.tight_layout()</span>
+<span id="cb1-41">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-sectores-inv" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sectores-inv-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos_files/figure-html/fig-sectores-inv-output-1.png" width="571" height="432" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sectores-inv-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1: Dónde trabajan los investigadores, en 2023. Porcentaje del total, en equivalentes a jornada completa. «Otros» incluye entidades privadas sin ánimo de lucro y la diferencia con el total publicado. Cálculo propio con datos de Eurostat
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>España está en el extremo de la Figura&nbsp;1: las empresas emplean al 41&nbsp;% de los investigadores, frente al 57&nbsp;% de la UE y el 82&nbsp;% de Corea <span class="citation" data-cites="eurostatpersonal">(Eurostat 2026c)</span>. Por eso el mercado español depende más del presupuesto público.</p>
+</section>
+<section id="la-oferta-quién-decide-ser-científico" class="level3">
+<h3 class="anchored" data-anchor-id="la-oferta-quién-decide-ser-científico">La oferta: quién decide ser científico</h3>
+<p>Investigar exige renunciar a otro trabajo. Supón que ese otro empleo paga <img src="https://latex.codecogs.com/png.latex?%5Cbar%20w"> y que cada persona valora en <img src="https://latex.codecogs.com/png.latex?a"> euros al año la satisfacción de investigar. Será científica si:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0Aw%20+%20a%20%5Cge%20%5Cbar%20w%0A"></p>
+<p>Si <img src="https://latex.codecogs.com/png.latex?N"> personas tienen la formación necesaria y <img src="https://latex.codecogs.com/png.latex?G"> es la función de distribución de <img src="https://latex.codecogs.com/png.latex?a">, la oferta y su pendiente son:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AS(w)%20=%20N%5C,%5Cbigl%5B1%20-%20G(%5Cbar%20w%20-%20w)%5Cbigr%5D,%20%5Cqquad%20S'(w)%20=%20N%5C,g(%5Cbar%20w%20-%20w)%20%3E%200%0A"></p>
+<p>donde <img src="https://latex.codecogs.com/png.latex?g%20=%20G'">. Los más vocacionales entran primero, y para atraer a los siguientes hay que pagar más. La persona marginal cobra <img src="https://latex.codecogs.com/png.latex?w%20=%20%5Cbar%20w%20-%20a">, menos de lo que ganaría fuera. Esa diferencia se llama <strong>diferencial compensatorio</strong>.</p>
+<p>A corto plazo <img src="https://latex.codecogs.com/png.latex?N"> está casi fijo, porque formar investigadores lleva años. A largo plazo puede crecer. De ahí que la oferta sea poco elástica primero y más elástica después.</p>
+</section>
+<section id="el-doctorado-como-inversión" class="level3">
+<h3 class="anchored" data-anchor-id="el-doctorado-como-inversión">El doctorado como inversión</h3>
+<p>Para aumentar <img src="https://latex.codecogs.com/png.latex?N">, alguien tiene que decidir formarse. Mientras dura el doctorado, <img src="https://latex.codecogs.com/png.latex?T"> años, cobra <img src="https://latex.codecogs.com/png.latex?b"> en lugar de <img src="https://latex.codecogs.com/png.latex?%5Cbar%20w">. Después gana <img src="https://latex.codecogs.com/png.latex?w">. Sin contar la vocación y con una carrera muy larga, le compensa si:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cunderbrace%7B%5Cint_T%5E%7B%5Cinfty%7D%20(w%20-%20%5Cbar%20w)%5C,e%5E%7B-rt%7D%5C,dt%7D_%7B%5Ctext%7Blo%20que%20gana%20despu%C3%A9s%7D%7D%0A%5C;%5Cge%5C;%0A%5Cunderbrace%7B%5Cint_0%5E%7BT%7D%20(%5Cbar%20w%20-%20b)%5C,e%5E%7B-rt%7D%5C,dt%7D_%7B%5Ctext%7Bcoste%20de%20oportunidad%7D%7D%0A"></p>
+<p>Resolviendo las integrales:</p>
+<p><span id="eq-doctorado"><img src="https://latex.codecogs.com/png.latex?%0Aw%20%5C;%5Cge%5C;%20%5Cbar%20w%20+%20(%5Cbar%20w%20-%20b)%5C,%5Cbigl(e%5E%7BrT%7D%20-%201%5Cbigr)%0A%5Ctag%7B2%7D"></span></p>
+<p><em>Ejemplo ilustrativo.</em> Con <img src="https://latex.codecogs.com/png.latex?%5Cbar%20w%20=%2030%5C,000"> euros, <img src="https://latex.codecogs.com/png.latex?b%20=%2018%5C,000">, <img src="https://latex.codecogs.com/png.latex?r%20=%205%5C,%5C%25"> y cuatro años, el salario posterior debe llegar a unos 32 700 euros. Si es menor, solo harán el doctorado quienes valoren investigar lo suficiente para compensar la diferencia.</p>
+<p>La Ecuación&nbsp;2 señala tres formas de atraer doctorandos: pagarles más durante la tesis (subir <img src="https://latex.codecogs.com/png.latex?b">), acortarla (bajar <img src="https://latex.codecogs.com/png.latex?T">) o mejorar lo que viene después (subir <img src="https://latex.codecogs.com/png.latex?w">).</p>
+</section>
+</section>
+<section id="el-dinero-compra-ciencia-o-sube-salarios" class="level2">
+<h2 class="anchored" data-anchor-id="el-dinero-compra-ciencia-o-sube-salarios">2. ¿El dinero compra ciencia o sube salarios?</h2>
+<section id="el-reparto-depende-de-la-elasticidad" class="level3">
+<h3 class="anchored" data-anchor-id="el-reparto-depende-de-la-elasticidad">El reparto depende de la elasticidad</h3>
+<p>Supón que el presupuesto público <img src="https://latex.codecogs.com/png.latex?B"> se gasta entero en salarios. La demanda es <img src="https://latex.codecogs.com/png.latex?L%20=%20B/w">, con elasticidad <img src="https://latex.codecogs.com/png.latex?-1">. Si la elasticidad de la oferta es <img src="https://latex.codecogs.com/png.latex?%5Cvarepsilon">, un aumento del presupuesto del <img src="https://latex.codecogs.com/png.latex?g%5C,%5C%25"> se reparte así:</p>
+<p><span id="eq-reparto"><img src="https://latex.codecogs.com/png.latex?%0A%5C%25%5CDelta%20w%20%5Capprox%20%5Cfrac%7Bg%7D%7B1+%5Cvarepsilon%7D,%20%5Cqquad%0A%5C%25%5CDelta%20L%20%5Capprox%20%5Cfrac%7B%5Cvarepsilon%5C,g%7D%7B1+%5Cvarepsilon%7D%0A%5Ctag%7B3%7D"></span></p>
+<p>Es la misma fórmula que reparte la carga de un impuesto. Con oferta totalmente inelástica (<img src="https://latex.codecogs.com/png.latex?%5Cvarepsilon%20=%200">), todo el dinero nuevo se va en salarios. Con oferta muy elástica, casi todo se convierte en investigadores.</p>
+<div id="cell-fig-reparto" class="cell" data-execution_count="2">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> np</span>
+<span id="cb2-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb2-3"></span>
+<span id="cb2-4">L <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.linspace(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">60</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">150</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">200</span>)</span>
+<span id="cb2-5">fig, axes <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3.7</span>), sharey<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">True</span>)</span>
+<span id="cb2-6"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> ax, eps, titulo <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">zip</span>(axes, (<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.25</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Corto plazo (ε = 0,25)"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Largo plazo (ε = 2)"</span>)):</span>
+<span id="cb2-7">    ax.plot(L, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> L, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2980b9"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb2-8">    ax.plot(L, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.3</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> L, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#2980b9"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, linestyle<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"--"</span>)</span>
+<span id="cb2-9">    ax.plot(L, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> (L <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span>) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> eps), color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c0392b"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>)</span>
+<span id="cb2-10">    w1, L1 <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.3</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> eps)), <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.3</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> (eps <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> eps))</span>
+<span id="cb2-11">    ax.scatter([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span>, L1], [<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span>, w1], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"black"</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, s<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">25</span>)</span>
+<span id="cb2-12">    ax.annotate(<span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"salario +</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>w1 <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:.0f}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;"> %</span><span class="ch" style="color: #20794D;
+background-color: null;
+font-style: inherit;">\n</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">empleo +</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>L1 <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:.0f}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;"> %"</span>, (L1, w1),</span>
+<span id="cb2-13">                xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">112.5</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">142</span>), fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>)</span>
+<span id="cb2-14">    ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"D"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">142</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1e4</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">142</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">13</span>))</span>
+<span id="cb2-15">    ax.annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"D'"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">142</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.3e4</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">142</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>))</span>
+<span id="cb2-16">    ax.set_title(titulo, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10.5</span>)</span>
+<span id="cb2-17">    ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Investigadores (L)"</span>)</span>
+<span id="cb2-18">    ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">60</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">150</span>)</span>
+<span id="cb2-19">    ax.set_ylim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">50</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">160</span>)</span>
+<span id="cb2-20">axes[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>].annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"S"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">87</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">57</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>))</span>
+<span id="cb2-21">axes[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>].annotate(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"S"</span>, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">64</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">80</span>), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">14</span>))</span>
+<span id="cb2-22">axes[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>].set_ylabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Salario (w)"</span>)</span>
+<span id="cb2-23">plt.tight_layout()</span>
+<span id="cb2-24">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-reparto" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-reparto-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos_files/figure-html/fig-reparto-output-1.png" width="563" height="345" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-reparto-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;2: Ejemplo ilustrativo: el mismo aumento del 30 % del presupuesto con una oferta poco elástica (izquierda) y otra más elástica (derecha). Salario e investigadores iniciales = 100
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="citation" data-cites="goolsbee1998">Goolsbee (1998)</span> estudió este efecto en Estados Unidos. La mayor parte del gasto en I+D son salarios y la oferta de investigadores es bastante inelástica, así que una parte significativa del gasto público acaba en sueldos más altos. Calcula que, por ignorarlo, las estimaciones habituales de la eficacia de la política de I+D podrían ser entre un 30&nbsp;% y un 50&nbsp;% demasiado optimistas.</p>
+<p>Que suban los salarios no es dinero tirado. Es una transferencia a los investigadores y, con el tiempo, atrae a más personas a la profesión. Pero no compra más ciencia hoy.</p>
+</section>
+<section id="el-efecto-sobre-las-empresas" class="level3">
+<h3 class="anchored" data-anchor-id="el-efecto-sobre-las-empresas">El efecto sobre las empresas</h3>
+<p>Las empresas contratan en el mismo mercado y también pagan ese salario más alto. Si el sector público emplea a una fracción <img src="https://latex.codecogs.com/png.latex?s"> de los investigadores y la demanda de las empresas tiene elasticidad <img src="https://latex.codecogs.com/png.latex?-%5Ceta">, igualando el cambio de la oferta con el de las dos demandas:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cvarepsilon%5C,%5Chat%20w%20=%20s%5C,(%5Chat%20B%20-%20%5Chat%20w)%20-%20(1-s)%5C,%5Ceta%5C,%5Chat%20w%0A%5C;%5CLongrightarrow%5C;%0A%5Chat%20w%20=%20%5Cfrac%7Bs%5C,%5Chat%20B%7D%7B%5Cvarepsilon%20+%20s%20+%20(1-s)%5C,%5Ceta%7D%0A"></p>
+<p>donde el acento circunflejo indica cambio porcentual.</p>
+<p><em>Ejemplo ilustrativo.</em> Con <img src="https://latex.codecogs.com/png.latex?s%20=%200%7B,%7D4">, <img src="https://latex.codecogs.com/png.latex?%5Ceta%20=%201"> y <img src="https://latex.codecogs.com/png.latex?%5Cvarepsilon%20=%200%7B,%7D25">, un 10&nbsp;% más de presupuesto sube el salario un 3,2&nbsp;%. El sector público contrata un 6,8&nbsp;% más, pero las empresas un 3,2&nbsp;% menos. El total de investigadores crece solo un 0,8&nbsp;%.</p>
+<p>Goolsbee advierte de este desplazamiento. En la <a href="../../ciencia/impacto-economico-ciencia/02-id-empresarial-ventaja-competitiva.html">entrada sobre I+D empresarial</a> vimos fuerzas en sentido contrario: la ciencia pública también hace más productiva la investigación privada, lo que aumenta su demanda. El efecto neto depende de cuál pese más.</p>
+</section>
+</section>
+<section id="la-telaraña-de-los-doctores" class="level2">
+<h2 class="anchored" data-anchor-id="la-telaraña-de-los-doctores">3. La telaraña de los doctores</h2>
+<section id="por-qué-hay-ciclos" class="level3">
+<h3 class="anchored" data-anchor-id="por-qué-hay-ciclos">Por qué hay ciclos</h3>
+<p>En el <a href="../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.html#cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña">modelo de la telaraña</a> el agricultor siembra mirando el precio de hoy y vende al de mañana. Un estudiante hace algo parecido: elige carrera con el mercado de hoy y trabaja en el de dentro de varios años.</p>
+<p><span class="citation" data-cites="freeman1976">Freeman (1976)</span> aplicó esta idea a los ingenieros de Estados Unidos. Si faltan ingenieros, suben los salarios iniciales y se matriculan más estudiantes. Cuando se gradúan todos a la vez, los salarios caen, se matriculan menos y el ciclo vuelve a empezar.</p>
+<p>Podemos representarlo con dos ecuaciones. El número de investigadores <img src="https://latex.codecogs.com/png.latex?L_t"> cambia por las salidas, a una tasa <img src="https://latex.codecogs.com/png.latex?%5Cdelta">, y por quienes empezaron a formarse hace <img src="https://latex.codecogs.com/png.latex?T"> años, <img src="https://latex.codecogs.com/png.latex?e_%7Bt-T%7D">:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AL_t%20=%20(1-%5Cdelta)%5C,L_%7Bt-1%7D%20+%20e_%7Bt-T%7D,%20%5Cqquad%0Ae_t%20=%20%5Cdelta%5C,L_0%5Cleft(%5Cfrac%7Bw%5E%7Be%7D_t%7D%7Bw_0%7D%5Cright)%5E%7B%5Cgamma%7D%0A"></p>
+<p>El número de nuevos estudiantes depende del salario que <strong>esperan</strong>, <img src="https://latex.codecogs.com/png.latex?w%5Ee_t">. Aquí está la clave. Comparamos dos casos extremos:</p>
+<ul>
+<li><strong>Miopes:</strong> creen que el salario futuro será el actual, <img src="https://latex.codecogs.com/png.latex?w%5Ee_t%20=%20w_t">.</li>
+<li><strong>Previsores:</strong> anticipan correctamente los salarios que habrá cuando terminen.</li>
+</ul>
+<p>La Figura&nbsp;3 muestra qué ocurre si el presupuesto se duplica en cinco años y luego se estanca.</p>
+<div id="cell-fig-boom" class="cell" data-execution_count="3">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> np</span>
+<span id="cb3-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb3-3"></span>
+<span id="cb3-4">T, delta, gamma, r <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span></span>
+<span id="cb3-5">ini, n <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> T <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">260</span>                       <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># el año 0 está en la posición ini</span></span>
+<span id="cb3-6">B <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.ones(n)</span>
+<span id="cb3-7"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> t <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>):</span>
+<span id="cb3-8">    B[ini <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> (t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5</span>)</span>
+<span id="cb3-9">B[ini <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>:] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span></span>
+<span id="cb3-10"></span>
+<span id="cb3-11"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Estudiantes miopes: se matriculan según el salario actual</span></span>
+<span id="cb3-12">L_m, w_m, e <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.ones(n), np.ones(n), np.full(n, delta)</span>
+<span id="cb3-13"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> t <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, n):</span>
+<span id="cb3-14">    L_m[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> delta) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> L_m[t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> (e[t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> T] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&gt;=</span> T <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">else</span> delta)</span>
+<span id="cb3-15">    w_m[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> B[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> L_m[t]</span>
+<span id="cb3-16">    e[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> delta <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> w_m[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> gamma</span>
+<span id="cb3-17"></span>
+<span id="cb3-18"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># Estudiantes previsores: punto fijo sobre la senda futura de salarios</span></span>
+<span id="cb3-19">e, rho <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.full(n, delta), (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> delta) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> r)</span>
+<span id="cb3-20"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> _ <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1500</span>):</span>
+<span id="cb3-21">    L_p <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.ones(n)</span>
+<span id="cb3-22">    <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> t <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, n):</span>
+<span id="cb3-23">        L_p[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> delta) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> L_p[t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> (e[t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> T] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">if</span> t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&gt;=</span> T <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">else</span> delta)</span>
+<span id="cb3-24">    w_p <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> B <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> L_p</span>
+<span id="cb3-25">    V <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.full(n <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> T <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, w_p[<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>])       <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># media descontada de salarios futuros</span></span>
+<span id="cb3-26">    <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> t <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(n <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>):</span>
+<span id="cb3-27">        V[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> rho) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> w_p[t] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> rho <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> V[t <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]</span>
+<span id="cb3-28">    nueva <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.full(n, delta)</span>
+<span id="cb3-29">    nueva[ini:] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> delta <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> V[ini <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> T:n <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> T] <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> gamma</span>
+<span id="cb3-30">    e <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.95</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> e <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.05</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> nueva</span>
+<span id="cb3-31"></span>
+<span id="cb3-32">años <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.arange(<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">41</span>)</span>
+<span id="cb3-33">sel <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">slice</span>(ini <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, ini <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">41</span>)</span>
+<span id="cb3-34">fig, (a1, a2) <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5.8</span>), sharex<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">True</span>)</span>
+<span id="cb3-35"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> ax, miope, prev, final, titulo <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> (</span>
+<span id="cb3-36">        (a1, w_m, w_p, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>), <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Salario"</span>),</span>
+<span id="cb3-37">        (a2, L_m, L_p, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">**</span> (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>), <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Número de investigadores"</span>)):</span>
+<span id="cb3-38">    ax.axhline(final, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c2c2c2"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.2</span>)</span>
+<span id="cb3-39">    ax.plot(años, miope[sel], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#f47230"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Estudiantes miopes"</span>)</span>
+<span id="cb3-40">    ax.plot(años, prev[sel], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#257de0"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Estudiantes previsores"</span>)</span>
+<span id="cb3-41">    ax.set_title(titulo, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">10.5</span>)</span>
+<span id="cb3-42">    ax.set_xlim(<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">40</span>)</span>
+<span id="cb3-43">a1.set_ylim(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2.15</span>)</span>
+<span id="cb3-44">a2.set_ylim(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2.6</span>)</span>
+<span id="cb3-45">a1.legend(frameon<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>)</span>
+<span id="cb3-46">a2.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Años desde que empieza el aumento"</span>)</span>
+<span id="cb3-47">plt.tight_layout()</span>
+<span id="cb3-48">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-boom" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-boom-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos_files/figure-html/fig-boom-output-1.png" width="569" height="546" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-boom-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;3: Simulación ilustrativa: el presupuesto se duplica entre los años 0 y 5 y luego queda constante. Formación de 5 años, salidas del 5 % anual, γ = 3. Valores iniciales = 1. La línea gris es el nuevo equilibrio a largo plazo
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Con estudiantes miopes, el salario se dobla mientras no llegan doctores nuevos. Las aulas se llenan, y hacia el año 14 hay un 41&nbsp;% más de investigadores de los que el presupuesto puede sostener a largo plazo. El salario cae entonces por debajo del inicial, aunque el presupuesto sea el doble. Con estudiantes previsores no hay ese exceso.</p>
+<p>El modelo exagera los salarios porque supone que nadie más puede hacer ese trabajo mientras tanto y que todo el presupuesto se gasta en sueldos.</p>
+</section>
+<section id="son-miopes-los-estudiantes" class="level3">
+<h3 class="anchored" data-anchor-id="son-miopes-los-estudiantes">¿Son miopes los estudiantes?</h3>
+<p>Los estudios discrepan:</p>
+<ul>
+<li><strong>Bastante previsores.</strong> <span class="citation" data-cites="ryoo2004">Ryoo y Rosen (2004)</span> encuentran que las matrículas en ingeniería son muy sensibles a las perspectivas profesionales, y que un modelo con estudiantes que miran hacia delante se ajusta razonablemente a los datos.</li>
+<li><strong>Bastante miopes.</strong> <span class="citation" data-cites="blumekohout2013">Blume-Kohout y Clack (2013)</span> estudian los doctorados biomédicos. Las matrículas responden a la situación del mercado cuando se empieza el doctorado. Lo que más se ajusta a ellas es la disponibilidad de becas y contratos de los NIH, los institutos de salud de Estados Unidos.</li>
+</ul>
+<p>Pueden ser compatibles, porque se trata de profesiones distintas. En ingeniería, el mercado es sobre todo empresarial. En biomedicina, el dinero que contrata doctores y el que los forma sale en gran medida del mismo presupuesto.</p>
+</section>
+<section id="el-caso-de-los-nih" class="level3">
+<h3 class="anchored" data-anchor-id="el-caso-de-los-nih">El caso de los NIH</h3>
+<p>El presupuesto de los NIH se duplicó entre 1998 y 2003 y después se estancó. Es casi el experimento de la Figura&nbsp;3:</p>
+<ol type="1">
+<li>Aumentó la demanda y subieron los salarios relativos y el empleo de los científicos biomédicos <span class="citation" data-cites="blumekohout2013">(Blume-Kohout y Clack 2013)</span>.</li>
+<li>Las universidades crecieron y las solicitudes se dispararon. La proporción de proyectos aprobados bajó del 31&nbsp;% en 1998 al 23&nbsp;% en 2005 <span class="citation" data-cites="nature2006">(Giles y Wadman 2006)</span>.</li>
+<li>El frenazo provocó graves problemas de ajuste <span class="citation" data-cites="freeman2009">(Freeman y Van Reenen 2009)</span>. La etapa posdoctoral se alargó, sin que aumentaran en conjunto las publicaciones de esos investigadores <span class="citation" data-cites="hur2015">(Hur et&nbsp;al. 2015)</span>.</li>
+<li><span class="citation" data-cites="ginther2026">Ginther y Rosenbloom (2026)</span> concluyen que la duplicación elevó la oferta y la demanda de posdoctorales, pero acabó empeorando sus condiciones de empleo.</li>
+</ol>
+<p>La lección no es que el dinero sobrara. Es que <strong>también importa el ritmo</strong>.</p>
+</section>
+</section>
+<section id="españa-cuando-el-salario-no-se-mueve" class="level2">
+<h2 class="anchored" data-anchor-id="españa-cuando-el-salario-no-se-mueve">4. España: cuando el salario no se mueve</h2>
+<p>En la universidad y los centros públicos los salarios se fijan en gran parte por norma. Si el precio no se ajusta, lo hace la cantidad. Con un salario fijo <img src="https://latex.codecogs.com/png.latex?w_f">, se contrata a:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0AL%20=%20%5Cmin%5Cleft%5C%7BS(w_f),%5C;%20%5Cfrac%7BB%7D%7Bw_f%7D%5Cright%5C%7D%0A"></p>
+<ul>
+<li>Si el presupuesto es escaso, hay <strong>exceso de oferta</strong>: más personas cualificadas que plazas. El ajuste llega en forma de colas, contratos temporales y emigración.</li>
+<li>Si el salario es bajo para lo que ofrece la empresa, hay <strong>exceso de demanda</strong>: plazas que no se cubren.</li>
+</ul>
+<p>Ambas cosas pueden ocurrir a la vez en disciplinas distintas.</p>
+<p>La crisis financiera muestra el primer caso:</p>
+<div id="cell-fig-espana" class="cell" data-execution_count="4">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> numpy <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> np</span>
+<span id="cb4-2"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb4-3"></span>
+<span id="cb4-4">año <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.arange(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2009</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2025</span>)</span>
+<span id="cb4-5">presup <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.array([<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8699.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8308.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">7252.3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6185.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5682.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5776.7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6042.3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6055.3</span>,</span>
+<span id="cb4-6">                   <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">5996.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6268.7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6482.7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6963.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">7492.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8002.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8996.6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9512.0</span>])</span>
+<span id="cb4-7">empresas <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.array([<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">46152.6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">45377.3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">44914.9</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">44920.3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">44713.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">44688.6</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">45151</span>,</span>
+<span id="cb4-8">                     <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">47222.3</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">49571</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">54359.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">54888.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">55299.1</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">60374</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">64912</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">71234</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">75375</span>])</span>
+<span id="cb4-9">admin <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.array([<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">24164.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">24377.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">22892.6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">21849.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20672.7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20180.2</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">19961.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20663.3</span>,</span>
+<span id="cb4-10">                  <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">20844.3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">21421.9</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">22146.6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">22526.8</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">23418</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">23742</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">25338</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">26897</span>])</span>
+<span id="cb4-11">univ <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> np.array([<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">63174.7</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">64589.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">62185.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">59775.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">57640.8</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">57156.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">57106.5</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">58412.6</span>,</span>
+<span id="cb4-12">                 <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">62541.9</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">64007.3</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">66630.4</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">67211.8</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">69984</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">72568</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">77974</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">81604</span>])</span>
+<span id="cb4-13">series <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Investigadores</span><span class="ch" style="color: #20794D;
+background-color: null;
+font-style: inherit;">\n</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">en empresas"</span>, empresas, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#257de0"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"-"</span>),</span>
+<span id="cb4-14">          (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Investigadores,</span><span class="ch" style="color: #20794D;
+background-color: null;
+font-style: inherit;">\n</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">sector público"</span>, admin <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> univ, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#f47230"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"-"</span>),</span>
+<span id="cb4-15">          (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Presupuesto</span><span class="ch" style="color: #20794D;
+background-color: null;
+font-style: inherit;">\n</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">público de I+D"</span>, presup, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#666666"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"--"</span>)]</span>
+<span id="cb4-16"></span>
+<span id="cb4-17">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4.2</span>))</span>
+<span id="cb4-18">ax.axhline(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c2c2c2"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>)</span>
+<span id="cb4-19"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> nombre, y, color, estilo <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> series:</span>
+<span id="cb4-20">    ind <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span> <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> y <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> y[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>]</span>
+<span id="cb4-21">    ax.plot(año, ind, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>color, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, linestyle<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>estilo)</span>
+<span id="cb4-22">    ax.annotate(nombre, (<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2024</span>, ind[<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]), textcoords<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"offset points"</span>, xytext<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8</span>),</span>
+<span id="cb4-23">                fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8.5</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#191919"</span>, annotation_clip<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb4-24">ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2009</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2024</span>)</span>
+<span id="cb4-25">ax.set_xticks([<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2009</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2012</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2015</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2018</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2021</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2024</span>])</span>
+<span id="cb4-26">ax.set_ylim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">55</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">170</span>)</span>
+<span id="cb4-27">ax.set_ylabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"2009 = 100"</span>)</span>
+<span id="cb4-28"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> s <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"top"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"right"</span>):</span>
+<span id="cb4-29">    ax.spines[s].set_visible(<span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb4-30">plt.tight_layout()</span>
+<span id="cb4-31">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-espana" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-espana-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos_files/figure-html/fig-espana-output-1.png" width="569" height="394" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-espana-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;4: España, 2009 = 100. Presupuesto público de I+D (en euros corrientes) e investigadores en equivalentes a jornada completa. «Sector público» suma Administración y enseñanza superior. Los datos más recientes pueden revisarse. Cálculo propio con datos de Eurostat
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Entre 2009 y 2013 el presupuesto público de I+D cayó un 35&nbsp;% <span class="citation" data-cites="eurostatgba">(Eurostat 2026a)</span>. Los investigadores del sector público bajaron un 13&nbsp;% entre 2010 y 2015, de unos 89 000 a 77 000 <span class="citation" data-cites="eurostatpersonal">(Eurostat 2026c)</span>. Cayeron menos que el presupuesto, probablemente porque los puestos permanentes no se eliminan y el recorte recae en las plazas nuevas.</p>
+<p>Mientras tanto, seguían terminando quienes habían empezado antes. En 2010 se doctoraron 8800 personas y en 2013, 10 500 <span class="citation" data-cites="eurostatgrad">(Eurostat 2026b)</span>. <strong>Más doctores y menos plazas</strong>: el retraso de la formación, visto en un caso real.</p>
+<p>Desde entonces el mayor cambio está en las empresas, que en 2024 empleaban un 67&nbsp;% más de investigadores que en 2015. Es una buena noticia para el equilibrio del mercado, porque diversifica la demanda.</p>
+</section>
+<section id="universidad-empresa-y-vocación" class="level2">
+<h2 class="anchored" data-anchor-id="universidad-empresa-y-vocación">5. Universidad, empresa y vocación</h2>
+<section id="cuánto-vale-investigar-con-libertad" class="level3">
+<h3 class="anchored" data-anchor-id="cuánto-vale-investigar-con-libertad">Cuánto vale investigar con libertad</h3>
+<p><span class="citation" data-cites="stern1999">Stern (1999)</span> encontró una forma ingeniosa de medir el diferencial compensatorio. Muchos biólogos posdoctorales reciben varias ofertas de trabajo, así que se pueden comparar las que recibe <strong>una misma persona</strong>. Las empresas que dejaban publicar ofrecían de media un 25&nbsp;% menos de salario. El artículo definitivo es <span class="citation" data-cites="stern2004">Stern (2004)</span>.</p>
+<p>Los salarios que esperan los nuevos doctores de Estados Unidos dan una idea de las diferencias entre destinos:</p>
+<div id="cell-fig-salarios" class="cell" data-execution_count="5">
+<details class="code-fold">
+<summary>Código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5" style="background: #f1f3f5;"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">import</span> matplotlib.pyplot <span class="im" style="color: #00769E;
+background-color: null;
+font-style: inherit;">as</span> plt</span>
+<span id="cb5-2"></span>
+<span id="cb5-3"><span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># campo, fuera de la universidad, universidad, contrato posdoctoral</span></span>
+<span id="cb5-4">campos <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Informática"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">180</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">70</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Matemáticas"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">150</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">68</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">70</span>),</span>
+<span id="cb5-5">          (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Ciencias sociales"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">129</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">75</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">65</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Ingeniería"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">125</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">90</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">65</span>),</span>
+<span id="cb5-6">          (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Ciencias de la salud"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">120</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">83</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">62</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Biología y biomedicina"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">120</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">71</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">60</span>),</span>
+<span id="cb5-7">          (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Ciencias físicas"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">120</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">65</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">65</span>), (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Geociencias"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">110</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">70</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">65</span>),</span>
+<span id="cb5-8">          (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Psicología"</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">97</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">71</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">58</span>)][::<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">-</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>]</span>
+<span id="cb5-9"></span>
+<span id="cb5-10">fig, ax <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> plt.subplots(figsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">6</span>, <span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4.8</span>))</span>
+<span id="cb5-11"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> i, (_, ext, uni, pos) <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">enumerate</span>(campos):</span>
+<span id="cb5-12">    ax.plot([<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">min</span>(uni, pos), ext], [i, i], color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#d9d9d9"</span>, linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>)</span>
+<span id="cb5-13">    ax.text(ext <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">4</span>, i, <span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">f"</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">{</span>ext<span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">}</span><span class="ss" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"</span>, va<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"center"</span>, fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">9</span>, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#191919"</span>)</span>
+<span id="cb5-14">filas <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">range</span>(<span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">len</span>(campos))</span>
+<span id="cb5-15">ax.scatter([c[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> c <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> campos], filas, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#f47230"</span>, s<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">60</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>,</span>
+<span id="cb5-16">           label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Contrato posdoctoral"</span>)</span>
+<span id="cb5-17">ax.scatter([c[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> c <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> campos], filas, facecolor<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"white"</span>, edgecolor<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#191919"</span>,</span>
+<span id="cb5-18">           linewidth<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1.6</span>, s<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">95</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>, label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Empleo en la universidad"</span>)</span>
+<span id="cb5-19">ax.scatter([c[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> c <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> campos], filas, color<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#257de0"</span>, s<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">60</span>, zorder<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2</span>,</span>
+<span id="cb5-20">           label<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Fuera de la universidad"</span>)</span>
+<span id="cb5-21">ax.set_yticks(filas, [c[<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>] <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> c <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> campos])</span>
+<span id="cb5-22">ax.tick_params(axis<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"y"</span>, length<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>)</span>
+<span id="cb5-23">ax.set_xlim(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">50</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">195</span>)</span>
+<span id="cb5-24">ax.set_xlabel(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Miles de dólares al año"</span>)</span>
+<span id="cb5-25"><span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">for</span> s <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">in</span> (<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"top"</span>, <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"right"</span>):</span>
+<span id="cb5-26">    ax.spines[s].set_visible(<span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>)</span>
+<span id="cb5-27">ax.spines[<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"left"</span>].set_color(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"#c2c2c2"</span>)</span>
+<span id="cb5-28">ax.legend(loc<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"lower center"</span>, bbox_to_anchor<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span>(<span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.3</span>, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>), ncol<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">3</span>, frameon<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">False</span>,</span>
+<span id="cb5-29">          fontsize<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">8.5</span>, columnspacing<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, handletextpad<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="fl" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0.2</span>)</span>
+<span id="cb5-30">plt.tight_layout()</span>
+<span id="cb5-31">plt.show()</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-display">
+<div id="fig-salarios" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-salarios-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos_files/figure-html/fig-salarios-output-1.png" width="573" height="451" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-salarios-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;5: Salario anual mediano que esperan los nuevos doctores de Estados Unidos con destino confirmado, en 2024, en miles de dólares. «Fuera de la universidad» incluye empresas, Administración y entidades sin ánimo de lucro. Datos: NCSES (NSF)
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>El salario posdoctoral es casi igual en todos los campos, entre 58 000 y 70 000 dólares. Fuera de la universidad va de 97 000 a 180 000 <span class="citation" data-cites="ncses2026">(NCSES 2026b)</span>. No toda la diferencia es vocación: el contrato posdoctoral es también formación y una apuesta por una plaza futura.</p>
+</section>
+<section id="cuando-la-empresa-tira-del-salario" class="level3">
+<h3 class="anchored" data-anchor-id="cuando-la-empresa-tira-del-salario">Cuando la empresa tira del salario</h3>
+<p>En la oferta de la sección 1, si sube el salario exterior <img src="https://latex.codecogs.com/png.latex?%5Cbar%20w">:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B%5Cpartial%20S%7D%7B%5Cpartial%20%5Cbar%20w%7D%20=%20-N%5C,g(%5Cbar%20w%20-%20w)%20%3C%200%0A"></p>
+<p>La universidad pierde investigadores aunque no haya cambiado nada en ella. Es una <strong>elasticidad cruzada</strong> negativa: para el investigador, los dos empleos son sustitutivos.</p>
+<p>La inteligencia artificial es el ejemplo más claro. En informática, un nuevo doctor espera unos 180 000 dólares fuera de la universidad y 100 000 en ella <span class="citation" data-cites="ncses2026">(NCSES 2026b)</span>. <span class="citation" data-cites="gofman2023">Gofman y Jin (2023)</span> documentan una fuga de profesores de inteligencia artificial hacia fuera de la universidad entre 2004 y 2018. En las universidades afectadas, los estudiantes crearon después menos empresas del sector y captaron menos financiación.</p>
+<p>Hay aquí una externalidad. Al fichar a un profesor, la empresa paga lo que vale su investigación, pero no los alumnos que dejará de formar. Es parecido a comerse la semilla de la próxima cosecha.</p>
+</section>
+</section>
+<section id="pagar-proyectos-o-formar-personas" class="level2">
+<h2 class="anchored" data-anchor-id="pagar-proyectos-o-formar-personas">6. ¿Pagar proyectos o formar personas?</h2>
+<p><span class="citation" data-cites="romer2000">Romer (2000)</span> criticó que la política de innovación de Estados Unidos subvencionara la <strong>demanda</strong> de científicos sin preguntarse si el sistema educativo podía aumentar la <strong>oferta</strong>. Comparemos las dos palancas con el modelo de la sección 2:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 45%">
+<col style="width: 27%">
+<col style="width: 27%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Política</th>
+<th style="text-align: center;">Salario</th>
+<th style="text-align: center;">Investigadores</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Demanda: presupuesto <img src="https://latex.codecogs.com/png.latex?+g%5C,%5C%25"></td>
+<td style="text-align: center;"><img src="https://latex.codecogs.com/png.latex?+%5Cdfrac%7Bg%7D%7B1+%5Cvarepsilon%7D"></td>
+<td style="text-align: center;"><img src="https://latex.codecogs.com/png.latex?+%5Cdfrac%7B%5Cvarepsilon%5C,g%7D%7B1+%5Cvarepsilon%7D"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Oferta: <img src="https://latex.codecogs.com/png.latex?+g%5C,%5C%25"> de investigadores a cada salario</td>
+<td style="text-align: center;"><img src="https://latex.codecogs.com/png.latex?-%5Cdfrac%7Bg%7D%7B1+%5Cvarepsilon%7D"></td>
+<td style="text-align: center;"><img src="https://latex.codecogs.com/png.latex?+%5Cdfrac%7Bg%7D%7B1+%5Cvarepsilon%7D"></td>
+</tr>
+</tbody>
+</table>
+<p>Cuando <img src="https://latex.codecogs.com/png.latex?%5Cvarepsilon"> es pequeña, la primera apenas aumenta la investigación y la segunda la aumenta mucho. A cambio, la segunda baja los salarios y puede desanimar a los siguientes. Son complementarias: ampliar las dos a la vez aumenta los investigadores sin hundir ni disparar los salarios.</p>
+<p>La tabla no incluye los costes. Formar a una persona también cuesta dinero, y los resultados tardan años.</p>
+<p><span class="citation" data-cites="ryoo2004">Ryoo y Rosen (2004)</span> añaden una advertencia. Subvencionar la formación antes de que exista demanda solo tiene sentido si el Gobierno conoce mejor el futuro que los propios estudiantes.</p>
+<section id="tres-formas-de-ampliar-la-oferta" class="level3">
+<h3 class="anchored" data-anchor-id="tres-formas-de-ampliar-la-oferta">Tres formas de ampliar la oferta</h3>
+<p><strong>Atraer talento de fuera.</strong> Es la más rápida, porque llega ya formado.</p>
+<ul>
+<li><span class="citation" data-cites="kerr2010">Kerr y Lincoln (2010)</span> estudian los visados H-1B de Estados Unidos. Más visados aumentaron el empleo científico y las patentes, sobre todo por la aportación directa de los inmigrantes, sin desplazar a los locales.</li>
+<li><span class="citation" data-cites="hunt2008">Hunt y Gauthier-Loiselle (2008)</span> hallan que un punto porcentual más de inmigrantes universitarios en la población eleva las patentes por habitante en torno a un 15&nbsp;%.</li>
+<li><span class="citation" data-cites="borjas2012">Borjas y Doran (2012)</span> encuentran lo contrario en un campo con pocas plazas. La llegada de matemáticos soviéticos tras 1992 redujo la productividad de los estadounidenses que trabajaban en los mismos temas, sin que la producción total creciera mucho.</li>
+<li><span class="citation" data-cites="bound2015">Bound et&nbsp;al. (2015)</span> estiman que, sin más informáticos extranjeros, los salarios de la profesión habrían sido entre un 2,8&nbsp;% y un 3,8&nbsp;% más altos en 2004, y el empleo total entre un 3,8&nbsp;% y un 9&nbsp;% menor. Es lo que predice un desplazamiento de la oferta.</li>
+</ul>
+<p>La diferencia puede estar en la demanda. Si las plazas son fijas, quien llega ocupa el sitio de otro. Si las empresas pueden crecer, hay sitio para más.</p>
+<p><strong>No perder talento propio.</strong> En Estados Unidos, los hijos del 1&nbsp;% de familias más ricas tienen diez veces más probabilidades de ser inventores que los de familias por debajo de la renta mediana. La brecha persiste entre niños con notas parecidas en matemáticas, y crecer cerca de inventores aumenta la probabilidad de serlo <span class="citation" data-cites="bell2017">(Bell et&nbsp;al. 2017)</span>. Hay oferta potencial que nunca llega al mercado.</p>
+<p><strong>Mejorar las condiciones de la formación</strong>, como indica la Ecuación&nbsp;2.</p>
+</section>
+</section>
+<section id="sobran-doctores" class="level2">
+<h2 class="anchored" data-anchor-id="sobran-doctores">7. ¿Sobran doctores?</h2>
+<p>La universidad tiene una peculiaridad: produce su propia mano de obra. Un doctorando es a la vez alumno y trabajador, así que cada proyecto nuevo crea hoy un puesto y mañana un candidato.</p>
+<p>Sea <img src="https://latex.codecogs.com/png.latex?P"> el número de profesores, que se retiran a una tasa <img src="https://latex.codecogs.com/png.latex?%5Cdelta">. Si cada uno forma <img src="https://latex.codecogs.com/png.latex?R_0"> doctores a lo largo de su carrera, cada año salen <img src="https://latex.codecogs.com/png.latex?R_0%5C,%5Cdelta%20P"> doctores. Las plazas que se abren son las de quienes se retiran más las de crecimiento, si la universidad crece a una tasa <img src="https://latex.codecogs.com/png.latex?g">: <img src="https://latex.codecogs.com/png.latex?(%5Cdelta%20+%20g)P">. La proporción de doctores que puede ser profesor es:</p>
+<p><span id="eq-r0"><img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7B(%5Cdelta%20+%20g)%5C,P%7D%7BR_0%5C,%5Cdelta%5C,P%7D%20=%20%5Cfrac%7B1%20+%20g/%5Cdelta%7D%7BR_0%7D%0A%5Ctag%7B4%7D"></span></p>
+<p><span class="citation" data-cites="larson2013">Larson et&nbsp;al. (2013)</span> calculan que en la ingeniería de Estados Unidos <img src="https://latex.codecogs.com/png.latex?R_0%20=%207%7B,%7D8">. Sin crecimiento, solo hay plaza para uno de cada 7,8, un <strong>12,8&nbsp;%</strong>.</p>
+<p><em>Ejemplo ilustrativo.</em> Con carreras de 30 años (<img src="https://latex.codecogs.com/png.latex?%5Cdelta%20=%201/30">) y una universidad que crece un 3&nbsp;% anual, la proporción sube al 24&nbsp;%. Un sistema así parece funcionar mientras crece y se atasca cuando se detiene. Es lo que <span class="citation" data-cites="alberts2014">Alberts et&nbsp;al. (2014)</span> llaman la suposición errónea de un crecimiento rápido e interminable.</p>
+<p>¿Significa esto que sobran doctores? No necesariamente:</p>
+<ul>
+<li><strong>Sobran respecto a las plazas universitarias</strong>, por pura aritmética.</li>
+<li><strong>No tienen por qué sobrar respecto a la economía.</strong> Las empresas también los contratan. De los nuevos doctores de Estados Unidos con empleo no posdoctoral en el país en 2024, tantos iban a la empresa como a la universidad: un 40&nbsp;% en cada caso <span class="citation" data-cites="ncses2026b">(NCSES 2026a)</span>.</li>
+<li><strong>El problema es de información y de alternativas.</strong> <span class="citation" data-cites="sauermann2012">Sauermann y Roach (2012)</span> encuentran que el interés por la carrera académica disminuye a lo largo del doctorado, pero los directores de tesis la siguen recomendando mucho más que las demás.</li>
+</ul>
+<p>De ahí la importancia de la Figura&nbsp;1. En un país donde la empresa emplea al 41&nbsp;% de los investigadores, un doctor sin plaza pública tiene menos salidas que donde emplea al 82&nbsp;%.</p>
+</section>
+<section id="dónde-deja-de-funcionar-la-analogía" class="level2">
+<h2 class="anchored" data-anchor-id="dónde-deja-de-funcionar-la-analogía">8. Dónde deja de funcionar la analogía</h2>
+<ol type="1">
+<li><strong>El producto no se vende.</strong> Hay un mercado de científicos, pero no uno equivalente de ciencia básica, porque una vez publicada la usan todos. El valor <img src="https://latex.codecogs.com/png.latex?v"> de la Ecuación&nbsp;1 lo decide en gran parte el presupuesto público.</li>
+<li><strong>No todos los científicos son iguales.</strong> Se compite por ser el primero y por unas pocas plazas, más como en un torneo que como en un mercado de trigo.</li>
+<li><strong>No hay un solo mercado.</strong> Puede faltar gente en inteligencia artificial y sobrar en otra disciplina. Pasar de una a otra lleva años.</li>
+<li><strong>La cantidad no es la calidad.</strong> El modelo cuenta investigadores, no ideas.</li>
+</ol>
+<section id="qué-sabemos-y-qué-no" class="level3">
+<h3 class="anchored" data-anchor-id="qué-sabemos-y-qué-no">Qué sabemos y qué no</h3>
+<p>Lectura personal de la solidez de los trabajos citados:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Idea</th>
+<th style="text-align: left;">Solidez de la evidencia</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">La oferta de científicos responde poco a corto plazo</td>
+<td style="text-align: left;"><strong>Media-alta</strong>; muy razonable por los años de formación, pero la medida principal es de Estados Unidos y de hace décadas</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Parte del dinero público acaba en salarios</td>
+<td style="text-align: left;"><strong>Media</strong>; clara en teoría, con tamaño incierto <span class="citation" data-cites="goolsbee1998">(Goolsbee 1998)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Los acelerones y frenazos crean desajustes</td>
+<td style="text-align: left;"><strong>Media-alta</strong>; el caso de los NIH está bien documentado, pero es un solo caso</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Los estudiantes no prevén el mercado futuro</td>
+<td style="text-align: left;"><strong>Discutida</strong> <span class="citation" data-cites="ryoo2004 blumekohout2013">(Ryoo y Rosen 2004; Blume-Kohout y Clack 2013)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Los científicos aceptan cobrar menos por investigar con libertad</td>
+<td style="text-align: left;"><strong>Media</strong>; el estudio principal cubre un solo campo <span class="citation" data-cites="stern2004">(Stern 2004)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">La inmigración cualificada aumenta la innovación</td>
+<td style="text-align: left;"><strong>Media-alta</strong>, salvo donde las plazas son fijas <span class="citation" data-cites="borjas2012">(Borjas y Doran 2012)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Casi toda la evidencia es de Estados Unidos. En España los salarios públicos son más rígidos y hay menos demanda empresarial, así que cabe esperar más ajuste en plazas y menos en sueldos.</p>
+</section>
+</section>
+<section id="en-síntesis" class="level2">
+<h2 class="anchored" data-anchor-id="en-síntesis">En síntesis</h2>
+<ul>
+<li>Un aumento de presupuesto se reparte entre salarios e investigadores según la elasticidad de la oferta. A corto plazo pesan más los salarios.</li>
+<li>Como formar a un científico lleva años, los cambios bruscos crean ciclos: primero faltan y luego sobran. Un crecimiento gradual y previsible los suaviza.</li>
+<li>Con salarios fijados por norma, el ajuste llega por la cantidad: colas, temporalidad y emigración.</li>
+<li>La vocación actúa como parte del sueldo, y la empresa compite por las mismas personas.</li>
+<li>Financiar proyectos aumenta la demanda; formar y atraer talento, la oferta. Funcionan mejor juntas.</li>
+<li>Que no todos los doctores puedan ser profesores es aritmética. Que tengan buenas alternativas depende de la demanda empresarial.</li>
+</ul>
+</section>
+<section id="referencias" class="level2">
+<h2 class="anchored" data-anchor-id="referencias">Referencias</h2>
+<div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-alberts2014" class="csl-entry">
+Alberts, Bruce, Marc W. Kirschner, Shirley Tilghman, y Harold Varmus. 2014. <span>«Rescuing US biomedical research from its systemic flaws»</span>. <em>Proceedings of the National Academy of Sciences</em> 111 (16): 5773-77. <a href="https://doi.org/10.1073/pnas.1404402111">https://doi.org/10.1073/pnas.1404402111</a>.
+</div>
+<div id="ref-bell2017" class="csl-entry">
+Bell, Alexander, Raj Chetty, Xavier Jaravel, Neviana Petkova, y John Van Reenen. 2017. <em>Who Becomes an Inventor in America? The Importance of Exposure to Innovation</em>. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w24062">https://doi.org/10.3386/w24062</a>.
+</div>
+<div id="ref-blumekohout2013" class="csl-entry">
+Blume-Kohout, Margaret E., y John W. Clack. 2013. <span>«Are Graduate Students Rational? Evidence from the Market for Biomedical Scientists»</span>. <em>PLoS ONE</em> 8 (12): e82759. <a href="https://doi.org/10.1371/journal.pone.0082759">https://doi.org/10.1371/journal.pone.0082759</a>.
+</div>
+<div id="ref-borjas2012" class="csl-entry">
+Borjas, George J., y Kirk B. Doran. 2012. <span>«The Collapse of the Soviet Union and the Productivity of American Mathematicians»</span>. <em>The Quarterly Journal of Economics</em> 127 (3): 1143-203. <a href="https://doi.org/10.1093/qje/qjs015">https://doi.org/10.1093/qje/qjs015</a>.
+</div>
+<div id="ref-bound2015" class="csl-entry">
+Bound, John, Breno Braga, Joseph M. Golden, y Gaurav Khanna. 2015. <span>«Recruitment of Foreigners in the Market for Computer Scientists in the United States»</span>. <em>Journal of Labor Economics</em> 33 (S1): S187-223. <a href="https://doi.org/10.1086/679020">https://doi.org/10.1086/679020</a>.
+</div>
+<div id="ref-eurostatgba" class="csl-entry">
+Eurostat. 2026a. <em>Government budget allocations for R&amp;D (GBARD) by socioeconomic objectives</em>. Conjunto de datos gba_nabsfin07. <a href="https://doi.org/10.2908/GBA_NABSFIN07">https://doi.org/10.2908/GBA_NABSFIN07</a>.
+</div>
+<div id="ref-eurostatgrad" class="csl-entry">
+Eurostat. 2026b. <em>Graduates by education level, programme orientation, sex and field of education</em>. Conjunto de datos educ_uoe_grad02. <a href="https://doi.org/10.2908/EDUC_UOE_GRAD02">https://doi.org/10.2908/EDUC_UOE_GRAD02</a>.
+</div>
+<div id="ref-eurostatpersonal" class="csl-entry">
+Eurostat. 2026c. <em>R&amp;D personnel by sector of performance, professional position and sex</em>. Conjunto de datos rd_p_persocc. <a href="https://doi.org/10.2908/RD_P_PERSOCC">https://doi.org/10.2908/RD_P_PERSOCC</a>.
+</div>
+<div id="ref-freeman1976" class="csl-entry">
+Freeman, Richard B. 1976. <span>«A Cobweb Model of the Supply and Starting Salary of New Engineers»</span>. <em>ILR Review</em> 29 (2): 236-48. <a href="https://doi.org/10.1177/001979397602900204">https://doi.org/10.1177/001979397602900204</a>.
+</div>
+<div id="ref-freeman2009" class="csl-entry">
+Freeman, Richard, y John Van Reenen. 2009. <span>«What If Congress Doubled R&amp;D Spending on the Physical Sciences?»</span> <em>Innovation Policy and the Economy</em> 9: 1-38. <a href="https://doi.org/10.1086/592419">https://doi.org/10.1086/592419</a>.
+</div>
+<div id="ref-nature2006" class="csl-entry">
+Giles, Jim, y Meredith Wadman. 2006. <span>«Grants fall victim to NIH success»</span>. <em>Nature</em> 443 (7114): 894-94. <a href="https://doi.org/10.1038/443894a">https://doi.org/10.1038/443894a</a>.
+</div>
+<div id="ref-ginther2026" class="csl-entry">
+Ginther, Donna, y Joshua Rosenbloom. 2026. <em>The Economics of Postdoctoral Researcher Positions</em>. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w35014">https://doi.org/10.3386/w35014</a>.
+</div>
+<div id="ref-gofman2023" class="csl-entry">
+Gofman, Michael, y Zhao Jin. 2023. <span>«Artificial Intelligence, Education, and Entrepreneurship»</span>. <em>The Journal of Finance</em> 79 (1): 631-67. <a href="https://doi.org/10.1111/jofi.13302">https://doi.org/10.1111/jofi.13302</a>.
+</div>
+<div id="ref-goolsbee1998" class="csl-entry">
+Goolsbee, Austan. 1998. <em>Does Government R&amp;D Policy Mainly Benefit Scientists and Engineers?</em> National Bureau of Economic Research. <a href="https://doi.org/10.3386/w6532">https://doi.org/10.3386/w6532</a>.
+</div>
+<div id="ref-hunt2008" class="csl-entry">
+Hunt, Jennifer, y Marjolaine Gauthier-Loiselle. 2008. <em>How Much Does Immigration Boost Innovation?</em> National Bureau of Economic Research. <a href="https://doi.org/10.3386/w14312">https://doi.org/10.3386/w14312</a>.
+</div>
+<div id="ref-hur2015" class="csl-entry">
+Hur, Hyungjo, Navid Ghaffarzadegan, y Joshua Hawley. 2015. <span>«Effects of Government Spending on Research Workforce Development: Evidence from Biomedical Postdoctoral Researchers»</span>. <em>PLoS ONE</em> 10 (5). <a href="https://doi.org/10.1371/journal.pone.0124928">https://doi.org/10.1371/journal.pone.0124928</a>.
+</div>
+<div id="ref-kerr2010" class="csl-entry">
+Kerr, William, y William Lincoln. 2010. <em>The Supply Side of Innovation: H-1B Visa Reforms and US Ethnic Invention</em>. National Bureau of Economic Research. <a href="https://doi.org/10.3386/w15768">https://doi.org/10.3386/w15768</a>.
+</div>
+<div id="ref-larson2013" class="csl-entry">
+Larson, Richard C., Navid Ghaffarzadegan, y Yi Xue. 2013. <span>«Too Many PhD Graduates or Too Few Academic Job Openings: The Basic Reproductive Number R0 in Academia»</span>. <em>Systems Research and Behavioral Science</em> 31 (6): 745-50. <a href="https://doi.org/10.1002/sres.2210">https://doi.org/10.1002/sres.2210</a>.
+</div>
+<div id="ref-ncses2026b" class="csl-entry">
+NCSES. 2026a. <em>Doctorate Recipients from U.S. Universities: 2024</em>. National Center for Science; Engineering Statistics, National Science Foundation. NSF 26-315. <a href="https://ncses.nsf.gov/pubs/nsf26315/report/executive-summary">https://ncses.nsf.gov/pubs/nsf26315/report/executive-summary</a>.
+</div>
+<div id="ref-ncses2026" class="csl-entry">
+NCSES. 2026b. <em>Expected Median Salaries for Doctorate Recipients Are Highest in the Industry Sector</em>. National Center for Science; Engineering Statistics, National Science Foundation. NSF 26-312. <a href="https://ncses.nsf.gov/pubs/nsf26312">https://ncses.nsf.gov/pubs/nsf26312</a>.
+</div>
+<div id="ref-romer2000" class="csl-entry">
+Romer, Paul. 2000. <em>Should the Government Subsidize Supply or Demand in the Market for Scientists and Engineers?</em> National Bureau of Economic Research. <a href="https://doi.org/10.3386/w7723">https://doi.org/10.3386/w7723</a>.
+</div>
+<div id="ref-ryoo2004" class="csl-entry">
+Ryoo, Jaewoo, y Sherwin Rosen. 2004. <span>«The Engineering Labor Market»</span>. <em>Journal of Political Economy</em> 112 (S1): S110-40. <a href="https://doi.org/10.1086/379946">https://doi.org/10.1086/379946</a>.
+</div>
+<div id="ref-sauermann2012" class="csl-entry">
+Sauermann, Henry, y Michael Roach. 2012. <span>«Science PhD Career Preferences: Levels, Changes, and Advisor Encouragement»</span>. <em>PLoS ONE</em> 7 (5): e36307. <a href="https://doi.org/10.1371/journal.pone.0036307">https://doi.org/10.1371/journal.pone.0036307</a>.
+</div>
+<div id="ref-stern1999" class="csl-entry">
+Stern, Scott. 1999. <em>Do Scientists Pay to Be Scientists?</em> National Bureau of Economic Research. <a href="https://doi.org/10.3386/w7410">https://doi.org/10.3386/w7410</a>.
+</div>
+<div id="ref-stern2004" class="csl-entry">
+Stern, Scott. 2004. <span>«Do Scientists Pay to Be Scientists?»</span> <em>Management Science</em> 50 (6): 835-53. <a href="https://doi.org/10.1287/mnsc.1040.0241">https://doi.org/10.1287/mnsc.1040.0241</a>.
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>mercado laboral</category>
+  <category>financiación de la ciencia</category>
+  <category>oferta y demanda</category>
+  <guid>https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/03-mercado-de-cientificos.html</guid>
+  <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>¿Cuánta ciencia conviene financiar? Una mirada desde el análisis marginal</title>
   <link>https://cossorzano.github.io/economiaYciencia/ciencia/impacto-economico-ciencia/01-financiar-ciencia-analisis-marginal.html</link>
