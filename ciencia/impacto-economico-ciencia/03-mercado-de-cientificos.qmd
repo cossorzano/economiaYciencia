@@ -1,0 +1,637 @@
+---
+title: "El mercado de científicos: oferta, demanda y telarañas"
+date: 2026-12-30
+categories: [mercado laboral, financiación de la ciencia, oferta y demanda]
+sidebar: ciencia
+jupyter: python3
+bibliography: referencias.bib
+link-citations: true
+---
+
+::: {.callout-tip icon="false"}
+## En pocas palabras: qué puedes sacar de aquí
+
+- **Más dinero para la ciencia no es automáticamente más ciencia.** Si no hay más
+  científicos a los que contratar, una parte del dinero solo sube los sueldos
+  [@goolsbee1998].
+- **Un científico tarda años en formarse.** Quien empieza hoy un doctorado porque hay
+  trabajo puede acabarlo cuando ya no lo haya. Ocurrió en la biomedicina de Estados
+  Unidos [@blumekohout2013].
+- **Los acelerones y frenazos hacen daño.** Un presupuesto que crece poco a poco y de
+  forma previsible permite que la gente se forme a tiempo.
+- **Hay dos palancas: pagar proyectos o formar personas.** Las dos aumentan la
+  investigación, pero una sube los salarios y la otra los baja.
+- **Muchos científicos cobran menos a cambio de investigar lo que les gusta**
+  [@stern1999]. Esa vocación abarata la ciencia, pero tiene un límite: si la empresa
+  paga mucho más, se van.
+- **La universidad no puede contratar a todos los doctores que forma.** No es un
+  fracaso si hay empresas que los necesiten. En España, las empresas emplean a cuatro
+  de cada diez investigadores; en Corea del Sur, a ocho [@eurostatpersonal].
+
+El resto de la entrada explica de dónde salen estas ideas, con modelos, datos y
+estudios.
+:::
+
+La ciencia la hacen personas, y esas personas se contratan en un mercado. Aquí
+aplicamos a ese mercado las herramientas de
+[Oferta, demanda y equilibrio](../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.qmd):
+elasticidades, desplazamientos y el modelo de la telaraña. La pregunta de fondo es la
+de la [primera entrada de esta serie](01-financiar-ciencia-analisis-marginal.qmd):
+cuánta ciencia compra un euro más.
+
+Las afirmaciones empíricas llevan su referencia, con enlace en la lista final. Los
+ejemplos y simulaciones marcados como *ilustrativos* usan números inventados.
+
+## 1. Quién demanda y quién ofrece
+
+### La demanda: laboratorios y empresas
+
+Contratar a un investigador más compensa mientras lo que aporta supere lo que cuesta.
+Si $F(L)$ es la producción científica con $L$ investigadores, $v$ el valor que el
+empleador da a cada unidad y $w$ el salario, el óptimo cumple:
+
+$$
+v\,F'(L) = w
+$$ {#eq-demanda-cientificos}
+
+Como los rendimientos son decrecientes ($F'' < 0$), un salario mayor reduce la
+contratación. La demanda se desplaza cuando cambia $v$: más presupuesto público, una
+tecnología prometedora o un mercado más grande para el producto.
+
+¿Quién contrata? Depende mucho del país:
+
+```{python}
+#| label: fig-sectores-inv
+#| fig-cap: "Dónde trabajan los investigadores, en 2023. Porcentaje del total, en equivalentes a jornada completa. «Otros» incluye entidades privadas sin ánimo de lucro y la diferencia con el total publicado. Cálculo propio con datos de Eurostat"
+import matplotlib.pyplot as plt
+
+# total, empresas, Administración, enseñanza superior (EJC, 2023)
+datos = {
+    "Corea del Sur": (490255.9, 401579.5, 29299.1, 49657.2),
+    "Estados Unidos": (1733124.3, 1323977, 98067, 198745),
+    "Japón": (699232, 523548, 30015, 137593),
+    "Alemania": (500166, 312852, 53508, 121503),
+    "Francia": (356378, 222409, 31868, 96248),
+    "China": (3001302.4, 1776988.3, 484550.4, 739763.7),
+    "UE-27": (2155631.5, 1227250.4, 219196.8, 680038.4),
+    "Portugal": (62410.4, 28340.8, 1821.7, 31073.1),
+    "Italia": (170062, 73185, 27672, 64202),
+    "España": (175044, 71234, 25338, 77974),
+}
+paises = sorted(datos, key=lambda k: datos[k][1] / datos[k][0])
+emp = [100 * datos[k][1] / datos[k][0] for k in paises]
+pub = [100 * (datos[k][2] + datos[k][3]) / datos[k][0] for k in paises]
+otr = [max(0, 100 - a - b) for a, b in zip(emp, pub)]
+
+fig, ax = plt.subplots(figsize=(6, 4.6))
+opc = dict(height=0.62, edgecolor="white", linewidth=1.5)
+ax.barh(paises, emp, color="#257de0", label="Empresas", **opc)
+ax.barh(paises, pub, left=emp, color="#f47230",
+        label="Universidades y centros públicos", **opc)
+ax.barh(paises, otr, left=[a + b for a, b in zip(emp, pub)], color="#d9d9d9",
+        label="Otros", **opc)
+for i, (a, b) in enumerate(zip(emp, pub)):
+    ax.text(a / 2, i, f"{a:.0f}", ha="center", va="center", color="white", fontsize=9)
+    ax.text(a + b / 2, i, f"{b:.0f}", ha="center", va="center", color="#191919", fontsize=9)
+ax.set_xlim(0, 100)
+ax.set_xticks([])
+ax.set_xlabel("% de los investigadores")
+ax.tick_params(axis="y", length=0)
+for s in ("top", "right", "bottom"):
+    ax.spines[s].set_visible(False)
+ax.spines["left"].set_color("#c2c2c2")
+ax.legend(loc="lower center", bbox_to_anchor=(0.4, 1), ncol=3, frameon=False,
+          fontsize=8.5, columnspacing=1.2, handlelength=1.4)
+plt.tight_layout()
+plt.show()
+```
+
+España está en el extremo de la @fig-sectores-inv: las empresas emplean al 41 % de los
+investigadores, frente al 57 % de la UE y el 82 % de Corea [@eurostatpersonal]. Por eso
+el mercado español depende más del presupuesto público.
+
+### La oferta: quién decide ser científico
+
+Investigar exige renunciar a otro trabajo. Supón que ese otro empleo paga $\bar w$ y
+que cada persona valora en $a$ euros al año la satisfacción de investigar. Será
+científica si:
+
+$$
+w + a \ge \bar w
+$$
+
+Si $N$ personas tienen la formación necesaria y $G$ es la función de distribución de
+$a$, la oferta y su pendiente son:
+
+$$
+S(w) = N\,\bigl[1 - G(\bar w - w)\bigr], \qquad S'(w) = N\,g(\bar w - w) > 0
+$$
+
+donde $g = G'$. Los más vocacionales entran primero, y para atraer a los siguientes hay
+que pagar más. La persona marginal cobra $w = \bar w - a$, menos de lo que ganaría
+fuera. Esa diferencia se llama **diferencial compensatorio**.
+
+A corto plazo $N$ está casi fijo, porque formar investigadores lleva años. A largo plazo
+puede crecer. De ahí que la oferta sea poco elástica primero y más elástica después.
+
+### El doctorado como inversión
+
+Para aumentar $N$, alguien tiene que decidir formarse. Mientras dura el doctorado, $T$
+años, cobra $b$ en lugar de $\bar w$. Después gana $w$. Sin contar la vocación y con una
+carrera muy larga, le compensa si:
+
+$$
+\underbrace{\int_T^{\infty} (w - \bar w)\,e^{-rt}\,dt}_{\text{lo que gana después}}
+\;\ge\;
+\underbrace{\int_0^{T} (\bar w - b)\,e^{-rt}\,dt}_{\text{coste de oportunidad}}
+$$
+
+Resolviendo las integrales:
+
+$$
+w \;\ge\; \bar w + (\bar w - b)\,\bigl(e^{rT} - 1\bigr)
+$$ {#eq-doctorado}
+
+*Ejemplo ilustrativo.* Con $\bar w = 30\,000$ euros, $b = 18\,000$, $r = 5\,\%$ y cuatro
+años, el salario posterior debe llegar a unos 32 700 euros. Si es menor, solo harán el
+doctorado quienes valoren investigar lo suficiente para compensar la diferencia.
+
+La @eq-doctorado señala tres formas de atraer doctorandos: pagarles más durante la tesis
+(subir $b$), acortarla (bajar $T$) o mejorar lo que viene después (subir $w$).
+
+## 2. ¿El dinero compra ciencia o sube salarios?
+
+### El reparto depende de la elasticidad
+
+Supón que el presupuesto público $B$ se gasta entero en salarios. La demanda es
+$L = B/w$, con elasticidad $-1$. Si la elasticidad de la oferta es $\varepsilon$, un
+aumento del presupuesto del $g\,\%$ se reparte así:
+
+$$
+\%\Delta w \approx \frac{g}{1+\varepsilon}, \qquad
+\%\Delta L \approx \frac{\varepsilon\,g}{1+\varepsilon}
+$$ {#eq-reparto}
+
+Es la misma fórmula que reparte la carga de un impuesto. Con oferta totalmente
+inelástica ($\varepsilon = 0$), todo el dinero nuevo se va en salarios. Con oferta muy
+elástica, casi todo se convierte en investigadores.
+
+```{python}
+#| label: fig-reparto
+#| fig-cap: "Ejemplo ilustrativo: el mismo aumento del 30 % del presupuesto con una oferta poco elástica (izquierda) y otra más elástica (derecha). Salario e investigadores iniciales = 100"
+import numpy as np
+import matplotlib.pyplot as plt
+
+L = np.linspace(60, 150, 200)
+fig, axes = plt.subplots(1, 2, figsize=(6, 3.7), sharey=True)
+for ax, eps, titulo in zip(axes, (0.25, 2), ("Corto plazo (ε = 0,25)", "Largo plazo (ε = 2)")):
+    ax.plot(L, 100 * 100 / L, color="#2980b9", linewidth=2)
+    ax.plot(L, 1.3 * 100 * 100 / L, color="#2980b9", linewidth=2, linestyle="--")
+    ax.plot(L, 100 * (L / 100) ** (1 / eps), color="#c0392b", linewidth=2)
+    w1, L1 = 100 * 1.3 ** (1 / (1 + eps)), 100 * 1.3 ** (eps / (1 + eps))
+    ax.scatter([100, L1], [100, w1], color="black", zorder=5, s=25)
+    ax.annotate(f"salario +{w1 - 100:.0f} %\nempleo +{L1 - 100:.0f} %", (L1, w1),
+                xytext=(112.5, 142), fontsize=9)
+    ax.annotate("D", (142, 1e4 / 142), textcoords="offset points", xytext=(0, -13))
+    ax.annotate("D'", (142, 1.3e4 / 142), textcoords="offset points", xytext=(0, 5))
+    ax.set_title(titulo, fontsize=10.5)
+    ax.set_xlabel("Investigadores (L)")
+    ax.set_xlim(60, 150)
+    ax.set_ylim(50, 160)
+axes[0].annotate("S", (87, 57), textcoords="offset points", xytext=(6, -3))
+axes[1].annotate("S", (64, 80), textcoords="offset points", xytext=(0, -14))
+axes[0].set_ylabel("Salario (w)")
+plt.tight_layout()
+plt.show()
+```
+
+@goolsbee1998 estudió este efecto en Estados Unidos. La mayor parte del gasto en I+D son
+salarios y la oferta de investigadores es bastante inelástica, así que una parte
+significativa del gasto público acaba en sueldos más altos. Calcula que, por ignorarlo,
+las estimaciones habituales de la eficacia de la política de I+D podrían ser entre un
+30 % y un 50 % demasiado optimistas.
+
+Que suban los salarios no es dinero tirado. Es una transferencia a los investigadores y,
+con el tiempo, atrae a más personas a la profesión. Pero no compra más ciencia hoy.
+
+### El efecto sobre las empresas
+
+Las empresas contratan en el mismo mercado y también pagan ese salario más alto. Si el
+sector público emplea a una fracción $s$ de los investigadores y la demanda de las
+empresas tiene elasticidad $-\eta$, igualando el cambio de la oferta con el de las dos
+demandas:
+
+$$
+\varepsilon\,\hat w = s\,(\hat B - \hat w) - (1-s)\,\eta\,\hat w
+\;\Longrightarrow\;
+\hat w = \frac{s\,\hat B}{\varepsilon + s + (1-s)\,\eta}
+$$
+
+donde el acento circunflejo indica cambio porcentual.
+
+*Ejemplo ilustrativo.* Con $s = 0{,}4$, $\eta = 1$ y $\varepsilon = 0{,}25$, un 10 % más
+de presupuesto sube el salario un 3,2 %. El sector público contrata un 6,8 % más, pero las
+empresas un 3,2 % menos. El total de investigadores crece solo un 0,8 %.
+
+Goolsbee advierte de este desplazamiento. En la
+[entrada sobre I+D empresarial](02-id-empresarial-ventaja-competitiva.qmd) vimos fuerzas
+en sentido contrario: la ciencia pública también hace más productiva la investigación
+privada, lo que aumenta su demanda. El efecto neto depende de cuál pese más.
+
+## 3. La telaraña de los doctores
+
+### Por qué hay ciclos
+
+En el [modelo de la telaraña](../../economia/microeconomia/02-oferta-demanda-equilibrio-mercado.qmd#cuando-producir-lleva-tiempo-el-modelo-de-la-telaraña)
+el agricultor siembra mirando el precio de hoy y vende al de mañana. Un estudiante hace
+algo parecido: elige carrera con el mercado de hoy y trabaja en el de dentro de varios
+años.
+
+@freeman1976 aplicó esta idea a los ingenieros de Estados Unidos. Si faltan ingenieros,
+suben los salarios iniciales y se matriculan más estudiantes. Cuando se gradúan todos a
+la vez, los salarios caen, se matriculan menos y el ciclo vuelve a empezar.
+
+Podemos representarlo con dos ecuaciones. El número de investigadores $L_t$ cambia por
+las salidas, a una tasa $\delta$, y por quienes empezaron a formarse hace $T$ años,
+$e_{t-T}$:
+
+$$
+L_t = (1-\delta)\,L_{t-1} + e_{t-T}, \qquad
+e_t = \delta\,L_0\left(\frac{w^{e}_t}{w_0}\right)^{\gamma}
+$$
+
+El número de nuevos estudiantes depende del salario que **esperan**, $w^e_t$. Aquí está
+la clave. Comparamos dos casos extremos:
+
+- **Miopes:** creen que el salario futuro será el actual, $w^e_t = w_t$.
+- **Previsores:** anticipan correctamente los salarios que habrá cuando terminen.
+
+La @fig-boom muestra qué ocurre si el presupuesto se duplica en cinco años y luego se
+estanca.
+
+```{python}
+#| label: fig-boom
+#| fig-cap: "Simulación ilustrativa: el presupuesto se duplica entre los años 0 y 5 y luego queda constante. Formación de 5 años, salidas del 5 % anual, γ = 3. Valores iniciales = 1. La línea gris es el nuevo equilibrio a largo plazo"
+import numpy as np
+import matplotlib.pyplot as plt
+
+T, delta, gamma, r = 5, 0.05, 3, 0.05
+ini, n = T + 1, 260                       # el año 0 está en la posición ini
+B = np.ones(n)
+for t in range(1, 6):
+    B[ini + t] = 2 ** (t / 5)
+B[ini + 6:] = 2
+
+# Estudiantes miopes: se matriculan según el salario actual
+L_m, w_m, e = np.ones(n), np.ones(n), np.full(n, delta)
+for t in range(1, n):
+    L_m[t] = (1 - delta) * L_m[t - 1] + (e[t - T] if t >= T else delta)
+    w_m[t] = B[t] / L_m[t]
+    e[t] = delta * w_m[t] ** gamma
+
+# Estudiantes previsores: punto fijo sobre la senda futura de salarios
+e, rho = np.full(n, delta), (1 - delta) / (1 + r)
+for _ in range(1500):
+    L_p = np.ones(n)
+    for t in range(1, n):
+        L_p[t] = (1 - delta) * L_p[t - 1] + (e[t - T] if t >= T else delta)
+    w_p = B / L_p
+    V = np.full(n + T + 1, w_p[-1])       # media descontada de salarios futuros
+    for t in range(n - 2, -1, -1):
+        V[t] = (1 - rho) * w_p[t] + rho * V[t + 1]
+    nueva = np.full(n, delta)
+    nueva[ini:] = delta * V[ini + T:n + T] ** gamma
+    e = 0.95 * e + 0.05 * nueva
+
+años = np.arange(-3, 41)
+sel = slice(ini - 3, ini + 41)
+fig, (a1, a2) = plt.subplots(2, 1, figsize=(6, 5.8), sharex=True)
+for ax, miope, prev, final, titulo in (
+        (a1, w_m, w_p, 2 ** (1 / 4), "Salario"),
+        (a2, L_m, L_p, 2 ** (3 / 4), "Número de investigadores")):
+    ax.axhline(final, color="#c2c2c2", linewidth=1.2)
+    ax.plot(años, miope[sel], color="#f47230", linewidth=2, label="Estudiantes miopes")
+    ax.plot(años, prev[sel], color="#257de0", linewidth=2, label="Estudiantes previsores")
+    ax.set_title(titulo, fontsize=10.5)
+    ax.set_xlim(-3, 40)
+a1.set_ylim(0.7, 2.15)
+a2.set_ylim(0.8, 2.6)
+a1.legend(frameon=False, fontsize=9)
+a2.set_xlabel("Años desde que empieza el aumento")
+plt.tight_layout()
+plt.show()
+```
+
+Con estudiantes miopes, el salario se dobla mientras no llegan doctores nuevos. Las
+aulas se llenan, y hacia el año 14 hay un 41 % más de investigadores de los que el
+presupuesto puede sostener a largo plazo. El salario cae entonces por debajo del inicial,
+aunque el presupuesto sea el doble. Con estudiantes previsores no hay ese exceso.
+
+El modelo exagera los salarios porque supone que nadie más puede hacer ese trabajo
+mientras tanto y que todo el presupuesto se gasta en sueldos.
+
+### ¿Son miopes los estudiantes?
+
+Los estudios discrepan:
+
+- **Bastante previsores.** @ryoo2004 encuentran que las matrículas en ingeniería son muy
+  sensibles a las perspectivas profesionales, y que un modelo con estudiantes que miran
+  hacia delante se ajusta razonablemente a los datos.
+- **Bastante miopes.** @blumekohout2013 estudian los doctorados biomédicos. Las matrículas
+  responden a la situación del mercado cuando se empieza el doctorado. Lo que más se
+  ajusta a ellas es la disponibilidad de becas y contratos de los NIH, los institutos de
+  salud de Estados Unidos.
+
+Pueden ser compatibles, porque se trata de profesiones distintas. En ingeniería, el
+mercado es sobre todo empresarial. En biomedicina, el dinero que contrata doctores y el
+que los forma sale en gran medida del mismo presupuesto.
+
+### El caso de los NIH
+
+El presupuesto de los NIH se duplicó entre 1998 y 2003 y después se estancó. Es casi el
+experimento de la @fig-boom:
+
+1. Aumentó la demanda y subieron los salarios relativos y el empleo de los científicos
+   biomédicos [@blumekohout2013].
+2. Las universidades crecieron y las solicitudes se dispararon. La proporción de
+   proyectos aprobados bajó del 31 % en 1998 al 23 % en 2005 [@nature2006].
+3. El frenazo provocó graves problemas de ajuste [@freeman2009]. La etapa posdoctoral se
+   alargó, sin que aumentaran en conjunto las publicaciones de esos investigadores
+   [@hur2015].
+4. @ginther2026 concluyen que la duplicación elevó la oferta y la demanda de
+   posdoctorales, pero acabó empeorando sus condiciones de empleo.
+
+La lección no es que el dinero sobrara. Es que **también importa el ritmo**.
+
+## 4. España: cuando el salario no se mueve
+
+En la universidad y los centros públicos los salarios se fijan en gran parte por norma.
+Si el precio no se ajusta, lo hace la cantidad. Con un salario fijo $w_f$, se contrata a:
+
+$$
+L = \min\left\{S(w_f),\; \frac{B}{w_f}\right\}
+$$
+
+- Si el presupuesto es escaso, hay **exceso de oferta**: más personas cualificadas que
+  plazas. El ajuste llega en forma de colas, contratos temporales y emigración.
+- Si el salario es bajo para lo que ofrece la empresa, hay **exceso de demanda**: plazas
+  que no se cubren.
+
+Ambas cosas pueden ocurrir a la vez en disciplinas distintas.
+
+La crisis financiera muestra el primer caso:
+
+```{python}
+#| label: fig-espana
+#| fig-cap: "España, 2009 = 100. Presupuesto público de I+D (en euros corrientes) e investigadores en equivalentes a jornada completa. «Sector público» suma Administración y enseñanza superior. Los datos más recientes pueden revisarse. Cálculo propio con datos de Eurostat"
+import numpy as np
+import matplotlib.pyplot as plt
+
+año = np.arange(2009, 2025)
+presup = np.array([8699.8, 8308.2, 7252.3, 6185.2, 5682.2, 5776.7, 6042.3, 6055.3,
+                   5996.5, 6268.7, 6482.7, 6963.2, 7492.5, 8002.5, 8996.6, 9512.0])
+empresas = np.array([46152.6, 45377.3, 44914.9, 44920.3, 44713.8, 44688.6, 45151,
+                     47222.3, 49571, 54359.8, 54888.2, 55299.1, 60374, 64912, 71234, 75375])
+admin = np.array([24164.8, 24377.2, 22892.6, 21849.8, 20672.7, 20180.2, 19961.8, 20663.3,
+                  20844.3, 21421.9, 22146.6, 22526.8, 23418, 23742, 25338, 26897])
+univ = np.array([63174.7, 64589.8, 62185.4, 59775.4, 57640.8, 57156.4, 57106.5, 58412.6,
+                 62541.9, 64007.3, 66630.4, 67211.8, 69984, 72568, 77974, 81604])
+series = [("Investigadores\nen empresas", empresas, "#257de0", "-"),
+          ("Investigadores,\nsector público", admin + univ, "#f47230", "-"),
+          ("Presupuesto\npúblico de I+D", presup, "#666666", "--")]
+
+fig, ax = plt.subplots(figsize=(6, 4.2))
+ax.axhline(100, color="#c2c2c2", linewidth=1)
+for nombre, y, color, estilo in series:
+    ind = 100 * y / y[0]
+    ax.plot(año, ind, color=color, linewidth=2, linestyle=estilo)
+    ax.annotate(nombre, (2024, ind[-1]), textcoords="offset points", xytext=(6, -8),
+                fontsize=8.5, color="#191919", annotation_clip=False)
+ax.set_xlim(2009, 2024)
+ax.set_xticks([2009, 2012, 2015, 2018, 2021, 2024])
+ax.set_ylim(55, 170)
+ax.set_ylabel("2009 = 100")
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+Entre 2009 y 2013 el presupuesto público de I+D cayó un 35 % [@eurostatgba]. Los
+investigadores del sector público bajaron un 13 % entre 2010 y 2015, de unos 89 000 a 77 000
+[@eurostatpersonal]. Cayeron menos que el presupuesto, probablemente porque los puestos
+permanentes no se eliminan y el recorte recae en las plazas nuevas.
+
+Mientras tanto, seguían terminando quienes habían empezado antes. En 2010 se doctoraron
+8800 personas y en 2013, 10 500 [@eurostatgrad]. **Más doctores y menos plazas**: el
+retraso de la formación, visto en un caso real.
+
+Desde entonces el mayor cambio está en las empresas, que en 2024 empleaban un 67 % más de
+investigadores que en 2015. Es una buena noticia para el equilibrio del mercado, porque
+diversifica la demanda.
+
+## 5. Universidad, empresa y vocación
+
+### Cuánto vale investigar con libertad
+
+@stern1999 encontró una forma ingeniosa de medir el diferencial compensatorio. Muchos
+biólogos posdoctorales reciben varias ofertas de trabajo, así que se pueden comparar las
+que recibe **una misma persona**. Las empresas que dejaban publicar ofrecían de media un
+25 % menos de salario. El artículo definitivo es @stern2004.
+
+Los salarios que esperan los nuevos doctores de Estados Unidos dan una idea de las
+diferencias entre destinos:
+
+```{python}
+#| label: fig-salarios
+#| fig-cap: "Salario anual mediano que esperan los nuevos doctores de Estados Unidos con destino confirmado, en 2024, en miles de dólares. «Fuera de la universidad» incluye empresas, Administración y entidades sin ánimo de lucro. Datos: NCSES (NSF)"
+import matplotlib.pyplot as plt
+
+# campo, fuera de la universidad, universidad, contrato posdoctoral
+campos = [("Informática", 180, 100, 70), ("Matemáticas", 150, 68, 70),
+          ("Ciencias sociales", 129, 75, 65), ("Ingeniería", 125, 90, 65),
+          ("Ciencias de la salud", 120, 83, 62), ("Biología y biomedicina", 120, 71, 60),
+          ("Ciencias físicas", 120, 65, 65), ("Geociencias", 110, 70, 65),
+          ("Psicología", 97, 71, 58)][::-1]
+
+fig, ax = plt.subplots(figsize=(6, 4.8))
+for i, (_, ext, uni, pos) in enumerate(campos):
+    ax.plot([min(uni, pos), ext], [i, i], color="#d9d9d9", linewidth=2, zorder=1)
+    ax.text(ext + 4, i, f"{ext}", va="center", fontsize=9, color="#191919")
+filas = range(len(campos))
+ax.scatter([c[3] for c in campos], filas, color="#f47230", s=60, zorder=3,
+           label="Contrato posdoctoral")
+ax.scatter([c[2] for c in campos], filas, facecolor="white", edgecolor="#191919",
+           linewidth=1.6, s=95, zorder=2, label="Empleo en la universidad")
+ax.scatter([c[1] for c in campos], filas, color="#257de0", s=60, zorder=2,
+           label="Fuera de la universidad")
+ax.set_yticks(filas, [c[0] for c in campos])
+ax.tick_params(axis="y", length=0)
+ax.set_xlim(50, 195)
+ax.set_xlabel("Miles de dólares al año")
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+ax.spines["left"].set_color("#c2c2c2")
+ax.legend(loc="lower center", bbox_to_anchor=(0.3, 1), ncol=3, frameon=False,
+          fontsize=8.5, columnspacing=1, handletextpad=0.2)
+plt.tight_layout()
+plt.show()
+```
+
+El salario posdoctoral es casi igual en todos los campos, entre 58 000 y 70 000
+dólares. Fuera de la universidad va de 97 000 a 180 000 [@ncses2026]. No toda la
+diferencia es vocación: el contrato posdoctoral es también formación y una apuesta por una
+plaza futura.
+
+### Cuando la empresa tira del salario
+
+En la oferta de la sección 1, si sube el salario exterior $\bar w$:
+
+$$
+\frac{\partial S}{\partial \bar w} = -N\,g(\bar w - w) < 0
+$$
+
+La universidad pierde investigadores aunque no haya cambiado nada en ella. Es una
+**elasticidad cruzada** negativa: para el investigador, los dos empleos son sustitutivos.
+
+La inteligencia artificial es el ejemplo más claro. En informática, un nuevo doctor espera
+unos 180 000 dólares fuera de la universidad y 100 000 en ella [@ncses2026]. @gofman2023
+documentan una fuga de profesores de inteligencia artificial hacia fuera de la universidad
+entre 2004 y 2018. En las universidades afectadas, los estudiantes crearon después menos
+empresas del sector y captaron menos financiación.
+
+Hay aquí una externalidad. Al fichar a un profesor, la empresa paga lo que vale su
+investigación, pero no los alumnos que dejará de formar. Es parecido a comerse la semilla
+de la próxima cosecha.
+
+## 6. ¿Pagar proyectos o formar personas?
+
+@romer2000 criticó que la política de innovación de Estados Unidos subvencionara la
+**demanda** de científicos sin preguntarse si el sistema educativo podía aumentar la
+**oferta**. Comparemos las dos palancas con el modelo de la sección 2:
+
+| Política | Salario | Investigadores |
+|:----------------------|:------------:|:------------:|
+| Demanda: presupuesto $+g\,\%$ | $+\dfrac{g}{1+\varepsilon}$ | $+\dfrac{\varepsilon\,g}{1+\varepsilon}$ |
+| Oferta: $+g\,\%$ de investigadores a cada salario | $-\dfrac{g}{1+\varepsilon}$ | $+\dfrac{g}{1+\varepsilon}$ |
+
+Cuando $\varepsilon$ es pequeña, la primera apenas aumenta la investigación y la segunda
+la aumenta mucho. A cambio, la segunda baja los salarios y puede desanimar a los
+siguientes. Son complementarias: ampliar las dos a la vez aumenta los investigadores sin
+hundir ni disparar los salarios.
+
+La tabla no incluye los costes. Formar a una persona también cuesta dinero, y los
+resultados tardan años.
+
+@ryoo2004 añaden una advertencia. Subvencionar la formación antes de que exista demanda
+solo tiene sentido si el Gobierno conoce mejor el futuro que los propios estudiantes.
+
+### Tres formas de ampliar la oferta
+
+**Atraer talento de fuera.** Es la más rápida, porque llega ya formado.
+
+- @kerr2010 estudian los visados H-1B de Estados Unidos. Más visados aumentaron el empleo
+  científico y las patentes, sobre todo por la aportación directa de los inmigrantes, sin
+  desplazar a los locales.
+- @hunt2008 hallan que un punto porcentual más de inmigrantes universitarios en la
+  población eleva las patentes por habitante en torno a un 15 %.
+- @borjas2012 encuentran lo contrario en un campo con pocas plazas. La llegada de
+  matemáticos soviéticos tras 1992 redujo la productividad de los estadounidenses que
+  trabajaban en los mismos temas, sin que la producción total creciera mucho.
+- @bound2015 estiman que, sin más informáticos extranjeros, los salarios de la profesión
+  habrían sido entre un 2,8 % y un 3,8 % más altos en 2004, y el empleo total entre un 3,8 %
+  y un 9 % menor. Es lo que predice un desplazamiento de la oferta.
+
+La diferencia puede estar en la demanda. Si las plazas son fijas, quien llega ocupa el sitio
+de otro. Si las empresas pueden crecer, hay sitio para más.
+
+**No perder talento propio.** En Estados Unidos, los hijos del 1 % de familias más ricas
+tienen diez veces más probabilidades de ser inventores que los de familias por debajo de la
+renta mediana. La brecha persiste entre niños con notas parecidas en matemáticas, y
+crecer cerca de inventores aumenta la probabilidad de serlo [@bell2017]. Hay oferta
+potencial que nunca llega al mercado.
+
+**Mejorar las condiciones de la formación**, como indica la @eq-doctorado.
+
+## 7. ¿Sobran doctores?
+
+La universidad tiene una peculiaridad: produce su propia mano de obra. Un doctorando es a la
+vez alumno y trabajador, así que cada proyecto nuevo crea hoy un puesto y mañana un
+candidato.
+
+Sea $P$ el número de profesores, que se retiran a una tasa $\delta$. Si cada uno forma
+$R_0$ doctores a lo largo de su carrera, cada año salen $R_0\,\delta P$ doctores. Las
+plazas que se abren son las de quienes se retiran más las de crecimiento, si la universidad
+crece a una tasa $g$: $(\delta + g)P$. La proporción de doctores que puede ser profesor es:
+
+$$
+\frac{(\delta + g)\,P}{R_0\,\delta\,P} = \frac{1 + g/\delta}{R_0}
+$$ {#eq-r0}
+
+@larson2013 calculan que en la ingeniería de Estados Unidos $R_0 = 7{,}8$. Sin crecimiento,
+solo hay plaza para uno de cada 7,8, un **12,8 %**.
+
+*Ejemplo ilustrativo.* Con carreras de 30 años ($\delta = 1/30$) y una universidad que crece
+un 3 % anual, la proporción sube al 24 %. Un sistema así parece funcionar mientras crece y se
+atasca cuando se detiene. Es lo que @alberts2014 llaman la suposición errónea de un
+crecimiento rápido e interminable.
+
+¿Significa esto que sobran doctores? No necesariamente:
+
+- **Sobran respecto a las plazas universitarias**, por pura aritmética.
+- **No tienen por qué sobrar respecto a la economía.** Las empresas también los contratan. De
+  los nuevos doctores de Estados Unidos con empleo no posdoctoral en el país en 2024, tantos
+  iban a la empresa como a la universidad: un 40 % en cada caso [@ncses2026b].
+- **El problema es de información y de alternativas.** @sauermann2012 encuentran que el
+  interés por la carrera académica disminuye a lo largo del doctorado, pero los directores de
+  tesis la siguen recomendando mucho más que las demás.
+
+De ahí la importancia de la @fig-sectores-inv. En un país donde la empresa emplea al 41 % de
+los investigadores, un doctor sin plaza pública tiene menos salidas que donde emplea al 82 %.
+
+## 8. Dónde deja de funcionar la analogía
+
+1. **El producto no se vende.** Hay un mercado de científicos, pero no uno equivalente de
+   ciencia básica, porque una vez publicada la usan todos. El valor $v$ de la
+   @eq-demanda-cientificos lo decide en gran parte el presupuesto público.
+2. **No todos los científicos son iguales.** Se compite por ser el primero y por unas pocas
+   plazas, más como en un torneo que como en un mercado de trigo.
+3. **No hay un solo mercado.** Puede faltar gente en inteligencia artificial y sobrar en otra
+   disciplina. Pasar de una a otra lleva años.
+4. **La cantidad no es la calidad.** El modelo cuenta investigadores, no ideas.
+
+### Qué sabemos y qué no
+
+Lectura personal de la solidez de los trabajos citados:
+
+| Idea | Solidez de la evidencia |
+|:-----------------------|:-----------------------|
+| La oferta de científicos responde poco a corto plazo | **Media-alta**; muy razonable por los años de formación, pero la medida principal es de Estados Unidos y de hace décadas |
+| Parte del dinero público acaba en salarios | **Media**; clara en teoría, con tamaño incierto [@goolsbee1998] |
+| Los acelerones y frenazos crean desajustes | **Media-alta**; el caso de los NIH está bien documentado, pero es un solo caso |
+| Los estudiantes no prevén el mercado futuro | **Discutida** [@ryoo2004; @blumekohout2013] |
+| Los científicos aceptan cobrar menos por investigar con libertad | **Media**; el estudio principal cubre un solo campo [@stern2004] |
+| La inmigración cualificada aumenta la innovación | **Media-alta**, salvo donde las plazas son fijas [@borjas2012] |
+
+Casi toda la evidencia es de Estados Unidos. En España los salarios públicos son más rígidos
+y hay menos demanda empresarial, así que cabe esperar más ajuste en plazas y menos en
+sueldos.
+
+## En síntesis
+
+- Un aumento de presupuesto se reparte entre salarios e investigadores según la elasticidad
+  de la oferta. A corto plazo pesan más los salarios.
+- Como formar a un científico lleva años, los cambios bruscos crean ciclos: primero faltan y
+  luego sobran. Un crecimiento gradual y previsible los suaviza.
+- Con salarios fijados por norma, el ajuste llega por la cantidad: colas, temporalidad y
+  emigración.
+- La vocación actúa como parte del sueldo, y la empresa compite por las mismas personas.
+- Financiar proyectos aumenta la demanda; formar y atraer talento, la oferta. Funcionan mejor
+  juntas.
+- Que no todos los doctores puedan ser profesores es aritmética. Que tengan buenas
+  alternativas depende de la demanda empresarial.
+
+## Referencias
+
+::: {#refs}
+:::
